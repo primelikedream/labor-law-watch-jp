@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-11-28T03:47:42.528Z",
+  "updatedAt": "2026-11-29T02:54:14.230Z",
   "items": [
+    {
+      "id": "nikkei:CBMibEFVX3lxTE9zc0VMbW5iME1nOGVMRExkb2x6WFhDRkc3TFhtSXIyUlVISWVqVGM1RlNNTENYNGVLRTB1cGVfLU1fVXpHVVZueC00dEV3ZXpERUJNMXZuRTNuTDMzUVdOUndXR2ppTFZaUkh0bQ",
+      "source": "nikkei_news",
+      "title": "インフレ下の春闘、賃上げ波及の条件は 「生産性向上へ労使協議を」",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9zc0VMbW5iME1nOGVMRExkb2x6WFhDRkc3TFhtSXIyUlVISWVqVGM1RlNNTENYNGVLRTB1cGVfLU1fVXpHVVZueC00dEV3ZXpERUJNMXZuRTNuTDMzUVdOUndXR2ppTFZaUkh0bQ?oc=5",
+      "publishedAt": "2026-11-28T20:00:00.000Z",
+      "category": "日経新聞",
+      "fetchedAt": "2026-11-29T02:53:50.874Z",
+      "relevanceChecked": true,
+      "storyId": "nikkei:CBMibEFVX3lxTE9zc0VMbW5iME1nOGVMRExkb2x6WFhDRkc3TFhtSXIyUlVISWVqVGM1RlNNTENYNGVLRTB1cGVfLU1fVXpHVVZueC00dEV3ZXpERUJNMXZuRTNuTDMzUVdOUndXR2ppTFZaUkh0bQ",
+      "summary": "インフレ環境下での春闘において、賃上げを持続可能にするには生産性向上に関する労使協議が不可欠との指摘がなされています。人事・労務担当者は賃上げ交渉と併せて、生産性向上策についても労使で具体的に協議する体制づくりが求められます。",
+      "summarizedAt": "2026-11-29T02:54:03.849Z",
+      "isGuideline": false
+    },
     {
       "id": "nikkei:CBMibEFVX3lxTFA0YXhaSFk0WnJ2c2xoTzVvX3hxak5KbTBqaXBmQzNiYkZnT1NfbjA5Q3lSdkdoX0c3N3JuN2U0bVIxdUpSdGYyempOUEZ3MEUxXzl1VFh4WnBhY0tSQTBvVVVnektlMHF0Sl9zQQ",
       "source": "nikkei_news",
@@ -251,6 +265,20 @@
       "storyId": "nikkei:CBMibEFVX3lxTFA0b2s2bTlXSWh2Vm1wVmRxTHFKOHVBYm5reVgzLUlDUTFFNG9iYm1GTW41d1RVNVVyNzBkRF9HOGRNNWlsWlRTeGRBOUYxU25XUFlKMFhVemx4Z2N6dWp5WXNqYVlNWXFad0lUSA",
       "summary": "東京地裁が、持ち帰り残業による長時間労働を原因とするうつ病について労災と認定し、国の不認定処分を覆す判決を下しました。企業は持ち帰り残業も労働時間として適切に把握・管理し、長時間労働の防止策を講じる必要があります。",
       "summarizedAt": "2026-11-26T04:01:47.243Z",
+      "isGuideline": false
+    },
+    {
+      "id": "nikkei:CBMibEFVX3lxTE05akpSVXZLX1prMEJsUG1xSmQxR0ZlMnJrSks2Y1dyYUdRZFBrRS1xZGxnS2JGLTdBOHVEb3JTLW56a0RGSXVMODN5REdIUXdNd3dVTHhXcW5peTU4ckRORTFXT3hXZzRodE5JTg",
+      "source": "nikkei_news",
+      "title": "パナソニックHD、屋外照度をロボで測定 施工現場の人手不足に対応",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE05akpSVXZLX1prMEJsUG1xSmQxR0ZlMnJrSks2Y1dyYUdRZFBrRS1xZGxnS2JGLTdBOHVEb3JTLW56a0RGSXVMODN5REdIUXdNd3dVTHhXcW5peTU4ckRORTFXT3hXZzRodE5JTg?oc=5",
+      "publishedAt": "2026-11-25T10:05:00.000Z",
+      "category": "日経新聞",
+      "fetchedAt": "2026-11-29T02:53:50.874Z",
+      "relevanceChecked": true,
+      "storyId": "nikkei:CBMibEFVX3lxTE05akpSVXZLX1prMEJsUG1xSmQxR0ZlMnJrSks2Y1dyYUdRZFBrRS1xZGxnS2JGLTdBOHVEb3JTLW56a0RGSXVMODN5REdIUXdNd3dVTHhXcW5peTU4ckRORTFXT3hXZzRodE5JTg",
+      "summary": "パナソニックHDが施工現場の人手不足対策として、屋外照度測定をロボットで自動化する技術を導入しました。建設・施工業界における省人化・自動化の取り組み事例として、今後の人手不足対応の参考になります。",
+      "summarizedAt": "2026-11-29T02:54:01.253Z",
       "isGuideline": false
     },
     {
@@ -1062,6 +1090,34 @@
       "isGuideline": false
     },
     {
+      "id": "rosei:CBMiVEFVX3lxTE01TVBYcjBtLWQ5a0dWNzJHemF4cEJCN0pIS3c3eV9hSDloQk1aTVQzWm56b3d3aDA4Yld5RWR2SmMwTnoxNTIyRnhCODVKaWdmXzNkNA",
+      "source": "rosei_news",
+      "title": "2025年賃金構造基本統計調査による標準労働者の年収試算",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE01TVBYcjBtLWQ5a0dWNzJHemF4cEJCN0pIS3c3eV9hSDloQk1aTVQzWm56b3d3aDA4Yld5RWR2SmMwTnoxNTIyRnhCODVKaWdmXzNkNA?oc=5",
+      "publishedAt": "2026-11-13T08:00:00.000Z",
+      "category": "労政時報",
+      "fetchedAt": "2026-11-29T02:53:50.875Z",
+      "relevanceChecked": true,
+      "storyId": "rosei:CBMiVEFVX3lxTE01TVBYcjBtLWQ5a0dWNzJHemF4cEJCN0pIS3c3eV9hSDloQk1aTVQzWm56b3d3aDA4Yld5RWR2SmMwTnoxNTIyRnhCODVKaWdmXzNkNA",
+      "summary": "2025年の賃金構造基本統計調査のデータを用いて標準労働者の年収が試算されており、人事・労務担当者は自社の賃金水準を市場相場と比較検討する際の参考指標として活用できます。",
+      "summarizedAt": "2026-11-29T02:54:08.902Z",
+      "isGuideline": false
+    },
+    {
+      "id": "rosei:CBMiVEFVX3lxTE9mUVNhVm81MVc0bHhKOHFrVThBd1g1dV9jMnRTV2plUVdWTnhfTWl6YlN4R2NqMG1jVXJ1OUFncHU3UUxhU194bVJPeWd1UjRLcUtSMA",
+      "source": "rosei_news",
+      "title": "2026年度 モデル賃金・年収調査",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9mUVNhVm81MVc0bHhKOHFrVThBd1g1dV9jMnRTV2plUVdWTnhfTWl6YlN4R2NqMG1jVXJ1OUFncHU3UUxhU194bVJPeWd1UjRLcUtSMA?oc=5",
+      "publishedAt": "2026-11-13T08:00:00.000Z",
+      "category": "労政時報",
+      "fetchedAt": "2026-11-29T02:53:50.875Z",
+      "relevanceChecked": true,
+      "storyId": "rosei:CBMiVEFVX3lxTE9mUVNhVm81MVc0bHhKOHFrVThBd1g1dV9jMnRTV2plUVdWTnhfTWl6YlN4R2NqMG1jVXJ1OUFncHU3UUxhU194bVJPeWd1UjRLcUtSMA",
+      "summary": "労政時報が2026年度のモデル賃金・年収に関する調査を実施しており、企業の賃金水準や年収モデルの最新動向を把握できる資料となります。自社の賃金水準の妥当性検証や次年度の賃金改定の参考資料として活用することが推奨されます。",
+      "summarizedAt": "2026-11-29T02:54:11.688Z",
+      "isGuideline": false
+    },
+    {
       "id": "nikkei:CBMibEFVX3lxTE8wTFJOazNtb3pwUHFPMkZXZmg3Z0dqMXRTMmFCOXJPaHJBQ0tuU0NMTkFERmNmZEROa040QU1VMVpFdGhGV05zN1htcnRET1dVTzFCc1g5Y21faTlmMHlieG9WVGZMMDd4c0FiUQ",
       "source": "nikkei_news",
       "title": "｢がん検診｣で生涯現役 受診率トップは山形、QOL向上・労働損失も回避",
@@ -1577,6 +1633,20 @@
       "summary": "労働政策審議会労働政策基本部会の第42回会合が開催されます。具体的な議題は不明ですが、今後の労働政策の基本方針に関する審議が行われる見込みのため、人事労務担当者は審議内容の公表を注視する必要があります。",
       "summarizedAt": "2026-11-07T01:43:10.323Z",
       "stage": "審議会検討",
+      "isGuideline": false
+    },
+    {
+      "id": "rosei:CBMia0FVX3lxTE8xcDJpUzExZUI3LW9Xa0ZxWkNZTzFDM1pDbUx5a3hjenZ0SER4SExJcnVvTWpQelRTRmlISHFybm8yNnJGbng5UlIxdm5DN2hPQ0MyOFhHb1l3Z3lWNkV6RE9hWHZFbEo5cmxr",
+      "source": "rosei_news",
+      "title": "2026年度 モデル賃金・年収調査",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8xcDJpUzExZUI3LW9Xa0ZxWkNZTzFDM1pDbUx5a3hjenZ0SER4SExJcnVvTWpQelRTRmlISHFybm8yNnJGbng5UlIxdm5DN2hPQ0MyOFhHb1l3Z3lWNkV6RE9hWHZFbEo5cmxr?oc=5",
+      "publishedAt": "2026-11-06T04:49:04.000Z",
+      "category": "労政時報",
+      "fetchedAt": "2026-11-29T02:53:50.875Z",
+      "relevanceChecked": true,
+      "storyId": "rosei:CBMiVEFVX3lxTE9mUVNhVm81MVc0bHhKOHFrVThBd1g1dV9jMnRTV2plUVdWTnhfTWl6YlN4R2NqMG1jVXJ1OUFncHU3UUxhU194bVJPeWd1UjRLcUtSMA",
+      "summary": "労政時報が2026年度のモデル賃金・年収に関する調査を実施しており、企業の賃金水準や年収モデルの最新動向を把握できる資料として、自社の賃金制度の見直しや他社比較の参考資料として活用が可能です。",
+      "summarizedAt": "2026-11-29T02:54:14.226Z",
       "isGuideline": false
     },
     {
@@ -15679,6 +15749,20 @@
       "isGuideline": false,
       "storyId": "rosei:CBMiVEFVX3lxTE5VZm91c29FOENkRktZMEw1VE9SQUdHam9tSkdzeUdsMVE4ajRrM3F6OXk2SkxjYjBfNy1udHIzWkFpcEJ5U3hFTU1RVzFPMVlyMmdWXw",
       "relevanceChecked": true
+    },
+    {
+      "id": "nikkei:CBMibEFVX3lxTFBEczFBX3otSlljYVNuRHA0TEppSzc1VjlVM3pjZDdQcWY5azBqTUt2ZFEwMC1tSk5QdWxNQWo0ZW5qUXlpNU5XMXBsdkhTT3BUMUpWOE1hYTRiZnlRbkdTX3ZHbDdHdkRwaFlITw",
+      "source": "nikkei_news",
+      "title": "ルネサス社長、画一的賃上げに苦言 「意識変えたい」",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBEczFBX3otSlljYVNuRHA0TEppSzc1VjlVM3pjZDdQcWY5azBqTUt2ZFEwMC1tSk5QdWxNQWo0ZW5qUXlpNU5XMXBsdkhTT3BUMUpWOE1hYTRiZnlRbkdTX3ZHbDdHdkRwaFlITw?oc=5",
+      "publishedAt": "2024-03-26T07:00:00.000Z",
+      "category": "日経新聞",
+      "fetchedAt": "2026-11-29T02:53:50.874Z",
+      "relevanceChecked": true,
+      "storyId": "nikkei:CBMibEFVX3lxTFBEczFBX3otSlljYVNuRHA0TEppSzc1VjlVM3pjZDdQcWY5azBqTUt2ZFEwMC1tSk5QdWxNQWo0ZW5qUXlpNU5XMXBsdkhTT3BUMUpWOE1hYTRiZnlRbkdTX3ZHbDdHdkRwaFlITw",
+      "summary": "ルネサスエレクトロニクスの社長が、一律的な賃上げ方式に対して疑問を呈し、賃金決定の在り方について意識改革を求める発言を行いました。人事制度における成果・貢献度に応じた柔軟な賃金設計の重要性が示唆されています。",
+      "summarizedAt": "2026-11-29T02:54:06.756Z",
+      "isGuideline": false
     },
     {
       "id": "rosei:CBMiVEFVX3lxTE5nNW9wLUJGVTVLbkxucTF5S25xazRVWVVDbVBXLVNyR3RMSzVhcTBlcEY3TkpBcXlzUVRCM0lONXh1T2tfYkdvRWpqMzNjanFjTVF3LQ",
