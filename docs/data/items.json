@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T02:54:14.230Z",
+  "updatedAt": "2026-11-30T03:14:58.344Z",
   "items": [
     {
       "id": "nikkei:CBMibEFVX3lxTE9zc0VMbW5iME1nOGVMRExkb2x6WFhDRkc3TFhtSXIyUlVISWVqVGM1RlNNTENYNGVLRTB1cGVfLU1fVXpHVVZueC00dEV3ZXpERUJNMXZuRTNuTDMzUVdOUndXR2ppTFZaUkh0bQ",
@@ -657,6 +657,20 @@
       "isGuideline": false
     },
     {
+      "id": "rosei:CBMiTkFVX3lxTE9tZmptQklSd3lLMEd6eWpPQVBxVGQtVHNLdUdKcEFQZEpZUlRHOVJ1NjIxVHBUeUdGWUtKUnBFb1ZXRjhhSlp2eG05eWxhQQ",
+      "source": "rosei_news",
+      "title": "2027年版 雇用保険法関係法令集",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9tZmptQklSd3lLMEd6eWpPQVBxVGQtVHNLdUdKcEFQZEpZUlRHOVJ1NjIxVHBUeUdGWUtKUnBFb1ZXRjhhSlp2eG05eWxhQQ?oc=5",
+      "publishedAt": "2026-11-19T03:11:10.000Z",
+      "category": "労政時報",
+      "fetchedAt": "2026-11-30T03:13:41.597Z",
+      "relevanceChecked": true,
+      "storyId": "rosei:CBMiTkFVX3lxTE9tZmptQklSd3lLMEd6eWpPQVBxVGQtVHNLdUdKcEFQZEpZUlRHOVJ1NjIxVHBUeUdGWUtKUnBFb1ZXRjhhSlp2eG05eWxhQQ",
+      "summary": "【要約】\n2027年版の雇用保険法関係法令集が刊行されます。最新の法改正内容を反映した法令集として、雇用保険実務を行う労務・人事担当者は参照資料として活用できます。\n\n（79字）",
+      "summarizedAt": "2026-11-30T03:14:01.442Z",
+      "isGuideline": false
+    },
+    {
       "id": "nikkei:CBMibEFVX3lxTE1oTEFEQTJXQmRJdG13R1FGMGppVzBLT1hyZVg0TlZHOC1PS3BjU1VLYUxoeVFBeTNfT1o0YllISVRqV2tLS0RlZUdBbFUzVGh2TDg5d1BYejZvT1ZKdE9FLXhtNWxib2xYRWZKbA",
       "source": "nikkei_news",
       "title": "人手不足が促す自動化の注意点 森川正之氏",
@@ -1115,6 +1129,20 @@
       "storyId": "rosei:CBMiVEFVX3lxTE9mUVNhVm81MVc0bHhKOHFrVThBd1g1dV9jMnRTV2plUVdWTnhfTWl6YlN4R2NqMG1jVXJ1OUFncHU3UUxhU194bVJPeWd1UjRLcUtSMA",
       "summary": "労政時報が2026年度のモデル賃金・年収に関する調査を実施しており、企業の賃金水準や年収モデルの最新動向を把握できる資料となります。自社の賃金水準の妥当性検証や次年度の賃金改定の参考資料として活用することが推奨されます。",
       "summarizedAt": "2026-11-29T02:54:11.688Z",
+      "isGuideline": false
+    },
+    {
+      "id": "rosei:CBMiVEFVX3lxTE1oWkhLd1R5eW9Kei1yV1hiTnBrX0ZBX1F6LU1MYm40UHhiQXUtckZya2x3cW1qeHhVbEc1X0xvcS15ZVdCTElyNFB3ZTZacWFTbllmYw",
+      "source": "rosei_news",
+      "title": "『スキルとデキル 「能力」から見る近現代労働史』",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1oWkhLd1R5eW9Kei1yV1hiTnBrX0ZBX1F6LU1MYm40UHhiQXUtckZya2x3cW1qeHhVbEc1X0xvcS15ZVdCTElyNFB3ZTZacWFTbllmYw?oc=5",
+      "publishedAt": "2026-11-13T08:00:00.000Z",
+      "category": "労政時報",
+      "fetchedAt": "2026-11-30T03:13:41.597Z",
+      "relevanceChecked": true,
+      "storyId": "rosei:CBMiVEFVX3lxTE1oWkhLd1R5eW9Kei1yV1hiTnBrX0ZBX1F6LU1MYm40UHhiQXUtckZya2x3cW1qeHhVbEc1X0xvcS15ZVdCTElyNFB3ZTZacWFTbllmYw",
+      "summary": "本書は「能力」という概念を軸に日本の近現代労働史を振り返る歴史的考察で、現在の能力評価や人材育成制度の成り立ちを理解する上で参考となる文献です。直接的な法改正や実務対応を求めるものではありません。",
+      "summarizedAt": "2026-11-30T03:14:04.440Z",
       "isGuideline": false
     },
     {
@@ -1764,6 +1792,20 @@
       "storyId": "nikkei:CBMibEFVX3lxTFBYTkNNb09BZm5kYXFYVWVvQ2xMZDB5Qm9ISmRraW9iVUhYRnJhUlZDa2RIaTlVMk0wc2VpczlzanBJZktERWk4emlaQ2lPTGhONnJLS2dNWEdLLXRvWGhTQ3dQZ2pWSTJsYjN3OA",
       "summary": "総務省が農業や伝統工芸分野の人手不足解消に向け、AI活用を推進する企業への支援制度を導入します。該当分野で事業展開する企業は、AI導入による業務効率化の支援策を確認し活用を検討してください。",
       "summarizedAt": "2026-11-03T03:22:17.071Z",
+      "isGuideline": false
+    },
+    {
+      "id": "rosei:CBMiTkFVX3lxTE9HcUcxQ3BkeThGa3hDaEx0UEs3cnNMSmt4Zl9WcHhnTHQwcFpCS0U2LWhPRHoydGRMclphQW5zdW9iU3ZVRkZiS2hCZFctUQ",
+      "source": "rosei_news",
+      "title": "2027年版 賃金資料シリーズ全4冊セット",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9HcUcxQ3BkeThGa3hDaEx0UEs3cnNMSmt4Zl9WcHhnTHQwcFpCS0U2LWhPRHoydGRMclphQW5zdW9iU3ZVRkZiS2hCZFctUQ?oc=5",
+      "publishedAt": "2026-11-02T09:50:55.000Z",
+      "category": "労政時報",
+      "fetchedAt": "2026-11-30T03:13:41.597Z",
+      "relevanceChecked": true,
+      "storyId": "rosei:CBMiTkFVX3lxTE9HcUcxQ3BkeThGa3hDaEx0UEs3cnNMSmt4Zl9WcHhnTHQwcFpCS0U2LWhPRHoydGRMclphQW5zdW9iU3ZVRkZiS2hCZFctUQ",
+      "summary": "【要約】\n労政時報が2027年版の賃金資料シリーズ全4冊セットを発刊。人事・労務担当者は、最新の賃金データや動向を把握し、自社の賃金制度の見直しや給与水準の検討に活用できます。\n\n（79字）",
+      "summarizedAt": "2026-11-30T03:14:06.909Z",
       "isGuideline": false
     },
     {
@@ -13645,6 +13687,20 @@
       "isGuideline": false
     },
     {
+      "id": "rosei:CBMiVEFVX3lxTE83TXoydHE3TVNRT19YOGJiT1VvZGNMdkhCT1dSLXpzckp3cEI0VGZtS2ZENEJUWGpLcS1GMGRFOVZTaU1LdWZrejZ3MjNOVWQzMUFsTQ",
+      "source": "rosei_news",
+      "title": "『実践カスタマーハラスメント対応ケーススタディ』",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE83TXoydHE3TVNRT19YOGJiT1VvZGNMdkhCT1dSLXpzckp3cEI0VGZtS2ZENEJUWGpLcS1GMGRFOVZTaU1LdWZrejZ3MjNOVWQzMUFsTQ?oc=5",
+      "publishedAt": "2025-08-22T07:00:00.000Z",
+      "category": "労政時報",
+      "fetchedAt": "2026-11-30T03:13:41.597Z",
+      "relevanceChecked": true,
+      "storyId": "rosei:CBMiVEFVX3lxTE83TXoydHE3TVNRT19YOGJiT1VvZGNMdkhCT1dSLXpzckp3cEI0VGZtS2ZENEJUWGpLcS1GMGRFOVZTaU1LdWZrejZ3MjNOVWQzMUFsTQ",
+      "summary": "【要約】\nカスタマーハラスメント対応の実践的な事例研究が紹介されています。具体的なケースから対応手法を学び、自社の顧客対応マニュアルや従業員保護体制の整備に活用することが推奨されます。\n\n（92字）",
+      "summarizedAt": "2026-11-30T03:14:45.618Z",
+      "isGuideline": false
+    },
+    {
       "id": "rosei:CBMiVEFVX3lxTE5IX2FwbENMenJtX1FNYmV6dHMzV1ZLVXpvZkt2WU9TTUZ1VVBvMUR3YlB4c1ZvRWFHSmN2c1FTNGxETmZmbzExS0JOQlZDeHBHMWpTcg",
       "source": "rosei_news",
       "title": "正社員の人手不足５割超 ７月、猛暑で効率低下影響",
@@ -14037,6 +14093,20 @@
       "isGuideline": false,
       "storyId": "rosei:CBMiVEFVX3lxTE4xY1c5dDRGV3JKT21SamNFazFiTFRPbXFfR1dtTzhVME1WamFaNXhKb1l6dEtBSU9EaEU4QVg4YzQwclE4eVJ6anhHTGRTenpmbENlSQ",
       "relevanceChecked": true
+    },
+    {
+      "id": "rosei:CBMiW0FVX3lxTE81UjZocVhQTmNleUtGMFFLcTRJOWtIdnBOVFJTN0xHZVpqaDA2Rlg5bjZyMmNBaGcwYU9sRnNKWHNZRWZ2LVFOZlZVNXVVZ0lvSmxsd2pOWDZWbEk",
+      "source": "rosei_news",
+      "title": "『企業Ｍ＆Ａ時の労働法対応』【半日】",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE81UjZocVhQTmNleUtGMFFLcTRJOWtIdnBOVFJTN0xHZVpqaDA2Rlg5bjZyMmNBaGcwYU9sRnNKWHNZRWZ2LVFOZlZVNXVVZ0lvSmxsd2pOWDZWbEk?oc=5",
+      "publishedAt": "2025-04-09T02:49:25.000Z",
+      "category": "労政時報",
+      "fetchedAt": "2026-11-30T03:13:41.597Z",
+      "relevanceChecked": true,
+      "storyId": "rosei:CBMiW0FVX3lxTE81UjZocVhQTmNleUtGMFFLcTRJOWtIdnBOVFJTN0xHZVpqaDA2Rlg5bjZyMmNBaGcwYU9sRnNKWHNZRWZ2LVFOZlZVNXVVZ0lvSmxsd2pOWDZWbEk",
+      "summary": "企業のM&A実施時における労働法上の留意点や対応実務を学ぶ半日研修プログラムです。M&A担当者や人事労務担当者は、労働契約承継や労働条件変更等の法的論点を理解し、適切な手続きを習得する必要があります。",
+      "summarizedAt": "2026-11-30T03:14:09.916Z",
+      "isGuideline": false
     },
     {
       "id": "rosei:CBMiW0FVX3lxTE9Rd3MxOWFvLTFJUlhEMDhwdl9SNmIyNE5ZSE9VYXV3RXczQlZVNF81S0lZamlKNUowMkEzc2dxQjk2bk5URjBmZWV6bnhYNXlZblczSnpCM1hHb3c",
@@ -14923,6 +14993,20 @@
       "relevanceChecked": true
     },
     {
+      "id": "rosei:CBMiW0FVX3lxTFBaTWxUcVpab2dBVVdLZzcxOUEwQzJCeDItSmpWOG1valIweEFuSUI1S25wRDdwazJZVmk3N016Qm1LOW44VzFsWUdvSmt1STFkdDc2Ti01MFo4dlk",
+      "source": "rosei_news",
+      "title": "『労働組合からの団体交渉申入れに対する適切な対応』",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBaTWxUcVpab2dBVVdLZzcxOUEwQzJCeDItSmpWOG1valIweEFuSUI1S25wRDdwazJZVmk3N016Qm1LOW44VzFsWUdvSmt1STFkdDc2Ti01MFo4dlk?oc=5",
+      "publishedAt": "2024-10-08T20:01:56.000Z",
+      "category": "労政時報",
+      "fetchedAt": "2026-11-30T03:13:41.597Z",
+      "relevanceChecked": true,
+      "storyId": "rosei:CBMiW0FVX3lxTFBaTWxUcVpab2dBVVdLZzcxOUEwQzJCeDItSmpWOG1valIweEFuSUI1S25wRDdwazJZVmk3N016Qm1LOW44VzFsWUdvSmt1STFkdDc2Ti01MFo4dlk",
+      "summary": "労働組合から団体交渉の申入れがあった場合、使用者には正当な理由なく拒否できない応諾義務があるため、適切な対応手順や留意点を理解し、誠実交渉義務を果たす体制を整備することが求められます。",
+      "summarizedAt": "2026-11-30T03:14:58.341Z",
+      "isGuideline": false
+    },
+    {
       "id": "rosei:CBMiVEFVX3lxTFBVUmdmbzAwRkQ0QlNSeDNjNzczUG5Ca2N1UUpNekJsRk0wbnBEYi1WQnVKWkhYbDl5U21tb2Qyc0kyZHE0LXlvUXRCUjNHWVNxTDBMbA",
       "source": "rosei_news",
       "title": "実質賃金３カ月ぶり減 ８月０・６％マイナス 物価高騰に追い付かず 衆院選でも争点に",
@@ -14979,6 +15063,20 @@
       "isGuideline": false
     },
     {
+      "id": "rosei:CBMiW0FVX3lxTE5OenRHNllOcWVhcXQ0aWRSV1JIaGpwRkNjQXRLdE84dW1wY2d2eWQ4dFBRZ3R0ZnkyQVk4cXBmWXFMTUF6VmdIY2JnZzktME5WaXlYbGFUNnJMSmc",
+      "source": "rosei_news",
+      "title": "【大阪開催】『労働基準法の基礎知識』",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5OenRHNllOcWVhcXQ0aWRSV1JIaGpwRkNjQXRLdE84dW1wY2d2eWQ4dFBRZ3R0ZnkyQVk4cXBmWXFMTUF6VmdIY2JnZzktME5WaXlYbGFUNnJMSmc?oc=5",
+      "publishedAt": "2024-10-01T15:27:47.000Z",
+      "category": "労政時報",
+      "fetchedAt": "2026-11-30T03:13:41.597Z",
+      "relevanceChecked": true,
+      "storyId": "rosei:CBMiW0FVX3lxTE5OenRHNllOcWVhcXQ0aWRSV1JIaGpwRkNjQXRLdE84dW1wY2d2eWQ4dFBRZ3R0ZnkyQVk4cXBmWXFMTUF6VmdIY2JnZzktME5WaXlYbGFUNnJMSmc",
+      "summary": "大阪で労働基準法の基礎知識に関するセミナーが開催されます。労働時間、賃金、休暇などの基本事項を学べる機会のため、実務経験の浅い労務・人事担当者は参加を検討すると良いでしょう。",
+      "summarizedAt": "2026-11-30T03:14:37.012Z",
+      "isGuideline": false
+    },
+    {
       "id": "nikkei:CBMibEFVX3lxTE9wUUZ3ZVJINy0wS3Z1UEptQkdVbWlsblVqYzYyc1NtN0hfckZvUG96dEZDTGV2R1NMWGY5OHRLcXNVVlUxTDJxSlFZSXZJLXgwbFl1UmVVWHE3OFNlS3ZZVjhLT1Nka0FncDZ1Zg",
       "source": "nikkei_news",
       "title": "パワハラ相談過去最高、人手不足が迫る職場改革",
@@ -15032,6 +15130,20 @@
       "storyId": "rosei:CBMiVEFVX3lxTE53X29CTkN0cl80cFFxeGQ5VzQ2bnNVUGlTZ2dkZ2JLTW9TT1JPMVFuTktJMmhPYW5HS1lwTVJuZ2R1VTRKdVRTS2FvOU8xVDROT2wxWQ",
       "summary": "2024年度の地域別最低賃金改定について、中央最低賃金審議会の公益委員が目安額を提示しました。各都道府県は今後この目安を参考に地域の実情を踏まえた審議を行い、10月頃の発効に向けて最低賃金額を決定するため、自社の賃金水準との比較確認が必要です。",
       "summarizedAt": "2026-11-22T01:58:41.330Z",
+      "isGuideline": false
+    },
+    {
+      "id": "rosei:CBMiVEFVX3lxTFBJcEZhcE9VRFlMMDVBYUJ2ZXp0TFlsWFk3MW5IVDZOUTJJVVFRVXAxSjhkLVp5MDQ2bFhKN25VcDdBb3RXbVExeV93dkFtak1CeDc0Qw",
+      "source": "rosei_news",
+      "title": "育児休業中に傷病手当金を受給することは可能か",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBJcEZhcE9VRFlMMDVBYUJ2ZXp0TFlsWFk3MW5IVDZOUTJJVVFRVXAxSjhkLVp5MDQ2bFhKN25VcDdBb3RXbVExeV93dkFtak1CeDc0Qw?oc=5",
+      "publishedAt": "2024-09-13T07:00:00.000Z",
+      "category": "労政時報",
+      "fetchedAt": "2026-11-30T03:13:41.597Z",
+      "relevanceChecked": true,
+      "storyId": "rosei:CBMiVEFVX3lxTFBJcEZhcE9VRFlMMDVBYUJ2ZXp0TFlsWFk3MW5IVDZOUTJJVVFRVXAxSjhkLVp5MDQ2bFhKN25VcDdBb3RXbVExeV93dkFtak1CeDc0Qw",
+      "summary": "育児休業中の従業員が傷病により就業不能となった場合に、健康保険の傷病手当金の受給要件を満たすか否かについて、制度運用上の取扱いを確認する必要があります。該当者がいる場合は保険者への確認が推奨されます。",
+      "summarizedAt": "2026-11-30T03:14:42.691Z",
       "isGuideline": false
     },
     {
@@ -15593,6 +15705,20 @@
       "storyId": "rosei:CBMiVEFVX3lxTE1sc0lJNXRJbEhEdi1qMjJHU2NmT3d2SnpQYVRTMEU4aVpIQ3dwWllEV2pvamx5d2dhcG1RaVJ6VnI5aXFXRTFnc0kyWmxSZmplRmo2Tw",
       "summary": "2024年の春闘における賃上げ率と夏季一時金(夏のボーナス)の妥結状況を集計した調査結果で、各企業の賃上げ水準や一時金支給額の動向を把握し、自社の賃金改定や賞与決定の参考とすることができます。",
       "summarizedAt": "2026-10-29T01:39:53.408Z",
+      "isGuideline": false
+    },
+    {
+      "id": "rosei:CBMiVEFVX3lxTFBVcTB1dzExYUU0R01VZ3gtU1pIZmJjZ28zUk4wNm41Tnc3OHExdTBYbzNfM3gtenBWeHlXTk9NeVVzc2tPYlBVTHZoNnl3SlJ2OGlnQg",
+      "source": "rosei_news",
+      "title": "男性社員に育児休業の取得を強制することは問題か",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBVcTB1dzExYUU0R01VZ3gtU1pIZmJjZ28zUk4wNm41Tnc3OHExdTBYbzNfM3gtenBWeHlXTk9NeVVzc2tPYlBVTHZoNnl3SlJ2OGlnQg?oc=5",
+      "publishedAt": "2024-05-10T07:00:00.000Z",
+      "category": "労政時報",
+      "fetchedAt": "2026-11-30T03:13:41.597Z",
+      "relevanceChecked": true,
+      "storyId": "rosei:CBMiVEFVX3lxTFBVcTB1dzExYUU0R01VZ3gtU1pIZmJjZ28zUk4wNm41Tnc3OHExdTBYbzNfM3gtenBWeHlXTk9NeVVzc2tPYlBVTHZoNnl3SlJ2OGlnQg",
+      "summary": "男性社員への育児休業取得の強制が法的・実務的に問題となるかについて解説しています。育児休業は労働者の権利であり取得を強制することの適法性や、企業が取得率向上を図る際の適切なアプローチについて確認が必要です。",
+      "summarizedAt": "2026-11-30T03:14:56.170Z",
       "isGuideline": false
     },
     {
@@ -16438,6 +16564,20 @@
       "relevanceChecked": true
     },
     {
+      "id": "rosei:CBMiW0FVX3lxTE44ZEhUZEx1MHZvS3BxdFVuelp2cS1DeXhVYnBhay16TkJ6TUEzN3MtNFctcWJ0VEtZbllGNkVZeVN6bXVRUjNFSkQ4UHh1SWZ1SkRxZE5ScnhwRDg",
+      "source": "rosei_news",
+      "title": "『労働時間管理の基本と実務』完全版",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE44ZEhUZEx1MHZvS3BxdFVuelp2cS1DeXhVYnBhay16TkJ6TUEzN3MtNFctcWJ0VEtZbllGNkVZeVN6bXVRUjNFSkQ4UHh1SWZ1SkRxZE5ScnhwRDg?oc=5",
+      "publishedAt": "2023-08-01T05:05:47.000Z",
+      "category": "労政時報",
+      "fetchedAt": "2026-11-30T03:13:41.597Z",
+      "relevanceChecked": true,
+      "storyId": "rosei:CBMiW0FVX3lxTE44ZEhUZEx1MHZvS3BxdFVuelp2cS1DeXhVYnBhay16TkJ6TUEzN3MtNFctcWJ0VEtZbllGNkVZeVN6bXVRUjNFSkQ4UHh1SWZ1SkRxZE5ScnhwRDg",
+      "summary": "労働時間管理に関する基本的な考え方から実務上の対応方法までを網羅的に解説した記事です。人事労務担当者が押さえるべき労働時間管理の全体像を理解する際の参考資料として活用できます。",
+      "summarizedAt": "2026-11-30T03:14:11.986Z",
+      "isGuideline": false
+    },
+    {
       "id": "rosei:CBMiVEFVX3lxTE9KTXZNRi1VRllZcExBWi1PRDRzSDJLQjh1QVdYeWhta1JMYk9haGRqZF9WTUFiN3gxZ2FLZWltRXJXZ3JkbzRNRjJFakEyajdtTjJwZg",
       "source": "rosei_news",
       "title": "「選択的週休３日」拡大へ 国家公務員の働き方改革",
@@ -16844,6 +16984,20 @@
       "relevanceChecked": true
     },
     {
+      "id": "rosei:CBMiW0FVX3lxTE9KVFo2VkswWmZ3LW83QzRuNzFfZlV1MTdvdVZlSXNvaWQwOTJYZGtLdjM2M01rV0F5aWtUa0NOZi14cE1UU3RhVFFZV1RDdUpfM0cwUjRscmxBeDg",
+      "source": "rosei_news",
+      "title": "【大阪開催】『労働基準法の基礎知識』",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9KVFo2VkswWmZ3LW83QzRuNzFfZlV1MTdvdVZlSXNvaWQwOTJYZGtLdjM2M01rV0F5aWtUa0NOZi14cE1UU3RhVFFZV1RDdUpfM0cwUjRscmxBeDg?oc=5",
+      "publishedAt": "2023-01-05T16:37:01.000Z",
+      "category": "労政時報",
+      "fetchedAt": "2026-11-30T03:13:41.597Z",
+      "relevanceChecked": true,
+      "storyId": "rosei:CBMiW0FVX3lxTE9KVFo2VkswWmZ3LW83QzRuNzFfZlV1MTdvdVZlSXNvaWQwOTJYZGtLdjM2M01rV0F5aWtUa0NOZi14cE1UU3RhVFFZV1RDdUpfM0cwUjRscmxBeDg",
+      "summary": "【情報不足により要約困難】\n\n本見出しは大阪でのセミナー開催案内のみで、法改正や実務上の具体的な変更点に関する情報が含まれていません。労働基準法の基礎を学ぶ研修機会の告知と思われますが、担当者が「何をすべきか」を示す実務的内容は読み取れません。",
+      "summarizedAt": "2026-11-30T03:14:40.241Z",
+      "isGuideline": false
+    },
+    {
       "id": "rosei:CBMiVEFVX3lxTE9hek5BZndiaE51MW1QN1JWMVR1Qk4tZEs2X2VhdGhuZXlvY3FMZ0xlY1BsV0RPaU1ZNkZuWHFsZ2J2elNISzE0Q0w4RWZLQVZhUzlBLQ",
       "source": "rosei_news",
       "title": "賃上げ５％要求、正式決定 来年春闘へ、連合中央委 物価上昇で水準引き上げ",
@@ -16953,6 +17107,34 @@
       "summary": "育児・介護休業法の改正を受けた企業の対応状況についてのアンケート調査結果です。他社の対応事例や取り組み状況を参考に、自社の法改正対応の進捗状況を確認することができます。",
       "summarizedAt": "2026-09-08T22:15:01.996Z",
       "storyId": "rosei:CBMiVEFVX3lxTE1nT2prZGhjX2p0c1hFcHB4Z0YzajBuR2VZdUxPZ19rd2drTnFtT3lIQS00aUZPQU1RUV9uLXdoRTdnc0w5M3ktNDJOUE5zc0lhVUJuUw",
+      "isGuideline": false
+    },
+    {
+      "id": "rosei:CBMiVEFVX3lxTE8tTWtNaUFmOTZxaWxMemh3NTB0dTRkN0xnWVd5T2J1RUtoUmw2dzVlbkthdmZSWUxUckZNZDBQVzMwY01kMnB4aEtGRjViVDl5NGhWbQ",
+      "source": "rosei_news",
+      "title": "デジタル賃金２３年にも解禁 上限１００万円、厚労省 労組側から「一定の理解」",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8tTWtNaUFmOTZxaWxMemh3NTB0dTRkN0xnWVd5T2J1RUtoUmw2dzVlbkthdmZSWUxUckZNZDBQVzMwY01kMnB4aEtGRjViVDl5NGhWbQ?oc=5",
+      "publishedAt": "2022-09-13T07:00:00.000Z",
+      "category": "労政時報",
+      "fetchedAt": "2026-11-30T03:13:41.597Z",
+      "relevanceChecked": true,
+      "storyId": "rosei:CBMiVEFVX3lxTE8tTWtNaUFmOTZxaWxMemh3NTB0dTRkN0xnWVd5T2J1RUtoUmw2dzVlbkthdmZSWUxUckZNZDBQVzMwY01kMnB4aEtGRjViVDl5NGhWbQ",
+      "summary": "デジタル払いによる賃金支払いが2023年にも解禁される見込みで、上限額は100万円に設定される方向です。労働組合側も一定の理解を示しており、企業は新たな賃金支払い方法への対応準備が必要となります。",
+      "summarizedAt": "2026-11-30T03:14:14.463Z",
+      "isGuideline": false
+    },
+    {
+      "id": "rosei:CBMiWkFVX3lxTE10LUJTd204VEo2VDlna3R3UEM5aVFlRW9nNEFsNnRsVmF3b3B5Z2VjMjNOc2owM3l5NEE5bHJwOEZQX0x5azRWTFRYcEl1a3lfaHZfd0o0eHEzQQ",
+      "source": "rosei_news",
+      "title": "『超実践：ハラスメント相談・調査対応の実務』【半日】",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE10LUJTd204VEo2VDlna3R3UEM5aVFlRW9nNEFsNnRsVmF3b3B5Z2VjMjNOc2owM3l5NEE5bHJwOEZQX0x5azRWTFRYcEl1a3lfaHZfd0o0eHEzQQ?oc=5",
+      "publishedAt": "2022-08-25T02:53:03.000Z",
+      "category": "労政時報",
+      "fetchedAt": "2026-11-30T03:13:41.597Z",
+      "relevanceChecked": true,
+      "storyId": "rosei:CBMiWkFVX3lxTE10LUJTd204VEo2VDlna3R3UEM5aVFlRW9nNEFsNnRsVmF3b3B5Z2VjMjNOc2owM3l5NEE5bHJwOEZQX0x5azRWTFRYcEl1a3lfaHZfd0o0eHEzQQ",
+      "summary": "ハラスメント相談を受けた際の初動対応から事実関係の調査手法、関係者への聴取方法まで、実務担当者が押さえるべき対応プロセスを半日で学ぶ実践的なセミナーが開催されます。相談窓口や人事担当者のスキル向上に活用できる研修機会です。",
+      "summarizedAt": "2026-11-30T03:14:26.481Z",
       "isGuideline": false
     },
     {
@@ -17093,6 +17275,20 @@
       "storyId": "nikkei:CBMibEFVX3lxTFBTWHQ4bEpLNnlkLXZnTEFPX0xiaFA2ZHZicFEzOW5EWnhEanIxWXV5bG5PMGZuUko0eHRhNnQ0Y2RadGlCcFZRaENjNzZGeFNYVHFvWWdOY2o3dE4zNmtKZmdOSTNwaHlBY0d1aQ",
       "summary": "【要約】\n職場でのサイバーハラスメント(インターネット上での誹謗中傷)が問題化しており、企業は相談窓口の設置やSNS利用ルールの策定など、オンライン上のハラスメント対策を講じる必要があります。\n\n(79字)",
       "summarizedAt": "2026-09-18T22:14:13.100Z",
+      "isGuideline": false
+    },
+    {
+      "id": "rosei:CBMiWkFVX3lxTE9mWklrUGZ4SE9pYmxvYkk0UFE5eFlyUHEzalk4SXd1NVdSWmVwell2dVE1OC1tT0w3YU5SX2tYVWxXcmhpUlJqWkhDVjBkY1hScVE2S3FDRmdhdw",
+      "source": "rosei_news",
+      "title": "『事例を通じたハラスメントの理解と予防策・事後対応の留意点』【半日】",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9mWklrUGZ4SE9pYmxvYkk0UFE5eFlyUHEzalk4SXd1NVdSWmVwell2dVE1OC1tT0w3YU5SX2tYVWxXcmhpUlJqWkhDVjBkY1hScVE2S3FDRmdhdw?oc=5",
+      "publishedAt": "2022-07-10T06:11:18.000Z",
+      "category": "労政時報",
+      "fetchedAt": "2026-11-30T03:13:41.597Z",
+      "relevanceChecked": true,
+      "storyId": "rosei:CBMiWkFVX3lxTE9mWklrUGZ4SE9pYmxvYkk0UFE5eFlyUHEzalk4SXd1NVdSWmVwell2dVE1OC1tT0w3YU5SX2tYVWxXcmhpUlJqWkhDVjBkY1hScVE2S3FDRmdhdw",
+      "summary": "本見出しは労政時報が提供するセミナー・研修プログラムの案内と推察されます。ハラスメント事例に基づく予防と発生後の対応について学ぶ半日形式の研修で、人事労務担当者のスキル向上に活用できる内容です。",
+      "summarizedAt": "2026-11-30T03:14:34.481Z",
       "isGuideline": false
     },
     {
@@ -17264,6 +17460,20 @@
       "isGuideline": false
     },
     {
+      "id": "nikkei:CBMibEFVX3lxTE9ldnNUTUQtLVhVZ3ZFU1JBbnVUcW9McUVtQW9DU0lZWkNTYjhaSHZGNDBiNkU3WW5QMXp2S05Na3BPa3EweVUwVmprTHk5NFE2N2pZeTc5LWtQVWxCb2x2UzZuV28tSHlqZV9waA",
+      "source": "nikkei_news",
+      "title": "パワーハラスメント＜第２版＞",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ldnNUTUQtLVhVZ3ZFU1JBbnVUcW9McUVtQW9DU0lZWkNTYjhaSHZGNDBiNkU3WW5QMXp2S05Na3BPa3EweVUwVmprTHk5NFE2N2pZeTc5LWtQVWxCb2x2UzZuV28tSHlqZV9waA?oc=5",
+      "publishedAt": "2022-04-07T07:00:00.000Z",
+      "category": "日経新聞",
+      "fetchedAt": "2026-11-30T03:13:41.596Z",
+      "relevanceChecked": true,
+      "storyId": "nikkei:CBMibEFVX3lxTE9ldnNUTUQtLVhVZ3ZFU1JBbnVUcW9McUVtQW9DU0lZWkNTYjhaSHZGNDBiNkU3WW5QMXp2S05Na3BPa3EweVUwVmprTHk5NFE2N2pZeTc5LWtQVWxCb2x2UzZuV28tSHlqZV9waA",
+      "summary": "# 要約\n\nパワーハラスメントに関する書籍の第2版が発行されました。初版発行後の法改正や裁判例の蓄積を踏まえた最新情報が反映されている可能性があるため、人事労務担当者は自社のハラスメント対策の見直しに活用できます。\n\n(102字)",
+      "summarizedAt": "2026-11-30T03:13:56.240Z",
+      "isGuideline": false
+    },
+    {
       "id": "rosei:CBMiWkFVX3lxTE8wMlNlb0l4T0dEemNMamRrTl9CQm1BT1lYVkFReVZkX250WHRzU1dwZUdMRHBwWmNjNjZ2ZVJZR1BGTlFSS3Y3UHBwcklUbGUtS2Q0ay1FSXc5dw",
       "source": "rosei_news",
       "title": "『労働条件の見直し・不利益変更をめぐる諸問題』【半日】",
@@ -17348,6 +17558,20 @@
       "isGuideline": false
     },
     {
+      "id": "rosei:CBMiWEFVX3lxTE1KWU1Rc01MWlBKdGhHQ2h6NU5KTjM2czdrSS10c2xfb2tkSXVVLXhXNlQtUl9KVTNwNWtNWGRYSnZscWJYSDQ3YjhhZU1xeV82NV9kQWYxcC0",
+      "source": "rosei_news",
+      "title": "eラーニング ハラスメント対策｜よくある10ケースから学ぶハラスメント講座",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1KWU1Rc01MWlBKdGhHQ2h6NU5KTjM2czdrSS10c2xfb2tkSXVVLXhXNlQtUl9KVTNwNWtNWGRYSnZscWJYSDQ3YjhhZU1xeV82NV9kQWYxcC0?oc=5",
+      "publishedAt": "2022-04-04T08:38:46.000Z",
+      "category": "労政時報",
+      "fetchedAt": "2026-11-30T03:13:41.597Z",
+      "relevanceChecked": true,
+      "storyId": "rosei:CBMiWEFVX3lxTE1KWU1Rc01MWlBKdGhHQ2h6NU5KTjM2czdrSS10c2xfb2tkSXVVLXhXNlQtUl9KVTNwNWtNWGRYSnZscWJYSDQ3YjhhZU1xeV82NV9kQWYxcC0",
+      "summary": "ハラスメント防止のための社員教育として、実務でよくある10の具体的ケースを題材にしたeラーニング教材が提供されています。実例ベースの学習により、現場で起こりうるハラスメントの判断基準や対応方法を効果的に習得できる内容となっています。",
+      "summarizedAt": "2026-11-30T03:14:23.359Z",
+      "isGuideline": false
+    },
+    {
       "id": "rosei:CBMiTEFVX3lxTE81SjdENVpWVTBKYjczN2o0cnh0aE9rNDdwYlFkWmIzV1dqblJmVEJYVUxYU3JQZzJWUUVUTEtkSWhKS19HM3hvQW5kbXE",
       "source": "rosei_news",
       "title": "第3版 職場のハラスメント－適正な対応と実務－",
@@ -17401,6 +17625,20 @@
       "summary": "労働基準法の令和3年版の解説書（上巻）です。労働基準法の条文解釈や運用実務について、令和3年時点の最新の法改正内容や行政通達、判例等を踏まえた体系的な解説が収録されていると考えられます。",
       "summarizedAt": "2026-09-04T22:14:08.913Z",
       "storyId": "rosei:CBMiTEFVX3lxTFBoNXBnWnVTSzVWejExRmxJTlYxckZlb2l2cmx5ZnhGSDIydEtyQUZHQTdQalhudF9RRU54MWlqM2dhdlkwMk05czdHcG8",
+      "isGuideline": false
+    },
+    {
+      "id": "rosei:CBMiTEFVX3lxTE9VQkZLdlg3TEt6bWRoWGVoTDdlZnA2N2NsOXBRZGkzTXNZdFN0bFFjZl83TmNUNTI2M0xhWlNheVpNZmttaU9sdEtzbDU",
+      "source": "rosei_news",
+      "title": "令和3年版 労働基準法 下巻",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9VQkZLdlg3TEt6bWRoWGVoTDdlZnA2N2NsOXBRZGkzTXNZdFN0bFFjZl83TmNUNTI2M0xhWlNheVpNZmttaU9sdEtzbDU?oc=5",
+      "publishedAt": "2022-04-04T00:37:55.000Z",
+      "category": "労政時報",
+      "fetchedAt": "2026-11-30T03:13:41.597Z",
+      "relevanceChecked": true,
+      "storyId": "rosei:CBMiTEFVX3lxTE9VQkZLdlg3TEt6bWRoWGVoTDdlZnA2N2NsOXBRZGkzTXNZdFN0bFFjZl83TmNUNTI2M0xhWlNheVpNZmttaU9sdEtzbDU",
+      "summary": "労働基準法の令和3年版の下巻が発行されました。最新の法改正内容や行政解釈を反映した内容となっているため、労務管理の実務対応や就業規則の見直しを行う際の参考資料として活用することが推奨されます。",
+      "summarizedAt": "2026-11-30T03:14:28.769Z",
       "isGuideline": false
     },
     {
@@ -17824,6 +18062,34 @@
       "isGuideline": false
     },
     {
+      "id": "rosei:CBMiVEFVX3lxTE9Yc01EQVk4Y05qVzczN3JJSE1COHRLYkhmZTluai1hZkdZbXdvY00tWU16SHpLX25YcnVRYWprai12eHgwYTVzVnpIMy1Yazl3Vkkwbw",
+      "source": "rosei_news",
+      "title": "『それ、やってはいけない！ ハラスメント大全』",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9Yc01EQVk4Y05qVzczN3JJSE1COHRLYkhmZTluai1hZkdZbXdvY00tWU16SHpLX25YcnVRYWprai12eHgwYTVzVnpIMy1Yazl3Vkkwbw?oc=5",
+      "publishedAt": "2021-03-26T07:00:00.000Z",
+      "category": "労政時報",
+      "fetchedAt": "2026-11-30T03:13:41.597Z",
+      "relevanceChecked": true,
+      "storyId": "rosei:CBMiVEFVX3lxTE9Yc01EQVk4Y05qVzczN3JJSE1COHRLYkhmZTluai1hZkdZbXdvY00tWU16SHpLX25YcnVRYWprai12eHgwYTVzVnpIMy1Yazl3Vkkwbw",
+      "summary": "【要約】\nハラスメント行為について「やってはいけない」事例を網羅的に解説した内容であり、人事労務担当者は自社で禁止すべき具体的な言動や行為を確認し、社内研修や防止規程の整備に活用することが求められます。",
+      "summarizedAt": "2026-11-30T03:14:17.238Z",
+      "isGuideline": false
+    },
+    {
+      "id": "rosei:CBMiVEFVX3lxTE9xcEF2OU5ZU0FZSXBaamRpTEpjVFpDUTVCRUxZRlNZNVVjTlpvWmFVcTNvZWJZSE8yS0dOekpuNnZENEUydktvQVZka2w0ZWpwNXB1aw",
+      "source": "rosei_news",
+      "title": "第177回 池内裕美 ―カスタマーハラスメントに有効な組織体制づくり",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9xcEF2OU5ZU0FZSXBaamRpTEpjVFpDUTVCRUxZRlNZNVVjTlpvWmFVcTNvZWJZSE8yS0dOekpuNnZENEUydktvQVZka2w0ZWpwNXB1aw?oc=5",
+      "publishedAt": "2021-03-26T07:00:00.000Z",
+      "category": "労政時報",
+      "fetchedAt": "2026-11-30T03:13:41.597Z",
+      "relevanceChecked": true,
+      "storyId": "rosei:CBMiVEFVX3lxTE9xcEF2OU5ZU0FZSXBaamRpTEpjVFpDUTVCRUxZRlNZNVVjTlpvWmFVcTNvZWJZSE8yS0dOekpuNnZENEUydktvQVZka2w0ZWpwNXB1aw",
+      "summary": "【要約】\nカスタマーハラスメント対策として、組織的な対応体制の構築が求められています。担当者任せにせず、相談窓口の設置や対応マニュアルの整備など、組織全体で従業員を守る仕組みづくりを進めることが重要です。\n\n（99字）",
+      "summarizedAt": "2026-11-30T03:14:51.036Z",
+      "isGuideline": false
+    },
+    {
       "id": "nikkei:CBMipAFBVV95cUxNV19iVDRIRmpyLTZVSWlUeU5LZkJZd2l5NHVVbDN4WGowUEdVenVFck9BSzhEYW4zZi1ERDFpSXd0QmhTeHVOOVphb0lqcklRWkRyNzNaLTBITmExNzgzTDB2WFRsSnczcjFVUjNKV1pyYzRTOE9Ha2d5NGkyU25CS1RoamUybEMxd1hJcFcyMWJBVWszLW5EVHRMYlQ5SVBpXy1ucA",
       "source": "nikkei_news",
       "title": "コロナ下の育休復帰 新しい働き方どう対応？先輩親の声",
@@ -17990,6 +18256,20 @@
       "summary": "日本マイクロソフトの働き方改革推進チームと業務改善士が、科学的な視点から成果を上げる働き方について分析・解説した内容です。自社の働き方改革や生産性向上施策を検討する際の参考事例として活用できます。",
       "summarizedAt": "2026-09-06T22:12:58.103Z",
       "storyId": "rosei:CBMiVEFVX3lxTFBTM2xqZkdZNFNocl9WLWtzVjhmTEZaXzZERjlnNFhqTU9lX1VaTDVucUtzeExkaWIwUW05emhHaDRabFZMRC12ajJzSVhFU1V1VGlObw",
+      "isGuideline": false
+    },
+    {
+      "id": "rosei:CBMiVEFVX3lxTE9vazNHYjdhdEd0Vko1T1YzUmk3eHVsTWRhTGN6M1NOQTY0d3M3OEZUZ0lNdHd5SEltQkZ0MUE5Tzdkc3Y3QUthMG83cFZvTHp3ckF6NQ",
+      "source": "rosei_news",
+      "title": "『人手不足を円満解決 現状分析から始めるシニア再雇用・定年延長』",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9vazNHYjdhdEd0Vko1T1YzUmk3eHVsTWRhTGN6M1NOQTY0d3M3OEZUZ0lNdHd5SEltQkZ0MUE5Tzdkc3Y3QUthMG83cFZvTHp3ckF6NQ?oc=5",
+      "publishedAt": "2020-09-25T07:00:00.000Z",
+      "category": "労政時報",
+      "fetchedAt": "2026-11-30T03:13:41.597Z",
+      "relevanceChecked": true,
+      "storyId": "rosei:CBMiVEFVX3lxTE9vazNHYjdhdEd0Vko1T1YzUmk3eHVsTWRhTGN6M1NOQTY0d3M3OEZUZ0lNdHd5SEltQkZ0MUE5Tzdkc3Y3QUthMG83cFZvTHp3ckF6NQ",
+      "summary": "人手不足対策として、シニア層の活用が注目されています。現状分析を起点に、再雇用制度の見直しや定年延長を検討することで、円滑な雇用延長と人材確保の両立を図ることが求められます。",
+      "summarizedAt": "2026-11-30T03:14:53.493Z",
       "isGuideline": false
     },
     {
@@ -18217,6 +18497,20 @@
       "isGuideline": false
     },
     {
+      "id": "nikkei:CBMiWEFVX3lxTE9ybEVhM3dzWWl5OGFycVVKTXpfc3Jmb0dxOTIxN3dpSXZrX0NkaEF2N2k4SGJua2FZRllqbFZVUEp2NjBWTGxtSEg0SFpxVnd2aXVnQXo3blI",
+      "source": "nikkei_news",
+      "title": "働きやすい職場をつくる！ハラスメント相談窓口対応",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9ybEVhM3dzWWl5OGFycVVKTXpfc3Jmb0dxOTIxN3dpSXZrX0NkaEF2N2k4SGJua2FZRllqbFZVUEp2NjBWTGxtSEg0SFpxVnd2aXVnQXo3blI?oc=5",
+      "publishedAt": "2019-06-25T07:00:00.000Z",
+      "category": "日経新聞",
+      "fetchedAt": "2026-11-30T03:13:41.596Z",
+      "relevanceChecked": true,
+      "storyId": "nikkei:CBMiWEFVX3lxTE9ybEVhM3dzWWl5OGFycVVKTXpfc3Jmb0dxOTIxN3dpSXZrX0NkaEF2N2k4SGJua2FZRllqbFZVUEp2NjBWTGxtSEg0SFpxVnd2aXVnQXo3blI",
+      "summary": "【要約】\nハラスメント相談窓口の適切な対応が職場環境改善の鍵となるため、人事・労務担当者は相談を受けた際の傾聴姿勢、迅速な事実確認、プライバシー保護などの対応スキルを向上させる必要があります。\n\n(99字)",
+      "summarizedAt": "2026-11-30T03:13:59.110Z",
+      "isGuideline": false
+    },
+    {
       "id": "nikkei:CBMiqAFBVV95cUxOYWEwc0dXaHhSNlc1WV82RTNjLThXSTk0ejd2bjZvU2tyZTVIV2pROHMyQkpEWUdSV2N1Vzd0a1pQbkh0RlhETWVXNEdWNnZCZlFQNzlFeWZUTk5nMDB6UzBkZGhRN0YwUExCcWt6WGh4dzZINVRNOVpmNXlyVzM1S2ZpSUNiZ1lyWXBIWFhBVmVNS2pvQkJlbkFCUTE2QW9HQVBvclpnekw",
       "source": "nikkei_news",
       "title": "「男性育休」推進のために企業ができる3ステップ （2ページ目）",
@@ -18270,6 +18564,20 @@
       "storyId": "nikkei:CBMimAFBVV95cUxPVTMxTFNjaTRHaUJSM0piTGZycmJHV1dWNlBMWUxHSHoxUTRiS2FMNFQ3QUh6MFJEZVV5MURjWFdZRngxb01mNzd2eTcxcy1YX3ptemlkdnpoQTB2SHBGT3lWcFpxLUdHRlRYVVY2VTB0bkZWVFFaMFA4S2ZHZXhQdEhhdW0yZFFLS21aTDljZUhsNU9kN2RDSA",
       "summary": "本記事は連載最終回のため、一休社長による働き方改革の取組事例を紹介する内容と推測されますが、見出しのみでは具体的な法制度の変更点や実務対応は読み取れません。詳細は記事本文の確認が必要です。",
       "summarizedAt": "2026-11-28T03:47:08.607Z",
+      "isGuideline": false
+    },
+    {
+      "id": "nikkei:CBMilgFBVV95cUxOMFg5UjJZbXlMV2pxTXhEWkxYQVY5ZTlIMDRYenNsaUJ4eUZJXzdpLU5kMTNqVEt6VGhTTllJWlNuTUpRTmZMZmU4aFFLQW9DckdjMjdKRmt0ajVoekV6OFNSYWZzV1FKLUlGbndiYUQwd1E3MjBhcDg4WnRhUUdpWTFHNHJjSHdaZVd6NXNKTzN1RU91RXc",
+      "source": "nikkei_news",
+      "title": "【最終回】さよなら長時間労働 一休社長の働き方改革 （2ページ目）",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMFg5UjJZbXlMV2pxTXhEWkxYQVY5ZTlIMDRYenNsaUJ4eUZJXzdpLU5kMTNqVEt6VGhTTllJWlNuTUpRTmZMZmU4aFFLQW9DckdjMjdKRmt0ajVoekV6OFNSYWZzV1FKLUlGbndiYUQwd1E3MjBhcDg4WnRhUUdpWTFHNHJjSHdaZVd6NXNKTzN1RU91RXc?oc=5",
+      "publishedAt": "2019-05-14T07:00:00.000Z",
+      "category": "日経新聞",
+      "fetchedAt": "2026-11-30T03:13:41.596Z",
+      "relevanceChecked": true,
+      "storyId": "nikkei:CBMilgFBVV95cUxOMFg5UjJZbXlMV2pxTXhEWkxYQVY5ZTlIMDRYenNsaUJ4eUZJXzdpLU5kMTNqVEt6VGhTTllJWlNuTUpRTmZMZmU4aFFLQW9DckdjMjdKRmt0ajVoekV6OFNSYWZzV1FKLUlGbndiYUQwd1E3MjBhcDg4WnRhUUdpWTFHNHJjSHdaZVd6NXNKTzN1RU91RXc",
+      "summary": "申し訳ございませんが、記事見出しのみでは具体的な法制度の変更内容や実務上の対応事項を読み取ることができません。見出しから分かるのは働き方改革と長時間労働削減に関する話題であることのみで、労務担当者が「何をすべきか」を特定できる情報が含まれていないため、要約を作成することができません。",
+      "summarizedAt": "2026-11-30T03:13:53.282Z",
       "isGuideline": false
     },
     {
@@ -18567,6 +18875,20 @@
       "isGuideline": true
     },
     {
+      "id": "rosei:CBMiVEFVX3lxTE1SMHdhNnVmRXUzUW5CQzF5anUwYzB2ZEhmS2haN3ZfZjJrXzVIbHF2UzNOX1IyWUFqdHNPcWlWakk4R0xwWlpfRzlSS21fNEtmZmpZNg",
+      "source": "rosei_news",
+      "title": "第98回 野崎大輔 ―「ハラスメント」が起きない組織風土の構築法",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1SMHdhNnVmRXUzUW5CQzF5anUwYzB2ZEhmS2haN3ZfZjJrXzVIbHF2UzNOX1IyWUFqdHNPcWlWakk4R0xwWlpfRzlSS21fNEtmZmpZNg?oc=5",
+      "publishedAt": "2017-10-27T07:00:00.000Z",
+      "category": "労政時報",
+      "fetchedAt": "2026-11-30T03:13:41.597Z",
+      "relevanceChecked": true,
+      "storyId": "rosei:CBMiVEFVX3lxTE1SMHdhNnVmRXUzUW5CQzF5anUwYzB2ZEhmS2haN3ZfZjJrXzVIbHF2UzNOX1IyWUFqdHNPcWlWakk4R0xwWlpfRzlSS21fNEtmZmpZNg",
+      "summary": "組織風土の観点からハラスメント防止策を解説する記事です。人事労務担当者は、個別事案の対応だけでなく、ハラスメントが発生しにくい職場環境や組織文化をどう構築すべきか、その手法について理解を深めることが推奨されます。",
+      "summarizedAt": "2026-11-30T03:14:48.341Z",
+      "isGuideline": false
+    },
+    {
       "id": "rosei:CBMiVEFVX3lxTFBBNlNEaDJmVWw1ZjdYUjBkOU8wamxCemxXNFRtVHBZcEtvdGJGaENUZGhIQjZ4ZWF6UmxDZmR2S0g0amdxeC1oNTVCYlFFZFhTNV9wbA",
       "source": "rosei_news",
       "title": "第89回 金子雅臣 ―デキる上司のパワーハラスメント",
@@ -18775,6 +19097,20 @@
       "storyId": "nikkei:CBMidEFVX3lxTE1uMldGWHQ4aFFqT0VOUkR4N2tXNzZkUGNmM250cm8zSXc3Zml1eTFaQkdrdkxtcndlSGtCbERta2J1SnItLWZYc242eVVsV3MwbFFaT090azFtaTZsblVISFJraUVNVmROS1p1c0JXVWhFSmRw",
       "summary": "# 要約\n\n労働組合による職人派遣事業が注目を集めています。人事・労務担当者は、専門技能を持つ人材の確保手段として、労働組合が運営する派遣事業の活用可能性を検討する価値があります。\n\n(80字)",
       "summarizedAt": "2026-09-22T00:39:39.511Z",
+      "isGuideline": false
+    },
+    {
+      "id": "rosei:CBMiVEFVX3lxTE1NOE5pUk5OcjhSUEF1T0VwQzRJOHdCdUdzSXdkVGpKSkpBeTBiMGpzNjROMXRBS0UtcVFDVDd6MGhUZVNRNjRUVDgzcWsyVGZ3b2VtNg",
+      "source": "rosei_news",
+      "title": "パタニティ・ハラスメント",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1NOE5pUk5OcjhSUEF1T0VwQzRJOHdCdUdzSXdkVGpKSkpBeTBiMGpzNjROMXRBS0UtcVFDVDd6MGhUZVNRNjRUVDgzcWsyVGZ3b2VtNg?oc=5",
+      "publishedAt": "2014-02-24T08:00:00.000Z",
+      "category": "労政時報",
+      "fetchedAt": "2026-11-30T03:13:41.597Z",
+      "relevanceChecked": true,
+      "storyId": "rosei:CBMiVEFVX3lxTE1NOE5pUk5OcjhSUEF1T0VwQzRJOHdCdUdzSXdkVGpKSkpBeTBiMGpzNjROMXRBS0UtcVFDVDd6MGhUZVNRNjRUVDgzcWsyVGZ3b2VtNg",
+      "summary": "男性労働者が育児休業等を取得する際に受ける嫌がらせや不利益取扱い(パタニティ・ハラスメント)について、企業は防止措置や相談体制の整備が求められます。管理職への研修実施や就業規則への明記など、男性の育児参加を阻害しない職場環境の構築が必要です。",
+      "summarizedAt": "2026-11-30T03:14:20.243Z",
       "isGuideline": false
     },
     {
@@ -19001,6 +19337,20 @@
       "isGuideline": false,
       "storyId": "rosei:CBMiVEFVX3lxTFAwX3dnaHBNajI3TV8xSmFqVXpnQ2kzQjVfVUVYX3kyeTdCNTZHQVJmV1g1ZVBXR0ZoVG9nU2dDV21SSnFsWUVGN1ZRMHFtdlVzZml5OA",
       "relevanceChecked": true
+    },
+    {
+      "id": "rosei:CBMiVEFVX3lxTE5lbjU3dndQWk45dnlobEN4R3U4Z21ZRWV4TkFEZUtSeWc1dTRhOFUtZElaajl3X0djazVwdzNtOEJjTmhZc2VlVkZUOGtBWjh1ZnJvYg",
+      "source": "rosei_news",
+      "title": "年次有給休暇の買上げ",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5lbjU3dndQWk45dnlobEN4R3U4Z21ZRWV4TkFEZUtSeWc1dTRhOFUtZElaajl3X0djazVwdzNtOEJjTmhZc2VlVkZUOGtBWjh1ZnJvYg?oc=5",
+      "publishedAt": "2009-09-18T07:00:00.000Z",
+      "category": "労政時報",
+      "fetchedAt": "2026-11-30T03:13:41.597Z",
+      "relevanceChecked": true,
+      "storyId": "rosei:CBMiVEFVX3lxTE5lbjU3dndQWk45dnlobEN4R3U4Z21ZRWV4TkFEZUtSeWc1dTRhOFUtZElaajl3X0djazVwdzNtOEJjTmhZc2VlVkZUOGtBWjh1ZnJvYg",
+      "summary": "# 年次有給休暇の買上げ\n\n年次有給休暇の買上げは原則として労働基準法違反となるため、企業は法定の年休取得を妨げないよう注意が必要です。ただし退職時の未消化分や法定日数を超える部分については、例外的に買上げが認められる場合があります。",
+      "summarizedAt": "2026-11-30T03:14:31.589Z",
+      "isGuideline": false
     },
     {
       "id": "rosei:CBMiVEFVX3lxTE9WN3QySHd1UUZCV29ER3pOTS1HMEQyVURXaFZ1ZTFpMzZuMDIzNTBVUW90b0lUNUx3R0hmcDBWanllQVlrQWZ4ZHhkNklsQTJCQzFrdg",
