@@ -1,6 +1,369 @@
 {
-  "updatedAt": "2026-11-30T03:14:58.344Z",
+  "updatedAt": "2026-12-01T10:29:19.998Z",
   "items": [
+    {
+      "id": "nikkei:CBMibEFVX3lxTFBNbVlqd09uejMzdk5wenpwVDBwZUlXU01rSHJWRWVYTnIwWXJZY0NLbmZoajVQUXFicmF6eEI4OGduRWFhRkpuTGc3Ml9XUzJzY0x4YmNFT0V1T01vbWFvSVhHZVJTTkhEbEIzNg",
+      "source": "nikkei_news",
+      "title": "愛知労働局長が建設中の「ららアリーナ」視察 労災防止を発信",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBNbVlqd09uejMzdk5wenpwVDBwZUlXU01rSHJWRWVYTnIwWXJZY0NLbmZoajVQUXFicmF6eEI4OGduRWFhRkpuTGc3Ml9XUzJzY0x4YmNFT0V1T01vbWFvSVhHZVJTTkhEbEIzNg?oc=5",
+      "publishedAt": "2026-12-01T10:09:31.000Z",
+      "category": "日経新聞",
+      "fetchedAt": "2026-12-01T10:29:07.564Z",
+      "relevanceChecked": true,
+      "storyId": "nikkei:CBMibEFVX3lxTFBNbVlqd09uejMzdk5wenpwVDBwZUlXU01rSHJWRWVYTnIwWXJZY0NLbmZoajVQUXFicmF6eEI4OGduRWFhRkpuTGc3Ml9XUzJzY0x4YmNFT0V1T01vbWFvSVhHZVJTTkhEbEIzNg",
+      "summary": "愛知労働局長が建設中の「ららアリーナ」視察 労災防止を発信(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-01T10:29:13.222Z",
+      "isGuideline": false
+    },
+    {
+      "id": "nikkei:CBMibEFVX3lxTE44N3VpVzVZbG9FTm1Dd1VySHVHenlxdVlfeDVVVTZ6cTlzTElDcEFEM2VES1VjQnc0d0VZcGtDLXpwU3hoN0ExdjdCRUEzN1c4UXZLS3VIdjhkWEpsX1NTTlNob3VqVGJrdHk2VA",
+      "source": "nikkei_news",
+      "title": "私鉄総連、ベア1万4900円統一要求 定昇含め6.8%賃上げ",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE44N3VpVzVZbG9FTm1Dd1VySHVHenlxdVlfeDVVVTZ6cTlzTElDcEFEM2VES1VjQnc0d0VZcGtDLXpwU3hoN0ExdjdCRUEzN1c4UXZLS3VIdjhkWEpsX1NTTlNob3VqVGJrdHk2VA?oc=5",
+      "publishedAt": "2026-12-01T08:41:37.000Z",
+      "category": "日経新聞",
+      "fetchedAt": "2026-12-01T10:29:07.564Z",
+      "relevanceChecked": true,
+      "storyId": "nikkei:CBMibEFVX3lxTE44N3VpVzVZbG9FTm1Dd1VySHVHenlxdVlfeDVVVTZ6cTlzTElDcEFEM2VES1VjQnc0d0VZcGtDLXpwU3hoN0ExdjdCRUEzN1c4UXZLS3VIdjhkWEpsX1NTTlNob3VqVGJrdHk2VA",
+      "summary": "私鉄総連、ベア1万4900円統一要求 定昇含め6.8%賃上げ(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-01T10:29:15.725Z",
+      "isGuideline": false
+    },
+    {
+      "id": "nikkei:CBMiYkFVX3lxTE02X19kSkFEMUVvYTRJVl9KSnAxMGRETjRVMmlrWmwyX21KVElJd1RYSDlDM285aEV4RnpzaUVvVlBtTFJFM3A5RUdhZE1LcHNtWmZrNVFSczltNm9XMG5hNFF3",
+      "source": "nikkei_news",
+      "title": "大分市(大分県)×その他（金融・証券・保険）の転職・求人検索結果",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE02X19kSkFEMUVvYTRJVl9KSnAxMGRETjRVMmlrWmwyX21KVElJd1RYSDlDM285aEV4RnpzaUVvVlBtTFJFM3A5RUdhZE1LcHNtWmZrNVFSczltNm9XMG5hNFF3?oc=5",
+      "publishedAt": "2026-12-01T07:39:24.000Z",
+      "category": "日経新聞",
+      "fetchedAt": "2026-12-01T10:29:07.564Z",
+      "relevanceChecked": true,
+      "storyId": "nikkei:CBMiYkFVX3lxTE02X19kSkFEMUVvYTRJVl9KSnAxMGRETjRVMmlrWmwyX21KVElJd1RYSDlDM285aEV4RnpzaUVvVlBtTFJFM3A5RUdhZE1LcHNtWmZrNVFSczltNm9XMG5hNFF3",
+      "summary": "大分市(大分県)×その他（金融・証券・保険）の転職・求人検索結果(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-01T10:29:15.850Z",
+      "isGuideline": false
+    },
+    {
+      "id": "nikkei:CBMiYkFVX3lxTE81eC1MZWxFRG03WDhmcUFVMW03MlhQelR3d2xQTFZob2ZoYURpSVc3bVk1THpab3YyR0t4WTY4T0dMT3p6RXJ0MHlwNXFzRXdoQmVBd3lnX0t4Vlh1Y2JvNnVR",
+      "source": "nikkei_news",
+      "title": "糟屋郡志免町(福岡県)×運輸・交通の転職・求人検索結果",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE81eC1MZWxFRG03WDhmcUFVMW03MlhQelR3d2xQTFZob2ZoYURpSVc3bVk1THpab3YyR0t4WTY4T0dMT3p6RXJ0MHlwNXFzRXdoQmVBd3lnX0t4Vlh1Y2JvNnVR?oc=5",
+      "publishedAt": "2026-12-01T07:39:23.000Z",
+      "category": "日経新聞",
+      "fetchedAt": "2026-12-01T10:29:07.564Z",
+      "relevanceChecked": true,
+      "storyId": "nikkei:CBMiYkFVX3lxTE81eC1MZWxFRG03WDhmcUFVMW03MlhQelR3d2xQTFZob2ZoYURpSVc3bVk1THpab3YyR0t4WTY4T0dMT3p6RXJ0MHlwNXFzRXdoQmVBd3lnX0t4Vlh1Y2JvNnVR",
+      "summary": "糟屋郡志免町(福岡県)×運輸・交通の転職・求人検索結果(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-01T10:29:15.977Z",
+      "isGuideline": false
+    },
+    {
+      "id": "nikkei:CBMibEFVX3lxTE9RQmtCM1gwU2NMNEVYZzZhcGhSWDhMYThOSDMyTkl0RkZfVmsyU1RqdDhqd2pPdkVpUE13Zlo4SEQ1UzViVWxzQml1QXZ5WEY3QzZQbmdXeXNUNXgwbEJJamhXZDNLektnMkxzaQ",
+      "source": "nikkei_news",
+      "title": "連合・芳野会長、賃上げ税制縮小「許されず」 国民民主に支援要請",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9RQmtCM1gwU2NMNEVYZzZhcGhSWDhMYThOSDMyTkl0RkZfVmsyU1RqdDhqd2pPdkVpUE13Zlo4SEQ1UzViVWxzQml1QXZ5WEY3QzZQbmdXeXNUNXgwbEJJamhXZDNLektnMkxzaQ?oc=5",
+      "publishedAt": "2026-12-01T05:33:38.000Z",
+      "category": "日経新聞",
+      "fetchedAt": "2026-12-01T10:29:07.564Z",
+      "relevanceChecked": true,
+      "storyId": "nikkei:CBMibEFVX3lxTE9RQmtCM1gwU2NMNEVYZzZhcGhSWDhMYThOSDMyTkl0RkZfVmsyU1RqdDhqd2pPdkVpUE13Zlo4SEQ1UzViVWxzQml1QXZ5WEY3QzZQbmdXeXNUNXgwbEJJamhXZDNLektnMkxzaQ",
+      "summary": "連合・芳野会長、賃上げ税制縮小「許されず」 国民民主に支援要請(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-01T10:29:15.481Z",
+      "isGuideline": false
+    },
+    {
+      "id": "mhlw:https://www.mhlw.go.jp/stf/shinngi_00024.html",
+      "source": "mhlw_news",
+      "title": "第11回労働政策審議会労働条件分科会「組織再編に伴う労働関係の調整に関する部会」(開催案内)",
+      "url": "https://www.mhlw.go.jp/stf/shinngi_00024.html",
+      "publishedAt": "2026-12-01T05:00:00.000Z",
+      "category": "厚労省 報道・新着情報",
+      "fetchedAt": "2026-12-01T10:29:07.794Z",
+      "storyId": "mhlw:https://www.mhlw.go.jp/stf/shinngi_00024.html",
+      "summary": "第11回労働政策審議会労働条件分科会「組織再編に伴う労働関係の調整に関する部会」(開催案内)(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-01T10:29:12.352Z",
+      "stage": "審議会検討",
+      "isGuideline": false
+    },
+    {
+      "id": "nikkei:CBMibEFVX3lxTFByeEtjQmp6MWVac3VpUjlUT3FQbnN1a29kV1Voc2prazFDdUVCNzhNRjN3dFQwNlRQRDJSSTJubGdZQTdBQnpNUkJJQmRXQU1ZdVZJUXhDUU1mYW1GMHBVS0xuMml5Q2tubjQ3SQ",
+      "source": "nikkei_news",
+      "title": "企業収益、中小にも改善広がる 賃上げ持続に追い風",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFByeEtjQmp6MWVac3VpUjlUT3FQbnN1a29kV1Voc2prazFDdUVCNzhNRjN3dFQwNlRQRDJSSTJubGdZQTdBQnpNUkJJQmRXQU1ZdVZJUXhDUU1mYW1GMHBVS0xuMml5Q2tubjQ3SQ?oc=5",
+      "publishedAt": "2026-12-01T03:20:12.000Z",
+      "category": "日経新聞",
+      "fetchedAt": "2026-12-01T10:29:07.564Z",
+      "relevanceChecked": true,
+      "storyId": "nikkei:CBMibEFVX3lxTFByeEtjQmp6MWVac3VpUjlUT3FQbnN1a29kV1Voc2prazFDdUVCNzhNRjN3dFQwNlRQRDJSSTJubGdZQTdBQnpNUkJJQmRXQU1ZdVZJUXhDUU1mYW1GMHBVS0xuMml5Q2tubjQ3SQ",
+      "summary": "企業収益、中小にも改善広がる 賃上げ持続に追い風(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-01T10:29:15.357Z",
+      "isGuideline": false
+    },
+    {
+      "id": "nikkei:CBMiT0FVX3lxTFBZSGZ0OGwtNkJUY3NSMl9VakFzN3ZnM0NZVHlId3VlQmRMYk5qZjZFVW5YV1hfSEdibjNucWZlVjlaaWk3cmRvZlctWmJ0OVk",
+      "source": "nikkei_news",
+      "title": "「賃金動向調査」を日経が解説・最新ニュース一覧",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBZSGZ0OGwtNkJUY3NSMl9VakFzN3ZnM0NZVHlId3VlQmRMYk5qZjZFVW5YV1hfSEdibjNucWZlVjlaaWk3cmRvZlctWmJ0OVk?oc=5",
+      "publishedAt": "2026-12-01T03:09:43.000Z",
+      "category": "日経新聞",
+      "fetchedAt": "2026-12-01T10:29:07.564Z",
+      "relevanceChecked": true,
+      "storyId": "nikkei:CBMiT0FVX3lxTFBZSGZ0OGwtNkJUY3NSMl9VakFzN3ZnM0NZVHlId3VlQmRMYk5qZjZFVW5YV1hfSEdibjNucWZlVjlaaWk3cmRvZlctWmJ0OVk",
+      "summary": "「賃金動向調査」を日経が解説・最新ニュース一覧(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-01T10:29:13.597Z",
+      "isGuideline": true
+    },
+    {
+      "id": "nikkei:CBMiY0FVX3lxTFA0Mlo0WmlQVVFOQzFXTHV6SWcxUWVESEFPTEdkTnhjZG4yOE9oM01pajdZT0kyd1Z2UkJ1cGMwUkFDeFd2OWgwT1Y1VjVEUy0wVHRsYzZmLVdDTlFhVm1hOU1PTQ",
+      "source": "nikkei_news",
+      "title": "【経理】安定企業だが積極的な経営で成長続ける/残業ほぼなし・転勤なしの働き方/実務＋部長補佐",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA0Mlo0WmlQVVFOQzFXTHV6SWcxUWVESEFPTEdkTnhjZG4yOE9oM01pajdZT0kyd1Z2UkJ1cGMwUkFDeFd2OWgwT1Y1VjVEUy0wVHRsYzZmLVdDTlFhVm1hOU1PTQ?oc=5",
+      "publishedAt": "2026-12-01T03:00:06.000Z",
+      "category": "日経新聞",
+      "fetchedAt": "2026-12-01T10:29:07.564Z",
+      "relevanceChecked": true,
+      "storyId": "nikkei:CBMiY0FVX3lxTFA0Mlo0WmlQVVFOQzFXTHV6SWcxUWVESEFPTEdkTnhjZG4yOE9oM01pajdZT0kyd1Z2UkJ1cGMwUkFDeFd2OWgwT1Y1VjVEUy0wVHRsYzZmLVdDTlFhVm1hOU1PTQ",
+      "summary": "【経理】安定企業だが積極的な経営で成長続ける/残業ほぼなし・転勤なしの働き方/実務＋部長補佐(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-01T10:29:15.605Z",
+      "isGuideline": false
+    },
+    {
+      "id": "mhlw:https://www.mhlw.go.jp/stf/newpage_77746.html",
+      "source": "mhlw_news",
+      "title": "第10回労働政策審議会職業安定分科会地方連携部会　議事録",
+      "url": "https://www.mhlw.go.jp/stf/newpage_77746.html",
+      "publishedAt": "2026-12-01T01:02:00.000Z",
+      "category": "厚労省 報道・新着情報",
+      "fetchedAt": "2026-12-01T10:29:07.794Z",
+      "storyId": "mhlw:https://www.mhlw.go.jp/stf/newpage_77746.html",
+      "summary": "第10回労働政策審議会職業安定分科会地方連携部会　議事録(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-01T10:29:12.480Z",
+      "stage": "審議会検討",
+      "isGuideline": false
+    },
+    {
+      "id": "mhlw:https://www.mhlw.go.jp/stf/newpage_77601.html",
+      "source": "mhlw_news",
+      "title": "一般職業紹介状況(令和8年10月分)について",
+      "url": "https://www.mhlw.go.jp/stf/newpage_77601.html",
+      "publishedAt": "2026-11-30T23:30:00.000Z",
+      "category": "厚労省 報道・新着情報",
+      "fetchedAt": "2026-12-01T10:29:07.794Z",
+      "storyId": "mhlw:https://www.mhlw.go.jp/stf/newpage_77601.html",
+      "summary": "一般職業紹介状況(令和8年10月分)について(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-01T10:29:12.602Z",
+      "isGuideline": false
+    },
+    {
+      "id": "rosei:CBMiVEFVX3lxTE5BVkQ5dUV5ODJveURhd1NhTXVYeDE4cUNtam5ERWVna0xKck9sMTFfbk5ZelVsU3VRLXFRcFR3NzVHd2dvVVBuZTE5ck9FbE9fRFU2Tw",
+      "source": "rosei_news",
+      "title": "手帳ない難病患者も算入 障害者雇用率、個別審査で",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5BVkQ5dUV5ODJveURhd1NhTXVYeDE4cUNtam5ERWVna0xKck9sMTFfbk5ZelVsU3VRLXFRcFR3NzVHd2dvVVBuZTE5ck9FbE9fRFU2Tw?oc=5",
+      "publishedAt": "2026-11-30T23:27:19.000Z",
+      "category": "労政時報",
+      "fetchedAt": "2026-12-01T10:29:07.565Z",
+      "relevanceChecked": true,
+      "storyId": "rosei:CBMiVEFVX3lxTE5BVkQ5dUV5ODJveURhd1NhTXVYeDE4cUNtam5ERWVna0xKck9sMTFfbk5ZelVsU3VRLXFRcFR3NzVHd2dvVVBuZTE5ck9FbE9fRFU2Tw",
+      "summary": "手帳ない難病患者も算入 障害者雇用率、個別審査で(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-01T10:29:16.221Z",
+      "isGuideline": false
+    },
+    {
+      "id": "rosei:CBMiVEFVX3lxTFA4elVud0x2LUNDNkhkYXJQcnRhbVozRG55NXBqd0dWM3NRQmlpUEdybVUyQ0gzOGZpc2FPUENYelFkQTJMTG5aMkNaNkx0YWdKOEhfMA",
+      "source": "rosei_news",
+      "title": "裁量労働見直し、本格検討 一部の業務混在認める案 労使議論経て法改正方針 厚労省、健康確保策も",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA4elVud0x2LUNDNkhkYXJQcnRhbVozRG55NXBqd0dWM3NRQmlpUEdybVUyQ0gzOGZpc2FPUENYelFkQTJMTG5aMkNaNkx0YWdKOEhfMA?oc=5",
+      "publishedAt": "2026-11-30T23:27:17.000Z",
+      "category": "労政時報",
+      "fetchedAt": "2026-12-01T10:29:07.565Z",
+      "relevanceChecked": true,
+      "storyId": "rosei:CBMiVEFVX3lxTFA4elVud0x2LUNDNkhkYXJQcnRhbVozRG55NXBqd0dWM3NRQmlpUEdybVUyQ0gzOGZpc2FPUENYelFkQTJMTG5aMkNaNkx0YWdKOEhfMA",
+      "summary": "裁量労働見直し、本格検討 一部の業務混在認める案 労使議論経て法改正方針 厚労省、健康確保策も(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-01T10:29:16.095Z",
+      "isGuideline": false
+    },
+    {
+      "id": "nikkei:CBMibEFVX3lxTE5nS2hJcjlQazJPV3FHMlUxYV96Qi1tSjg0S1UzYldEcFhhaFdualdHeXlQYWJUby15d2Y0TlFlRzFDdnNQVmpVVG1Bazc0bi0xMjFRQmktSVIwSFZUVl9mXzNsYjY0ZTlIRHNtUA",
+      "source": "nikkei_news",
+      "title": "障害者雇用の絆ホールディングス、破綻で透けた制度のゆがみ",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5nS2hJcjlQazJPV3FHMlUxYV96Qi1tSjg0S1UzYldEcFhhaFdualdHeXlQYWJUby15d2Y0TlFlRzFDdnNQVmpVVG1Bazc0bi0xMjFRQmktSVIwSFZUVl9mXzNsYjY0ZTlIRHNtUA?oc=5",
+      "publishedAt": "2026-11-30T20:00:00.000Z",
+      "category": "日経新聞",
+      "fetchedAt": "2026-12-01T10:29:07.564Z",
+      "relevanceChecked": true,
+      "storyId": "nikkei:CBMibEFVX3lxTE5nS2hJcjlQazJPV3FHMlUxYV96Qi1tSjg0S1UzYldEcFhhaFdualdHeXlQYWJUby15d2Y0TlFlRzFDdnNQVmpVVG1Bazc0bi0xMjFRQmktSVIwSFZUVl9mXzNsYjY0ZTlIRHNtUA",
+      "summary": "障害者雇用の絆ホールディングス、破綻で透けた制度のゆがみ(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-01T10:29:13.102Z",
+      "isGuideline": false
+    },
+    {
+      "id": "nikkei:CBMibEFVX3lxTE1UaFpWUHNNRzFCZE5DVGpwdzJuSzY1S3pURUh2V3VTMWJLSW5IWEIzUTd2MHlMQkFxbFM3N2FSbjlQN19PS3ZWOGNsdTJhMzB0Mkc2a1dVd3lJV1FFTHlqWndONG5mVGM0YWw5Rg",
+      "source": "nikkei_news",
+      "title": "訪問介護「新規ムリ」特養「空床でも未稼働」 人手不足で家族に負担",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1UaFpWUHNNRzFCZE5DVGpwdzJuSzY1S3pURUh2V3VTMWJLSW5IWEIzUTd2MHlMQkFxbFM3N2FSbjlQN19PS3ZWOGNsdTJhMzB0Mkc2a1dVd3lJV1FFTHlqWndONG5mVGM0YWw5Rg?oc=5",
+      "publishedAt": "2026-11-30T20:00:00.000Z",
+      "category": "日経新聞",
+      "fetchedAt": "2026-12-01T10:29:07.564Z",
+      "relevanceChecked": true,
+      "storyId": "nikkei:CBMibEFVX3lxTE1UaFpWUHNNRzFCZE5DVGpwdzJuSzY1S3pURUh2V3VTMWJLSW5IWEIzUTd2MHlMQkFxbFM3N2FSbjlQN19PS3ZWOGNsdTJhMzB0Mkc2a1dVd3lJV1FFTHlqWndONG5mVGM0YWw5Rg",
+      "summary": "訪問介護「新規ムリ」特養「空床でも未稼働」 人手不足で家族に負担(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-01T10:29:14.626Z",
+      "isGuideline": false
+    },
+    {
+      "id": "nikkei:CBMibEFVX3lxTE8zY0d2dTVJaHR0N0kta3lpZjR4M1FnMHpZTUN1WTJmcE5nVndMeGkya0k2Vk83ZnlzZ0RuV20tWGV0R0xHamFWQkh2WG1jWm5DaUY1SVFpYm43LUpjNWNBZnExV2JGVVRLQ2Ewcw",
+      "source": "nikkei_news",
+      "title": "東洋製缶GHD 製造現場の構造が賃金格差の要因、配置改革で解消へ",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8zY0d2dTVJaHR0N0kta3lpZjR4M1FnMHpZTUN1WTJmcE5nVndMeGkya0k2Vk83ZnlzZ0RuV20tWGV0R0xHamFWQkh2WG1jWm5DaUY1SVFpYm43LUpjNWNBZnExV2JGVVRLQ2Ewcw?oc=5",
+      "publishedAt": "2026-11-30T15:01:00.000Z",
+      "category": "日経新聞",
+      "fetchedAt": "2026-12-01T10:29:07.564Z",
+      "relevanceChecked": true,
+      "storyId": "nikkei:CBMibEFVX3lxTE8zY0d2dTVJaHR0N0kta3lpZjR4M1FnMHpZTUN1WTJmcE5nVndMeGkya0k2Vk83ZnlzZ0RuV20tWGV0R0xHamFWQkh2WG1jWm5DaUY1SVFpYm43LUpjNWNBZnExV2JGVVRLQ2Ewcw",
+      "summary": "東洋製缶GHD 製造現場の構造が賃金格差の要因、配置改革で解消へ(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-01T10:29:13.342Z",
+      "isGuideline": false
+    },
+    {
+      "id": "mhlw:https://www.mhlw.go.jp/stf/newpage_77705.html",
+      "source": "mhlw_news",
+      "title": "第214回労働政策審議会労働条件分科会　議事録（2026年10月30日）",
+      "url": "https://www.mhlw.go.jp/stf/newpage_77705.html",
+      "publishedAt": "2026-11-30T09:30:00.000Z",
+      "category": "厚労省 報道・新着情報",
+      "fetchedAt": "2026-12-01T10:29:07.794Z",
+      "storyId": "mhlw:https://www.mhlw.go.jp/stf/newpage_77705.html",
+      "summary": "第214回労働政策審議会労働条件分科会　議事録（2026年10月30日）(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-01T10:29:12.732Z",
+      "stage": "審議会検討",
+      "isGuideline": false
+    },
+    {
+      "id": "nikkei:CBMibEFVX3lxTE5EdjBRdUN2T3hJay1wa1FUdDJpSGFONG1aQkJtNmY3ekgzRzVvYUp2bFRtUHU0cXVzNzZkNXhyYkhIaWtOckQ5WGZRMW9tMnZxakhSckhzUnRPQ1ZxSzhQbEUzUWFrQ1dUNXozVQ",
+      "source": "nikkei_news",
+      "title": "27年の群馬県知事選、石田氏が立候補表明 群馬県労働組合会議議長",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5EdjBRdUN2T3hJay1wa1FUdDJpSGFONG1aQkJtNmY3ekgzRzVvYUp2bFRtUHU0cXVzNzZkNXhyYkhIaWtOckQ5WGZRMW9tMnZxakhSckhzUnRPQ1ZxSzhQbEUzUWFrQ1dUNXozVQ?oc=5",
+      "publishedAt": "2026-11-30T08:30:00.000Z",
+      "category": "日経新聞",
+      "fetchedAt": "2026-12-01T10:29:07.564Z",
+      "relevanceChecked": true,
+      "storyId": "nikkei:CBMibEFVX3lxTE5EdjBRdUN2T3hJay1wa1FUdDJpSGFONG1aQkJtNmY3ekgzRzVvYUp2bFRtUHU0cXVzNzZkNXhyYkhIaWtOckQ5WGZRMW9tMnZxakhSckhzUnRPQ1ZxSzhQbEUzUWFrQ1dUNXozVQ",
+      "summary": "27年の群馬県知事選、石田氏が立候補表明 群馬県労働組合会議議長(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-01T10:29:14.252Z",
+      "isGuideline": false
+    },
+    {
+      "id": "nikkei:CBMibEFVX3lxTFB3a1FGd3FYX253S3RCOU43M1k3RVhpQm5zM0VXN256Qm4wNXRKTnN4emFIMWF5ejdLN0syZmpZZk1QZE5pRkUtNk9uMXA5cm4yRFFzOHMxMWw5YjJqQVFnNmVLNTJfcUZPajhpRA",
+      "source": "nikkei_news",
+      "title": "11月の中国景況感、2カ月連続50割れ 受注足踏みで雇用も悪化",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB3a1FGd3FYX253S3RCOU43M1k3RVhpQm5zM0VXN256Qm4wNXRKTnN4emFIMWF5ejdLN0syZmpZZk1QZE5pRkUtNk9uMXA5cm4yRFFzOHMxMWw5YjJqQVFnNmVLNTJfcUZPajhpRA?oc=5",
+      "publishedAt": "2026-11-30T08:14:48.000Z",
+      "category": "日経新聞",
+      "fetchedAt": "2026-12-01T10:29:07.564Z",
+      "relevanceChecked": true,
+      "storyId": "nikkei:CBMibEFVX3lxTFB3a1FGd3FYX253S3RCOU43M1k3RVhpQm5zM0VXN256Qm4wNXRKTnN4emFIMWF5ejdLN0syZmpZZk1QZE5pRkUtNk9uMXA5cm4yRFFzOHMxMWw5YjJqQVFnNmVLNTJfcUZPajhpRA",
+      "summary": "11月の中国景況感、2カ月連続50割れ 受注足踏みで雇用も悪化(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-01T10:29:13.999Z",
+      "isGuideline": false
+    },
+    {
+      "id": "nikkei:CBMiZ0FVX3lxTFBPWkRsamVFMFBJVWhlWXdicGcteTF5SkNvbFFuWlBreGowOTdTdmtqMmpmcWN5cjB1NkhTc2YyeDdtZUthc2d5LUVyZXVybFZWc0FtaXVOU3V5Q0VwWllkZTRUTWJnVUk",
+      "source": "nikkei_news",
+      "title": "「男性が育休？」と渋る上司、江崎グリコや九電は「孫の世話」で意識改革",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBPWkRsamVFMFBJVWhlWXdicGcteTF5SkNvbFFuWlBreGowOTdTdmtqMmpmcWN5cjB1NkhTc2YyeDdtZUthc2d5LUVyZXVybFZWc0FtaXVOU3V5Q0VwWllkZTRUTWJnVUk?oc=5",
+      "publishedAt": "2026-11-30T08:00:00.000Z",
+      "category": "日経新聞",
+      "fetchedAt": "2026-12-01T10:29:07.564Z",
+      "relevanceChecked": true,
+      "storyId": "nikkei:CBMiZ0FVX3lxTFBPWkRsamVFMFBJVWhlWXdicGcteTF5SkNvbFFuWlBreGowOTdTdmtqMmpmcWN5cjB1NkhTc2YyeDdtZUthc2d5LUVyZXVybFZWc0FtaXVOU3V5Q0VwWllkZTRUTWJnVUk",
+      "summary": "「男性が育休？」と渋る上司、江崎グリコや九電は「孫の世話」で意識改革(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-01T10:29:14.506Z",
+      "isGuideline": false
+    },
+    {
+      "id": "nikkei:CBMibEFVX3lxTE1NYWFKQ01lcjZ1S2FNc2J5YmplSnVYdGRLZWhaeEx2aTAyYXVWb19hbUlVc2ZnUUZjWjZacVg5LXRyQk9LRUxwUXROVS1YdndiZ2FWZlplYkxVSFJfZlFrSkduRHc1VUxrZllsTw",
+      "source": "nikkei_news",
+      "title": "長時間勤務で裁量労働除外の規定、企画業務型の4割 厚労省調査",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1NYWFKQ01lcjZ1S2FNc2J5YmplSnVYdGRLZWhaeEx2aTAyYXVWb19hbUlVc2ZnUUZjWjZacVg5LXRyQk9LRUxwUXROVS1YdndiZ2FWZlplYkxVSFJfZlFrSkduRHc1VUxrZllsTw?oc=5",
+      "publishedAt": "2026-11-30T06:31:16.000Z",
+      "category": "日経新聞",
+      "fetchedAt": "2026-12-01T10:29:07.564Z",
+      "relevanceChecked": true,
+      "storyId": "nikkei:CBMibEFVX3lxTE1NYWFKQ01lcjZ1S2FNc2J5YmplSnVYdGRLZWhaeEx2aTAyYXVWb19hbUlVc2ZnUUZjWjZacVg5LXRyQk9LRUxwUXROVS1YdndiZ2FWZlplYkxVSFJfZlFrSkduRHc1VUxrZllsTw",
+      "summary": "長時間勤務で裁量労働除外の規定、企画業務型の4割 厚労省調査(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-01T10:29:13.463Z",
+      "isGuideline": false
+    },
+    {
+      "id": "mhlw:https://www.mhlw.go.jp/stf/newpage_77700.html",
+      "source": "mhlw_news",
+      "title": "第216回労働政策審議会労働条件分科会（資料）",
+      "url": "https://www.mhlw.go.jp/stf/newpage_77700.html",
+      "publishedAt": "2026-11-30T06:00:00.000Z",
+      "category": "厚労省 報道・新着情報",
+      "fetchedAt": "2026-12-01T10:29:07.794Z",
+      "storyId": "mhlw:https://www.mhlw.go.jp/stf/newpage_77700.html",
+      "summary": "第216回労働政策審議会労働条件分科会（資料）(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-01T10:29:12.853Z",
+      "stage": "審議会検討",
+      "isGuideline": false
+    },
+    {
+      "id": "nikkei:CBMibEFVX3lxTE5uS1gxenNuYWlQTWsyZTEyTjhOQ2RuLWZGWGFtUERkYTNZSjYxTHVWRXBzOUk0TkJWVWkyVHU2cHBYRjB5aDFHYWlLWVpPbWYtazVqYm81NVdEU2VHRWRzNHN6elhiRkQwb2lZag",
+      "source": "nikkei_news",
+      "title": "障害者雇用率、手帳ない難病患者も算定対象に リウマチなど376疾病",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5uS1gxenNuYWlQTWsyZTEyTjhOQ2RuLWZGWGFtUERkYTNZSjYxTHVWRXBzOUk0TkJWVWkyVHU2cHBYRjB5aDFHYWlLWVpPbWYtazVqYm81NVdEU2VHRWRzNHN6elhiRkQwb2lZag?oc=5",
+      "publishedAt": "2026-11-30T05:29:05.000Z",
+      "category": "日経新聞",
+      "fetchedAt": "2026-12-01T10:29:07.564Z",
+      "relevanceChecked": true,
+      "storyId": "nikkei:CBMibEFVX3lxTE5uS1gxenNuYWlQTWsyZTEyTjhOQ2RuLWZGWGFtUERkYTNZSjYxTHVWRXBzOUk0TkJWVWkyVHU2cHBYRjB5aDFHYWlLWVpPbWYtazVqYm81NVdEU2VHRWRzNHN6elhiRkQwb2lZag",
+      "summary": "障害者雇用率、手帳ない難病患者も算定対象に リウマチなど376疾病(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-01T10:29:12.975Z",
+      "isGuideline": false
+    },
+    {
+      "id": "nikkei:CBMiY0FVX3lxTE1td3gyM2VfVXJQZTJPOGdSMlhZSFczU291QkxDeVVZb2NNZGh2QzBXSXBaeXdqZ2Z2Z1piZHViT2VxOFRiQm80b0xSdVFnTjg0NGJJeGsxbUZoLUFabGpjZmkyRQ",
+      "source": "nikkei_news",
+      "title": "技能実習生のサポート業務",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1td3gyM2VfVXJQZTJPOGdSMlhZSFczU291QkxDeVVZb2NNZGh2QzBXSXBaeXdqZ2Z2Z1piZHViT2VxOFRiQm80b0xSdVFnTjg0NGJJeGsxbUZoLUFabGpjZmkyRQ?oc=5",
+      "publishedAt": "2026-11-30T02:51:25.000Z",
+      "category": "日経新聞",
+      "fetchedAt": "2026-12-01T10:29:07.564Z",
+      "relevanceChecked": true,
+      "storyId": "nikkei:CBMiY0FVX3lxTE1td3gyM2VfVXJQZTJPOGdSMlhZSFczU291QkxDeVVZb2NNZGh2QzBXSXBaeXdqZ2Z2Z1piZHViT2VxOFRiQm80b0xSdVFnTjg0NGJJeGsxbUZoLUFabGpjZmkyRQ",
+      "summary": "技能実習生のサポート業務(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-01T10:29:14.382Z",
+      "isGuideline": false
+    },
+    {
+      "id": "nikkei:CBMif0FVX3lxTE8yWF9uT1M5SmNETXNHU3ByVmJ0ZVRFVEl5amZhbWRfSUp4bVZRcGtJZmhUSjgtci1hTmVKanBHOHQ1ZEMxcVZVT215T2VVYUV4WWhGU1A3eHlHZjd3dElicG9Rb1YtQXVoa3QzeVhqY1hIRkFGU3JWamU0UFZDbTA",
+      "source": "nikkei_news",
+      "title": "編集者の視点 ｢ドイツ､賃上げと引き換えに賃下げに道｣",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8yWF9uT1M5SmNETXNHU3ByVmJ0ZVRFVEl5amZhbWRfSUp4bVZRcGtJZmhUSjgtci1hTmVKanBHOHQ1ZEMxcVZVT215T2VVYUV4WWhGU1A3eHlHZjd3dElicG9Rb1YtQXVoa3QzeVhqY1hIRkFGU3JWamU0UFZDbTA?oc=5",
+      "publishedAt": "2026-11-29T20:00:00.000Z",
+      "category": "日経新聞",
+      "fetchedAt": "2026-12-01T10:29:07.564Z",
+      "relevanceChecked": true,
+      "storyId": "nikkei:CBMif0FVX3lxTE8yWF9uT1M5SmNETXNHU3ByVmJ0ZVRFVEl5amZhbWRfSUp4bVZRcGtJZmhUSjgtci1hTmVKanBHOHQ1ZEMxcVZVT215T2VVYUV4WWhGU1A3eHlHZjd3dElicG9Rb1YtQXVoa3QzeVhqY1hIRkFGU3JWamU0UFZDbTA",
+      "summary": "編集者の視点 ｢ドイツ､賃上げと引き換えに賃下げに道｣(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-01T10:29:14.132Z",
+      "isGuideline": false
+    },
+    {
+      "id": "nikkei:CBMibEFVX3lxTE8ydW9nS1JuN1QyMDBnRWVvUVdXT3ZJd2hHVEVMczdScGZpYW11VVpGMXJKOEV5R2lyS0F5NmZSajZha3RFOEhiYVFVMV9VNDJUVTNDRFFZZ3FBLUtST2NQNEE1Zy1OdmdnWlZYcQ",
+      "source": "nikkei_news",
+      "title": "英国政府にサイバー攻撃 雇用・年金省、オンラインサービスに障害",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8ydW9nS1JuN1QyMDBnRWVvUVdXT3ZJd2hHVEVMczdScGZpYW11VVpGMXJKOEV5R2lyS0F5NmZSajZha3RFOEhiYVFVMV9VNDJUVTNDRFFZZ3FBLUtST2NQNEE1Zy1OdmdnWlZYcQ?oc=5",
+      "publishedAt": "2026-11-28T22:04:20.000Z",
+      "category": "日経新聞",
+      "fetchedAt": "2026-12-01T10:29:07.564Z",
+      "relevanceChecked": true,
+      "storyId": "nikkei:CBMibEFVX3lxTE8ydW9nS1JuN1QyMDBnRWVvUVdXT3ZJd2hHVEVMczdScGZpYW11VVpGMXJKOEV5R2lyS0F5NmZSajZha3RFOEhiYVFVMV9VNDJUVTNDRFFZZ3FBLUtST2NQNEE1Zy1OdmdnWlZYcQ",
+      "summary": "英国政府にサイバー攻撃 雇用・年金省、オンラインサービスに障害(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-01T10:29:13.865Z",
+      "isGuideline": false
+    },
     {
       "id": "nikkei:CBMibEFVX3lxTE9zc0VMbW5iME1nOGVMRExkb2x6WFhDRkc3TFhtSXIyUlVISWVqVGM1RlNNTENYNGVLRTB1cGVfLU1fVXpHVVZueC00dEV3ZXpERUJNMXZuRTNuTDMzUVdOUndXR2ppTFZaUkh0bQ",
       "source": "nikkei_news",
@@ -13,6 +376,20 @@
       "storyId": "nikkei:CBMibEFVX3lxTE9zc0VMbW5iME1nOGVMRExkb2x6WFhDRkc3TFhtSXIyUlVISWVqVGM1RlNNTENYNGVLRTB1cGVfLU1fVXpHVVZueC00dEV3ZXpERUJNMXZuRTNuTDMzUVdOUndXR2ppTFZaUkh0bQ",
       "summary": "インフレ環境下での春闘において、賃上げを持続可能にするには生産性向上に関する労使協議が不可欠との指摘がなされています。人事・労務担当者は賃上げ交渉と併せて、生産性向上策についても労使で具体的に協議する体制づくりが求められます。",
       "summarizedAt": "2026-11-29T02:54:03.849Z",
+      "isGuideline": false
+    },
+    {
+      "id": "nikkei:CBMibEFVX3lxTE8xZlloZUthaEtQV0dyUTYtMUF3MFZJbWZxV3JtTWlYR2t3dFVUNUo2ZV9jQjdOSzMtaE5lWjQtbWFZZWtIZDNjdlJNREt3LWV0MFl1YjFDbnIzVlo1YWZHQnRGWk5Yd3NXX1d4Qw",
+      "source": "nikkei_news",
+      "title": "中国の長時間労働、若者に不満のマグマ バズる「双休」「007」",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8xZlloZUthaEtQV0dyUTYtMUF3MFZJbWZxV3JtTWlYR2t3dFVUNUo2ZV9jQjdOSzMtaE5lWjQtbWFZZWtIZDNjdlJNREt3LWV0MFl1YjFDbnIzVlo1YWZHQnRGWk5Yd3NXX1d4Qw?oc=5",
+      "publishedAt": "2026-11-28T20:00:00.000Z",
+      "category": "日経新聞",
+      "fetchedAt": "2026-12-01T10:29:07.564Z",
+      "relevanceChecked": true,
+      "storyId": "nikkei:CBMibEFVX3lxTE8xZlloZUthaEtQV0dyUTYtMUF3MFZJbWZxV3JtTWlYR2t3dFVUNUo2ZV9jQjdOSzMtaE5lWjQtbWFZZWtIZDNjdlJNREt3LWV0MFl1YjFDbnIzVlo1YWZHQnRGWk5Yd3NXX1d4Qw",
+      "summary": "中国の長時間労働、若者に不満のマグマ バズる「双休」「007」(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-01T10:29:13.732Z",
       "isGuideline": false
     },
     {
@@ -209,6 +586,34 @@
       "storyId": "nikkei:CBMiZ0FVX3lxTE1MdUpWYzQtTURnb1VJLThjTTZiSGZkemtnbXJEa1RTOUdaRG85eElnTW1PMXZBd0FJMnlfX05hSUZVTkNFUEZjX3VKSWwxZUVWWlBnbFFQVmtGRzlhaHBYb1hEZURxQlk",
       "summary": "Plan・Do・See社が初任給33万円を含む賃金体系を可視化し、将来の昇給額を明示する取り組みを実施しました。自社の賃金制度の透明性向上や採用競争力強化の観点から、賃金テーブルの開示を検討する参考事例となります。",
       "summarizedAt": "2026-11-26T04:01:39.384Z",
+      "isGuideline": false
+    },
+    {
+      "id": "nikkei:CBMibEFVX3lxTE9ycEhDY1RydVVhdmVEUGpuR18yek4xTlJVTmM0eldyX1g5VUxkc3B2X1JGUno5elZzSEFuQU5zVlkzeEZSa2tkdkhTelBoZlhWVG1pcUF5VFFPWDBpdmdBV1dGNU82T0tRcDZveg",
+      "source": "nikkei_news",
+      "title": "酪農ヘルパー誘致へ公営住宅も 岩手・葛巻、人手不足解消へ官民総出",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ycEhDY1RydVVhdmVEUGpuR18yek4xTlJVTmM0eldyX1g5VUxkc3B2X1JGUno5elZzSEFuQU5zVlkzeEZSa2tkdkhTelBoZlhWVG1pcUF5VFFPWDBpdmdBV1dGNU82T0tRcDZveg?oc=5",
+      "publishedAt": "2026-11-25T20:00:00.000Z",
+      "category": "日経新聞",
+      "fetchedAt": "2026-12-01T10:29:07.564Z",
+      "relevanceChecked": true,
+      "storyId": "nikkei:CBMibEFVX3lxTE9ycEhDY1RydVVhdmVEUGpuR18yek4xTlJVTmM0eldyX1g5VUxkc3B2X1JGUno5elZzSEFuQU5zVlkzeEZSa2tkdkhTelBoZlhWVG1pcUF5VFFPWDBpdmdBV1dGNU82T0tRcDZveg",
+      "summary": "酪農ヘルパー誘致へ公営住宅も 岩手・葛巻、人手不足解消へ官民総出(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-01T10:29:14.744Z",
+      "isGuideline": false
+    },
+    {
+      "id": "nikkei:CBMibEFVX3lxTE4ydjVLT0NWY2YwdHRiQ3hYdW9UQ2JCVGhkcWFkbG1HUG5RZnIwRl9keUtmUmVicTZPak5Jc1BGVUxSUjRpN3l1c0MtNmZOWFh4aVNnNTFVa3Vucl9IQ3pha1ZPN2dxQ2tidXhzRw",
+      "source": "nikkei_news",
+      "title": "エンジニア45歳定年説で限界を決めない、「OODA」で自分を更新し続けよう",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4ydjVLT0NWY2YwdHRiQ3hYdW9UQ2JCVGhkcWFkbG1HUG5RZnIwRl9keUtmUmVicTZPak5Jc1BGVUxSUjRpN3l1c0MtNmZOWFh4aVNnNTFVa3Vucl9IQ3pha1ZPN2dxQ2tidXhzRw?oc=5",
+      "publishedAt": "2026-11-25T20:00:00.000Z",
+      "category": "日経新聞",
+      "fetchedAt": "2026-12-01T10:29:07.564Z",
+      "relevanceChecked": true,
+      "storyId": "nikkei:CBMibEFVX3lxTE4ydjVLT0NWY2YwdHRiQ3hYdW9UQ2JCVGhkcWFkbG1HUG5RZnIwRl9keUtmUmVicTZPak5Jc1BGVUxSUjRpN3l1c0MtNmZOWFh4aVNnNTFVa3Vucl9IQ3pha1ZPN2dxQ2tidXhzRw",
+      "summary": "エンジニア45歳定年説で限界を決めない、「OODA」で自分を更新し続けよう(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-01T10:29:15.232Z",
       "isGuideline": false
     },
     {
@@ -1781,6 +2186,20 @@
       "isGuideline": false
     },
     {
+      "id": "rosei:CBMiTkFVX3lxTE9oRHFPUFBteDlOYmkwZkplWlpGSnZlZFNIYzItMXhUZmdoNzA5N09zQmdWSl9tR01GN25mT2JuWU1uREFCckZmakJPRXRtUQ",
+      "source": "rosei_news",
+      "title": "2027年版 モデル賃金・年収と昇給・賞与",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9oRHFPUFBteDlOYmkwZkplWlpGSnZlZFNIYzItMXhUZmdoNzA5N09zQmdWSl9tR01GN25mT2JuWU1uREFCckZmakJPRXRtUQ?oc=5",
+      "publishedAt": "2026-11-02T10:17:15.000Z",
+      "category": "労政時報",
+      "fetchedAt": "2026-12-01T10:29:07.565Z",
+      "relevanceChecked": true,
+      "storyId": "rosei:CBMiTkFVX3lxTE9oRHFPUFBteDlOYmkwZkplWlpGSnZlZFNIYzItMXhUZmdoNzA5N09zQmdWSl9tR01GN25mT2JuWU1uREFCckZmakJPRXRtUQ",
+      "summary": "2027年版 モデル賃金・年収と昇給・賞与(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-01T10:29:17.615Z",
+      "isGuideline": false
+    },
+    {
       "id": "nikkei:CBMibEFVX3lxTFBYTkNNb09BZm5kYXFYVWVvQ2xMZDB5Qm9ISmRraW9iVUhYRnJhUlZDa2RIaTlVMk0wc2VpczlzanBJZktERWk4emlaQ2lPTGhONnJLS2dNWEdLLXRvWGhTQ3dQZ2pWSTJsYjN3OA",
       "source": "nikkei_news",
       "title": "農業・伝統工芸の人手不足にAI活用、企業への支援制度導入 総務省",
@@ -1806,6 +2225,20 @@
       "storyId": "rosei:CBMiTkFVX3lxTE9HcUcxQ3BkeThGa3hDaEx0UEs3cnNMSmt4Zl9WcHhnTHQwcFpCS0U2LWhPRHoydGRMclphQW5zdW9iU3ZVRkZiS2hCZFctUQ",
       "summary": "【要約】\n労政時報が2027年版の賃金資料シリーズ全4冊セットを発刊。人事・労務担当者は、最新の賃金データや動向を把握し、自社の賃金制度の見直しや給与水準の検討に活用できます。\n\n（79字）",
       "summarizedAt": "2026-11-30T03:14:06.909Z",
+      "isGuideline": false
+    },
+    {
+      "id": "rosei:CBMiTkFVX3lxTE9BZ1YzTUJoc0VfTllUNlI2Nkk3dmtSLUNUQ0R5RGhKV2tSWlBrSzZuZ3cyOGdJbWxKWk9PcHRGYW90MXRvSDFpLVFmX2tiQQ",
+      "source": "rosei_news",
+      "title": "2027年版 賃金決定のための物価と生計費資料",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9BZ1YzTUJoc0VfTllUNlI2Nkk3dmtSLUNUQ0R5RGhKV2tSWlBrSzZuZ3cyOGdJbWxKWk9PcHRGYW90MXRvSDFpLVFmX2tiQQ?oc=5",
+      "publishedAt": "2026-11-02T09:50:51.000Z",
+      "category": "労政時報",
+      "fetchedAt": "2026-12-01T10:29:07.565Z",
+      "relevanceChecked": true,
+      "storyId": "rosei:CBMiTkFVX3lxTE9BZ1YzTUJoc0VfTllUNlI2Nkk3dmtSLUNUQ0R5RGhKV2tSWlBrSzZuZ3cyOGdJbWxKWk9PcHRGYW90MXRvSDFpLVFmX2tiQQ",
+      "summary": "2027年版 賃金決定のための物価と生計費資料(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-01T10:29:16.349Z",
       "isGuideline": false
     },
     {
@@ -8571,6 +9004,20 @@
       "isGuideline": false
     },
     {
+      "id": "rosei:CBMiW0FVX3lxTE9jTDhrUGJ5bDMyc3gzRGg0WGlJNWZybWxEbElqSzl6dXZQUXhEUWNCNFhvQXVXcDI0MmVPaGxULVNQUjJtOWtHVzIxZW1iWlNvUDBoR1ZObFNxTW8",
+      "source": "rosei_news",
+      "title": "『賃金制度の基礎知識』",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9jTDhrUGJ5bDMyc3gzRGg0WGlJNWZybWxEbElqSzl6dXZQUXhEUWNCNFhvQXVXcDI0MmVPaGxULVNQUjJtOWtHVzIxZW1iWlNvUDBoR1ZObFNxTW8?oc=5",
+      "publishedAt": "2026-09-01T03:21:21.000Z",
+      "category": "労政時報",
+      "fetchedAt": "2026-12-01T10:29:07.565Z",
+      "relevanceChecked": true,
+      "storyId": "rosei:CBMiW0FVX3lxTE9jTDhrUGJ5bDMyc3gzRGg0WGlJNWZybWxEbElqSzl6dXZQUXhEUWNCNFhvQXVXcDI0MmVPaGxULVNQUjJtOWtHVzIxZW1iWlNvUDBoR1ZObFNxTW8",
+      "summary": "『賃金制度の基礎知識』(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-01T10:29:16.731Z",
+      "isGuideline": false
+    },
+    {
       "id": "mhlw:https://www.mhlw.go.jp/stf/newpage_75855.html",
       "source": "mhlw_news",
       "title": "第91回労働政策審議会雇用環境・均等分科会の資料を掲載しました。",
@@ -11642,6 +12089,20 @@
       "isGuideline": false
     },
     {
+      "id": "rosei:CBMiTkFVX3lxTE1qbkpzaWF3TmR5WXJocUdRY3RVeTNYZC13WHVzVTlJbnI2VlAzOUt3ZjUyeUlWZGNNbEJjdHk2b204bVA1SG5rM3UzMzZndw",
+      "source": "rosei_news",
+      "title": "日本企業のための ジョブ型雇用の法理と運用実務",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1qbkpzaWF3TmR5WXJocUdRY3RVeTNYZC13WHVzVTlJbnI2VlAzOUt3ZjUyeUlWZGNNbEJjdHk2b204bVA1SG5rM3UzMzZndw?oc=5",
+      "publishedAt": "2026-05-13T00:55:59.000Z",
+      "category": "労政時報",
+      "fetchedAt": "2026-12-01T10:29:07.565Z",
+      "relevanceChecked": true,
+      "storyId": "rosei:CBMiTkFVX3lxTE1qbkpzaWF3TmR5WXJocUdRY3RVeTNYZC13WHVzVTlJbnI2VlAzOUt3ZjUyeUlWZGNNbEJjdHk2b204bVA1SG5rM3UzMzZndw",
+      "summary": "日本企業のための ジョブ型雇用の法理と運用実務(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-01T10:29:17.371Z",
+      "isGuideline": false
+    },
+    {
       "id": "rosei:CBMiVEFVX3lxTFB1T3lvZ1NqQm0xU3V3SERFcmNBUzY2c0Rlb1REakYyaXFxQ1FxRU5ZdXZ6dVVTZGp2UGJGU3NuMHBnYTJ6WGp4b0txWHJGS3REV040Yg",
       "source": "rosei_news",
       "title": "春闘賃上げ率５・０５％ 連合傘下、５回目集計",
@@ -11737,6 +12198,20 @@
       "storyId": "rosei:CBMiW0FVX3lxTE8zMDdVUFBoN21VSW1qcW11Uy1BeHNXcFUwb29UZ1dUaUhtQXRLMkRKd3lUbEFPd0xTR3pSVUFQdndhWDZ2WUhnMTVucmE3c01ERUtWczNKQ2lqczA",
       "summary": "【要約】\n製造現場で発生するハラスメント事例を題材とした半日研修プログラムが提供されており、現場特有の状況に即した対応方法を学ぶことができます。\n\n(59文字)",
       "summarizedAt": "2026-09-26T00:27:28.920Z",
+      "isGuideline": false
+    },
+    {
+      "id": "rosei:CBMiVEFVX3lxTFBJV3ozNEo1SkVDbHZWbXkza0dldVN6bk9fbVgwRl9oYzVGa3doOXdkc1RlSFljM3k4N0VtZjQ3NjlyeXRGQUd4ZDFUclBwcWtuN05rXw",
+      "source": "rosei_news",
+      "title": "問題研究 - 厚生労働省「賃金構造基本統計調査」における「年間賞与」の正しい見方・使い方",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBJV3ozNEo1SkVDbHZWbXkza0dldVN6bk9fbVgwRl9oYzVGa3doOXdkc1RlSFljM3k4N0VtZjQ3NjlyeXRGQUd4ZDFUclBwcWtuN05rXw?oc=5",
+      "publishedAt": "2026-05-01T07:00:00.000Z",
+      "category": "労政時報",
+      "fetchedAt": "2026-12-01T10:29:07.565Z",
+      "relevanceChecked": true,
+      "storyId": "rosei:CBMiVEFVX3lxTFBJV3ozNEo1SkVDbHZWbXkza0dldVN6bk9fbVgwRl9oYzVGa3doOXdkc1RlSFljM3k4N0VtZjQ3NjlyeXRGQUd4ZDFUclBwcWtuN05rXw",
+      "summary": "問題研究 - 厚生労働省「賃金構造基本統計調査」における「年間賞与」の正しい見方・使い方(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-01T10:29:18.992Z",
       "isGuideline": false
     },
     {
@@ -12581,6 +13056,20 @@
       "isGuideline": false
     },
     {
+      "id": "rosei:CBMiXEFVX3lxTE9CaXFLU0g1N3JxWVNTYjZuV3MwMG56WVJzRFZHUlU2bFMwOXozTC1vV19FZ2J5RFpwZU9pcjBDanJleHNiU0VaZ3JWYzBZc2pNTEVKSkk4dVVYTno5",
+      "source": "rosei_news",
+      "title": "『オンライン会議・SNS・チャットでのハラスメント防止』",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9CaXFLU0g1N3JxWVNTYjZuV3MwMG56WVJzRFZHUlU2bFMwOXozTC1vV19FZ2J5RFpwZU9pcjBDanJleHNiU0VaZ3JWYzBZc2pNTEVKSkk4dVVYTno5?oc=5",
+      "publishedAt": "2026-02-05T10:14:57.000Z",
+      "category": "労政時報",
+      "fetchedAt": "2026-12-01T10:29:07.565Z",
+      "relevanceChecked": true,
+      "storyId": "rosei:CBMiXEFVX3lxTE9CaXFLU0g1N3JxWVNTYjZuV3MwMG56WVJzRFZHUlU2bFMwOXozTC1vV19FZ2J5RFpwZU9pcjBDanJleHNiU0VaZ3JWYzBZc2pNTEVKSkk4dVVYTno5",
+      "summary": "『オンライン会議・SNS・チャットでのハラスメント防止』(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-01T10:29:19.754Z",
+      "isGuideline": false
+    },
+    {
       "id": "nikkei:CBMibEFVX3lxTFB3Tm5TZVBDQ25uUlJ1MjhfbG9TdTdDWFhIeWI3TGMxRWlZZGtOeUpBM2xqYUFVRDJFd3V4LXVmZ0hqRzBrWGJPeHVYLU4yWE9sR3lKVmdReWFyRkExTFptVTk1N3lXdzNCdzRDMQ",
       "source": "nikkei_news",
       "title": "「人手不足倒産」3年連続過去最多、小規模企業中心に当面高水準続く",
@@ -13141,6 +13630,20 @@
       "relevanceChecked": true
     },
     {
+      "id": "rosei:CBMiVEFVX3lxTFBKRF9HYlRYXzM1NGU2d2JJNFBQV1RfNzJENVZWUE1pbGpTWTl3Y1BFdGJtQjlpdGJ1V2V0SlNNWEJyNXJMWVRTUnVOVGMzNU1aX1RXMA",
+      "source": "rosei_news",
+      "title": "行政解釈・裁判例等も1冊に集約「労働法全書」（令和9年版）",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBKRF9HYlRYXzM1NGU2d2JJNFBQV1RfNzJENVZWUE1pbGpTWTl3Y1BFdGJtQjlpdGJ1V2V0SlNNWEJyNXJMWVRTUnVOVGMzNU1aX1RXMA?oc=5",
+      "publishedAt": "2025-11-17T08:00:00.000Z",
+      "category": "労政時報",
+      "fetchedAt": "2026-12-01T10:29:07.565Z",
+      "relevanceChecked": true,
+      "storyId": "rosei:CBMiVEFVX3lxTFBKRF9HYlRYXzM1NGU2d2JJNFBQV1RfNzJENVZWUE1pbGpTWTl3Y1BFdGJtQjlpdGJ1V2V0SlNNWEJyNXJMWVRTUnVOVGMzNU1aX1RXMA",
+      "summary": "行政解釈・裁判例等も1冊に集約「労働法全書」（令和9年版）(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-01T10:29:17.732Z",
+      "isGuideline": false
+    },
+    {
       "id": "rosei:CBMiVEFVX3lxTE5qR1FKVjEzaVBCZW9YUlRxNThkOENxcnJwWFZvZFJMSnJmZ203NDZJNHp5NTFxbEEtcWxKbGQzdWk5VWp3WkhNTlZMeUF6UmtmOGluUg",
       "source": "rosei_news",
       "title": "管理職賃金の水準・諸格差",
@@ -13181,6 +13684,20 @@
       "isGuideline": false,
       "storyId": "rosei:CBMiVEFVX3lxTE5QMkFMeGV5QlpzSV9XLTVqVUhrVUpFOTRzX3FSSkU1VWc1RHhsdjdsNkhIUWVPZDNpdkZ1b3ZPYlo3bUxfempnNTY5eXoybGx1U3VieA",
       "relevanceChecked": true
+    },
+    {
+      "id": "rosei:CBMiVEFVX3lxTE5zZENuMTdFNmU0eXBaRlRxSF81TUd4NndsMnhNSjgyYTZ1NVcyOTl0dzNCdzBSRnc4NTBnQnUzWXVZWjBzenBWa2lGdW9hQVZRQmttdA",
+      "source": "rosei_news",
+      "title": "2025年度 モデル賃金・年収調査",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5zZENuMTdFNmU0eXBaRlRxSF81TUd4NndsMnhNSjgyYTZ1NVcyOTl0dzNCdzBSRnc4NTBnQnUzWXVZWjBzenBWa2lGdW9hQVZRQmttdA?oc=5",
+      "publishedAt": "2025-11-14T08:00:00.000Z",
+      "category": "労政時報",
+      "fetchedAt": "2026-12-01T10:29:07.565Z",
+      "relevanceChecked": true,
+      "storyId": "rosei:CBMiVEFVX3lxTE5zZENuMTdFNmU0eXBaRlRxSF81TUd4NndsMnhNSjgyYTZ1NVcyOTl0dzNCdzBSRnc4NTBnQnUzWXVZWjBzenBWa2lGdW9hQVZRQmttdA",
+      "summary": "2025年度 モデル賃金・年収調査(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-01T10:29:16.988Z",
+      "isGuideline": false
     },
     {
       "id": "rosei:CBMiVEFVX3lxTE1BNnZacmpoNElMNE5LeUpoU2pybTIyaXJGNWdmZUpfa1E1ckRvY0tzUkV6ZmdtcjJ2eVRjZm5zMHJRNU8zT2hnS3BwVUpSMHEtcVZocA",
@@ -13363,6 +13880,20 @@
       "isGuideline": false,
       "storyId": "rosei:CBMiTkFVX3lxTE5fNWJxbWgtYUZMTnFSaDR0R1hoTks2Wjl0T1dDNlNRZ1V2d0pjallWSEg2akNNa3NZbTBUcDZFMlpzek0tSkVkRlJ1LXc0dw",
       "relevanceChecked": true
+    },
+    {
+      "id": "rosei:CBMiTkFVX3lxTFBhczRuVWszQzZ1WlZoUUhDeEF2MWp3RjQ3NTdiOU42eGppcGtqRDBtVHB3OVdFZ01OeGQyZkpXc0lfVEY1cjMxUnh0VVlYQQ",
+      "source": "rosei_news",
+      "title": "2026年版 賃金・人事データ総覧",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBhczRuVWszQzZ1WlZoUUhDeEF2MWp3RjQ3NTdiOU42eGppcGtqRDBtVHB3OVdFZ01OeGQyZkpXc0lfVEY1cjMxUnh0VVlYQQ?oc=5",
+      "publishedAt": "2025-10-21T00:16:37.000Z",
+      "category": "労政時報",
+      "fetchedAt": "2026-12-01T10:29:07.565Z",
+      "relevanceChecked": true,
+      "storyId": "rosei:CBMiTkFVX3lxTFBhczRuVWszQzZ1WlZoUUhDeEF2MWp3RjQ3NTdiOU42eGppcGtqRDBtVHB3OVdFZ01OeGQyZkpXc0lfVEY1cjMxUnh0VVlYQQ",
+      "summary": "2026年版 賃金・人事データ総覧(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-01T10:29:17.243Z",
+      "isGuideline": false
     },
     {
       "id": "rosei:CBMiVEFVX3lxTE9xZWtKV2RPSWk3TzdUeFR4ZGRhZGc0NjdaZjFWRGNCVHFLaFRJc3U3LUszSG1zYU52ZHVSb0VqaWJwclBxRG1ZaHN4T3M5a0pCQWxjYQ",
@@ -14095,6 +14626,20 @@
       "relevanceChecked": true
     },
     {
+      "id": "rosei:CBMiVEFVX3lxTE5sX3pyV2dlQVpKMmVUNnlkVW40bzJzdW4yTEhfUGJHOGlPWFNvSnpHWk5DMGVJMWJieUFycnJQbUltdDl1YXpzTWhkTDAxc2dkV0JOSg",
+      "source": "rosei_news",
+      "title": "『労働法制度ガイドブック』",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5sX3pyV2dlQVpKMmVUNnlkVW40bzJzdW4yTEhfUGJHOGlPWFNvSnpHWk5DMGVJMWJieUFycnJQbUltdDl1YXpzTWhkTDAxc2dkV0JOSg?oc=5",
+      "publishedAt": "2025-04-11T07:00:00.000Z",
+      "category": "労政時報",
+      "fetchedAt": "2026-12-01T10:29:07.565Z",
+      "relevanceChecked": true,
+      "storyId": "rosei:CBMiVEFVX3lxTE5sX3pyV2dlQVpKMmVUNnlkVW40bzJzdW4yTEhfUGJHOGlPWFNvSnpHWk5DMGVJMWJieUFycnJQbUltdDl1YXpzTWhkTDAxc2dkV0JOSg",
+      "summary": "『労働法制度ガイドブック』(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-01T10:29:16.869Z",
+      "isGuideline": false
+    },
+    {
       "id": "rosei:CBMiW0FVX3lxTE81UjZocVhQTmNleUtGMFFLcTRJOWtIdnBOVFJTN0xHZVpqaDA2Rlg5bjZyMmNBaGcwYU9sRnNKWHNZRWZ2LVFOZlZVNXVVZ0lvSmxsd2pOWDZWbEk",
       "source": "rosei_news",
       "title": "『企業Ｍ＆Ａ時の労働法対応』【半日】",
@@ -14106,6 +14651,20 @@
       "storyId": "rosei:CBMiW0FVX3lxTE81UjZocVhQTmNleUtGMFFLcTRJOWtIdnBOVFJTN0xHZVpqaDA2Rlg5bjZyMmNBaGcwYU9sRnNKWHNZRWZ2LVFOZlZVNXVVZ0lvSmxsd2pOWDZWbEk",
       "summary": "企業のM&A実施時における労働法上の留意点や対応実務を学ぶ半日研修プログラムです。M&A担当者や人事労務担当者は、労働契約承継や労働条件変更等の法的論点を理解し、適切な手続きを習得する必要があります。",
       "summarizedAt": "2026-11-30T03:14:09.916Z",
+      "isGuideline": false
+    },
+    {
+      "id": "rosei:CBMiTkFVX3lxTE9YNTZvdG0tbWNvdVV1LXVaT25iQTdDelpENXBReFdGSWxiWHFFeHEtM3A0V1RIZnE1YmhrQzYwa1JwNjhqbUtMaXVaOGtXQQ",
+      "source": "rosei_news",
+      "title": "1冊でわかる！改正早わかりシリーズ 育児・介護休業法、雇用保険法、次世代法",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9YNTZvdG0tbWNvdVV1LXVaT25iQTdDelpENXBReFdGSWxiWHFFeHEtM3A0V1RIZnE1YmhrQzYwa1JwNjhqbUtMaXVaOGtXQQ?oc=5",
+      "publishedAt": "2025-04-02T02:57:58.000Z",
+      "category": "労政時報",
+      "fetchedAt": "2026-12-01T10:29:07.565Z",
+      "relevanceChecked": true,
+      "storyId": "rosei:CBMiTkFVX3lxTE9YNTZvdG0tbWNvdVV1LXVaT25iQTdDelpENXBReFdGSWxiWHFFeHEtM3A0V1RIZnE1YmhrQzYwa1JwNjhqbUtMaXVaOGtXQQ",
+      "summary": "1冊でわかる！改正早わかりシリーズ 育児・介護休業法、雇用保険法、次世代法(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-01T10:29:18.118Z",
       "isGuideline": false
     },
     {
@@ -15497,6 +16056,20 @@
       "relevanceChecked": true
     },
     {
+      "id": "rosei:CBMiTkFVX3lxTFBPQmhWTDNfQUdNcFVFb1VzclBRSFNuYnlSbjljMlpsc2dWMWEtSGxNcUx2NmVMYVcyOFRiU1ZPU0hBRU9NMk54YzhTMVhFUQ",
+      "source": "rosei_news",
+      "title": "人材を活かす 賃金制度の基本書",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBPQmhWTDNfQUdNcFVFb1VzclBRSFNuYnlSbjljMlpsc2dWMWEtSGxNcUx2NmVMYVcyOFRiU1ZPU0hBRU9NMk54YzhTMVhFUQ?oc=5",
+      "publishedAt": "2024-07-01T01:01:18.000Z",
+      "category": "労政時報",
+      "fetchedAt": "2026-12-01T10:29:07.565Z",
+      "relevanceChecked": true,
+      "storyId": "rosei:CBMiTkFVX3lxTFBPQmhWTDNfQUdNcFVFb1VzclBRSFNuYnlSbjljMlpsc2dWMWEtSGxNcUx2NmVMYVcyOFRiU1ZPU0hBRU9NMk54YzhTMVhFUQ",
+      "summary": "人材を活かす 賃金制度の基本書(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-01T10:29:18.609Z",
+      "isGuideline": false
+    },
+    {
       "id": "rosei:CBMiVEFVX3lxTE95aTZiT1h3RVd4dloyZnk0NHFINmJ1MDNKeEJPYzg0bGU2VTBLSVVFa2lqTUR6dWZyYUk2QUhQMHZJUVFGb2tZR3ZsMUJyWUd5R19xZw",
       "source": "rosei_news",
       "title": "２３道府県、全国平均下回る 春闘賃上げ、中小企業低く 内閣府初のリポート",
@@ -15916,6 +16489,34 @@
       "storyId": "rosei:CBMiVEFVX3lxTFAwOXZZM2x0b0VqcTkxREU4M2ZoWWdZcXY1c1liN0JoT2VMa0tkZHVISWhlejNGN3Q4TnpsRGZ4RWQyRFJTRWx5ZU5zZUx3SmRFUXJQUQ",
       "summary": "特定機能病院の9割が時間外労働の上限規制を守れていない実態が調査で判明しました。医師の働き方改革への対応として、業務移管や複数主治医制などの取り組みが進められているものの、規制遵守には依然課題が残っています。",
       "summarizedAt": "2026-09-11T22:14:28.200Z",
+      "isGuideline": false
+    },
+    {
+      "id": "rosei:CBMiTkFVX3lxTE9lZTJidGQwTzFMWFA3UFF2Tk9EZGJQd0lqMFhLMC1oV2stZU9sa291RlpURmEtdExJb2tBeFNHZnl4cUlNX2x3Y2tMcGt0QQ",
+      "source": "rosei_news",
+      "title": "障害者雇用促進法の逐条解説",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9lZTJidGQwTzFMWFA3UFF2Tk9EZGJQd0lqMFhLMC1oV2stZU9sa291RlpURmEtdExJb2tBeFNHZnl4cUlNX2x3Y2tMcGt0QQ?oc=5",
+      "publishedAt": "2024-03-07T00:30:22.000Z",
+      "category": "労政時報",
+      "fetchedAt": "2026-12-01T10:29:07.565Z",
+      "relevanceChecked": true,
+      "storyId": "rosei:CBMiTkFVX3lxTE9lZTJidGQwTzFMWFA3UFF2Tk9EZGJQd0lqMFhLMC1oV2stZU9sa291RlpURmEtdExJb2tBeFNHZnl4cUlNX2x3Y2tMcGt0QQ",
+      "summary": "障害者雇用促進法の逐条解説(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-01T10:29:18.736Z",
+      "isGuideline": true
+    },
+    {
+      "id": "rosei:CBMiTkFVX3lxTE9rMllBVnJEWXpNbnhCMFZYOThRTWlLdkhiZXF1R19TRmJhTy04TVFWWno1WjY5a1ZsWVA1eUh3Y2lfTUcxWGZ5d002dUpVZw",
+      "source": "rosei_news",
+      "title": "改訂15版 労働保険徴収法",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9rMllBVnJEWXpNbnhCMFZYOThRTWlLdkhiZXF1R19TRmJhTy04TVFWWno1WjY5a1ZsWVA1eUh3Y2lfTUcxWGZ5d002dUpVZw?oc=5",
+      "publishedAt": "2024-03-07T00:27:43.000Z",
+      "category": "労政時報",
+      "fetchedAt": "2026-12-01T10:29:07.565Z",
+      "relevanceChecked": true,
+      "storyId": "rosei:CBMiTkFVX3lxTE9rMllBVnJEWXpNbnhCMFZYOThRTWlLdkhiZXF1R19TRmJhTy04TVFWWno1WjY5a1ZsWVA1eUh3Y2lfTUcxWGZ5d002dUpVZw",
+      "summary": "改訂15版 労働保険徴収法(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-01T10:29:18.373Z",
       "isGuideline": false
     },
     {
@@ -16564,6 +17165,20 @@
       "relevanceChecked": true
     },
     {
+      "id": "rosei:CBMiVEFVX3lxTE9mMFY0VEdMby12S2RLLWNqWk9wN1BzWkljeDZPYjNpSS00VV9ZZ21KU2xMM0ZqYVIxcVJmYmdmSFlYZlNRMEg2eUVaemw0S2dtSVE4bw",
+      "source": "rosei_news",
+      "title": "賃上げ税制、30年まで延長 子育て支援企業の優遇新設 経産省の税制改正要望",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9mMFY0VEdMby12S2RLLWNqWk9wN1BzWkljeDZPYjNpSS00VV9ZZ21KU2xMM0ZqYVIxcVJmYmdmSFlYZlNRMEg2eUVaemw0S2dtSVE4bw?oc=5",
+      "publishedAt": "2023-08-15T07:00:00.000Z",
+      "category": "労政時報",
+      "fetchedAt": "2026-12-01T10:29:07.565Z",
+      "relevanceChecked": true,
+      "storyId": "rosei:CBMiVEFVX3lxTE9mMFY0VEdMby12S2RLLWNqWk9wN1BzWkljeDZPYjNpSS00VV9ZZ21KU2xMM0ZqYVIxcVJmYmdmSFlYZlNRMEg2eUVaemw0S2dtSVE4bw",
+      "summary": "賃上げ税制、30年まで延長 子育て支援企業の優遇新設 経産省の税制改正要望(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-01T10:29:19.995Z",
+      "isGuideline": false
+    },
+    {
       "id": "rosei:CBMiW0FVX3lxTE44ZEhUZEx1MHZvS3BxdFVuelp2cS1DeXhVYnBhay16TkJ6TUEzN3MtNFctcWJ0VEtZbllGNkVZeVN6bXVRUjNFSkQ4UHh1SWZ1SkRxZE5ScnhwRDg",
       "source": "rosei_news",
       "title": "『労働時間管理の基本と実務』完全版",
@@ -16998,6 +17613,20 @@
       "isGuideline": false
     },
     {
+      "id": "rosei:CBMiWkFVX3lxTFBYa05ZaDBKUmJSQkJqQmY0RmN5VHFHTXB0YjNxVkVJMk8yakpqamlqREZqeWMwclVfSkhSbmFSTEZQYXBUdzUwcEJONTJ0dEZ5bFRLdXVjaXBTdw",
+      "source": "rosei_news",
+      "title": "『同一労働同一賃金を踏まえた６０歳以降の再雇用制度・規程の見直し・運用の実務』",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBYa05ZaDBKUmJSQkJqQmY0RmN5VHFHTXB0YjNxVkVJMk8yakpqamlqREZqeWMwclVfSkhSbmFSTEZQYXBUdzUwcEJONTJ0dEZ5bFRLdXVjaXBTdw?oc=5",
+      "publishedAt": "2022-12-08T04:52:51.000Z",
+      "category": "労政時報",
+      "fetchedAt": "2026-12-01T10:29:07.565Z",
+      "relevanceChecked": true,
+      "storyId": "rosei:CBMiWkFVX3lxTFBYa05ZaDBKUmJSQkJqQmY0RmN5VHFHTXB0YjNxVkVJMk8yakpqamlqREZqeWMwclVfSkhSbmFSTEZQYXBUdzUwcEJONTJ0dEZ5bFRLdXVjaXBTdw",
+      "summary": "『同一労働同一賃金を踏まえた６０歳以降の再雇用制度・規程の見直し・運用の実務』(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-01T10:29:17.970Z",
+      "isGuideline": false
+    },
+    {
       "id": "rosei:CBMiVEFVX3lxTE9hek5BZndiaE51MW1QN1JWMVR1Qk4tZEs2X2VhdGhuZXlvY3FMZ0xlY1BsV0RPaU1ZNkZuWHFsZ2J2elNISzE0Q0w4RWZLQVZhUzlBLQ",
       "source": "rosei_news",
       "title": "賃上げ５％要求、正式決定 来年春闘へ、連合中央委 物価上昇で水準引き上げ",
@@ -17124,6 +17753,20 @@
       "isGuideline": false
     },
     {
+      "id": "rosei:CBMiWkFVX3lxTFBxc0RQbUdpSUpTZHdZV2dJNUwtTm41ejlXNGpZR2MxclNpYVJPV1VPazAxRDBMV2hxcGlmU1ZVQzRuSnEydTJPa2h0NGhDd1dWTW1aQlRYeGstQQ",
+      "source": "rosei_news",
+      "title": "『労働基準法の基礎知識』",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBxc0RQbUdpSUpTZHdZV2dJNUwtTm41ejlXNGpZR2MxclNpYVJPV1VPazAxRDBMV2hxcGlmU1ZVQzRuSnEydTJPa2h0NGhDd1dWTW1aQlRYeGstQQ?oc=5",
+      "publishedAt": "2022-09-08T18:09:09.000Z",
+      "category": "労政時報",
+      "fetchedAt": "2026-12-01T10:29:07.565Z",
+      "relevanceChecked": true,
+      "storyId": "rosei:CBMiWkFVX3lxTFBxc0RQbUdpSUpTZHdZV2dJNUwtTm41ejlXNGpZR2MxclNpYVJPV1VPazAxRDBMV2hxcGlmU1ZVQzRuSnEydTJPa2h0NGhDd1dWTW1aQlRYeGstQQ",
+      "summary": "『労働基準法の基礎知識』(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-01T10:29:19.873Z",
+      "isGuideline": false
+    },
+    {
       "id": "rosei:CBMiWkFVX3lxTE10LUJTd204VEo2VDlna3R3UEM5aVFlRW9nNEFsNnRsVmF3b3B5Z2VjMjNOc2owM3l5NEE5bHJwOEZQX0x5azRWTFRYcEl1a3lfaHZfd0o0eHEzQQ",
       "source": "rosei_news",
       "title": "『超実践：ハラスメント相談・調査対応の実務』【半日】",
@@ -17149,6 +17792,20 @@
       "summary": "【要約】\nカスタマーハラスメント対策に関する半日研修またはセミナーの開催案内。顧客からの迷惑行為への企業としての対応方法を学ぶ内容で、人事労務担当者が従業員保護のための実務的な対策を習得できる機会となる。\n\n(95字)",
       "summarizedAt": "2026-09-06T22:13:16.269Z",
       "storyId": "rosei:CBMiWkFVX3lxTE5zRUNGeW5wMUpsUUpCQnJCMGwxRmhncGtGMzhtTDRoN0NfcHBmakRUSWxtN1puRUl6Qm9FeDVHM0JvZzJtcnNGUDg3ZElBSWI2QTlUT3ZnTXBuZw",
+      "isGuideline": false
+    },
+    {
+      "id": "rosei:CBMiTEFVX3lxTE1BMkpnSUdZNkVfbjhxYThXb2RaVzAzcTBxVWdYTUFRenJZUDJKc0RJYzZRQTRQYTdycXRaTlZGWElBM3BPQXlxVE9xbDQ",
+      "source": "rosei_news",
+      "title": "八訂新版 労働者災害補償保険法",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1BMkpnSUdZNkVfbjhxYThXb2RaVzAzcTBxVWdYTUFRenJZUDJKc0RJYzZRQTRQYTdycXRaTlZGWElBM3BPQXlxVE9xbDQ?oc=5",
+      "publishedAt": "2022-08-03T02:06:47.000Z",
+      "category": "労政時報",
+      "fetchedAt": "2026-12-01T10:29:07.565Z",
+      "relevanceChecked": true,
+      "storyId": "rosei:CBMiTEFVX3lxTE1BMkpnSUdZNkVfbjhxYThXb2RaVzAzcTBxVWdYTUFRenJZUDJKc0RJYzZRQTRQYTdycXRaTlZGWElBM3BPQXlxVE9xbDQ",
+      "summary": "八訂新版 労働者災害補償保険法(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-01T10:29:17.484Z",
       "isGuideline": false
     },
     {
@@ -17320,6 +17977,20 @@
       "isGuideline": false
     },
     {
+      "id": "rosei:CBMiVEFVX3lxTE1DQndKTVgyNmZFeUlFSkd3d1hmd1dicVJzcWo3M1ZYOWVtSTlBMVhtUHJKR1BEN1NPMFRDU3ZoV21lQnRzakdjeDdkRHdQOXY4Rzk1UQ",
+      "source": "rosei_news",
+      "title": "賃金カーブ",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1DQndKTVgyNmZFeUlFSkd3d1hmd1dicVJzcWo3M1ZYOWVtSTlBMVhtUHJKR1BEN1NPMFRDU3ZoV21lQnRzakdjeDdkRHdQOXY4Rzk1UQ?oc=5",
+      "publishedAt": "2022-06-20T09:07:21.000Z",
+      "category": "労政時報",
+      "fetchedAt": "2026-12-01T10:29:07.565Z",
+      "relevanceChecked": true,
+      "storyId": "rosei:CBMiVEFVX3lxTE1DQndKTVgyNmZFeUlFSkd3d1hmd1dicVJzcWo3M1ZYOWVtSTlBMVhtUHJKR1BEN1NPMFRDU3ZoV21lQnRzakdjeDdkRHdQOXY4Rzk1UQ",
+      "summary": "賃金カーブ(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-01T10:29:18.493Z",
+      "isGuideline": false
+    },
+    {
       "id": "rosei:CBMiVEFVX3lxTFBfQWhuY1ZDd1BpVl8yV21lWVdHWEhlVzBsRDFVMDNPRDBfSkZhT3NLUkZuOWlxcURMNmY4dlJ1U1k4bWNhUWUtNVhRaUZhMjM5cGNxUA",
       "source": "rosei_news",
       "title": "変形労働時間制",
@@ -17376,6 +18047,20 @@
       "isGuideline": false
     },
     {
+      "id": "rosei:CBMiTEFVX3lxTE42aVNEVXNmZ2ZKazFWb2VaN0N2clZEcWFUcVZqbzY1Tl83aUxrZEEzVVBXVkJneEJVVUFEM1c3ZmpGQ0lYb2FWRDlwTnM",
+      "source": "rosei_news",
+      "title": "九訂版 高年齢者雇用安定法の実務解説",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE42aVNEVXNmZ2ZKazFWb2VaN0N2clZEcWFUcVZqbzY1Tl83aUxrZEEzVVBXVkJneEJVVUFEM1c3ZmpGQ0lYb2FWRDlwTnM?oc=5",
+      "publishedAt": "2022-05-31T09:43:27.000Z",
+      "category": "労政時報",
+      "fetchedAt": "2026-12-01T10:29:07.565Z",
+      "relevanceChecked": true,
+      "storyId": "rosei:CBMiTEFVX3lxTE42aVNEVXNmZ2ZKazFWb2VaN0N2clZEcWFUcVZqbzY1Tl83aUxrZEEzVVBXVkJneEJVVUFEM1c3ZmpGQ0lYb2FWRDlwTnM",
+      "summary": "九訂版 高年齢者雇用安定法の実務解説(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-01T10:29:17.107Z",
+      "isGuideline": true
+    },
+    {
       "id": "rosei:CBMiVEFVX3lxTE5qcWlScGZ0ZTB4UWU5dS1Qa2kzNkdyQ255QmNWLVBvZmRCcnU2aGJZV2dJNFAwOVVzekpkRzd0TTlPTHdXSUlndXVDMWRySFRCcGM3bw",
       "source": "rosei_news",
       "title": "遅刻、早退等の時間の賃金計算",
@@ -17429,6 +18114,20 @@
       "storyId": "nikkei:CBMiX0FVX3lxTFBQbXV4clJ6cGRPN3pEc2lZZWJwVFRzM1pNejRQWTV0TEQ0bG1Qd2NacFJWS2pjT1ZuV2pIb1dRTlFsRU1MNURjaFFDTlo4Rk9ZbTNNbU1SUHEtN3l4VjNB",
       "summary": "# 要約\n\n女性活躍推進の取り組みにおいて、ハラスメントが阻害要因となっている実態が指摘されています。人事・労務担当者は、女性登用とハラスメント防止策を一体的に進める必要があります。\n\n(90字)",
       "summarizedAt": "2026-09-19T22:13:26.260Z",
+      "isGuideline": false
+    },
+    {
+      "id": "rosei:CBMiWkFVX3lxTE5ZNS03MTJ3RVNmcndTdkdPYVpWZEFoUnA4M2tsOUVGbV9KMTlpZkxkajZNUm5ldFVKcVNwMS1wMDdpd2UtbDhCTl96d19ibFl4ZEhFWkRhd19kdw",
+      "source": "rosei_news",
+      "title": "『賃金制度の基礎知識』",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ZNS03MTJ3RVNmcndTdkdPYVpWZEFoUnA4M2tsOUVGbV9KMTlpZkxkajZNUm5ldFVKcVNwMS1wMDdpd2UtbDhCTl96d19ibFl4ZEhFWkRhd19kdw?oc=5",
+      "publishedAt": "2022-04-25T15:32:57.000Z",
+      "category": "労政時報",
+      "fetchedAt": "2026-12-01T10:29:07.565Z",
+      "relevanceChecked": true,
+      "storyId": "rosei:CBMiWkFVX3lxTE5ZNS03MTJ3RVNmcndTdkdPYVpWZEFoUnA4M2tsOUVGbV9KMTlpZkxkajZNUm5ldFVKcVNwMS1wMDdpd2UtbDhCTl96d19ibFl4ZEhFWkRhd19kdw",
+      "summary": "『賃金制度の基礎知識』(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-01T10:29:18.251Z",
       "isGuideline": false
     },
     {
@@ -17488,6 +18187,20 @@
       "isGuideline": false
     },
     {
+      "id": "rosei:CBMiWkFVX3lxTE5IXzFIQXZxLTNBYzlFSlhjSDhiVUtHRG1qTEt0ZXpYOEE2UnVGdG51NFVFRWtRbXZlalk5SENhQ0NIRFhhR01kZDJzNFd4RUJkR2E2Y1FRY2JqQQ",
+      "source": "rosei_news",
+      "title": "『労働時間管理の基本と実務』完全版",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5IXzFIQXZxLTNBYzlFSlhjSDhiVUtHRG1qTEt0ZXpYOEE2UnVGdG51NFVFRWtRbXZlalk5SENhQ0NIRFhhR01kZDJzNFd4RUJkR2E2Y1FRY2JqQQ?oc=5",
+      "publishedAt": "2022-04-05T07:34:15.000Z",
+      "category": "労政時報",
+      "fetchedAt": "2026-12-01T10:29:07.565Z",
+      "relevanceChecked": true,
+      "storyId": "rosei:CBMiWkFVX3lxTE5IXzFIQXZxLTNBYzlFSlhjSDhiVUtHRG1qTEt0ZXpYOEE2UnVGdG51NFVFRWtRbXZlalk5SENhQ0NIRFhhR01kZDJzNFd4RUJkR2E2Y1FRY2JqQQ",
+      "summary": "『労働時間管理の基本と実務』完全版(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-01T10:29:19.118Z",
+      "isGuideline": false
+    },
+    {
       "id": "rosei:CBMiTEFVX3lxTE1ra2NEaXJPdlFoMGpYRE5rNDlreG9oUVYwSWJtMloyOVlycUMxZzhXOHBtcU9tOXg2WlE5ampvRHFxaFp5RzJkQ1p1c1U",
       "source": "rosei_news",
       "title": "第2版 実務コンメンタール労働基準法・労働契約法",
@@ -17516,6 +18229,20 @@
       "isGuideline": true
     },
     {
+      "id": "rosei:CBMiTEFVX3lxTE9NYnE2TXpWaFlVLTJLVnVjRnowdWhtMXgxa3ZURm92RDdBeXZGSm9YbjZ2VzJKRllBbVYyM2RVX1BIY1kyV2c0ZU9ZVkU",
+      "source": "rosei_news",
+      "title": "1冊でわかる！改正早わかりシリーズ 高年齢者雇用安定法",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9NYnE2TXpWaFlVLTJLVnVjRnowdWhtMXgxa3ZURm92RDdBeXZGSm9YbjZ2VzJKRllBbVYyM2RVX1BIY1kyV2c0ZU9ZVkU?oc=5",
+      "publishedAt": "2022-04-05T07:06:14.000Z",
+      "category": "労政時報",
+      "fetchedAt": "2026-12-01T10:29:07.565Z",
+      "relevanceChecked": true,
+      "storyId": "rosei:CBMiTEFVX3lxTE9NYnE2TXpWaFlVLTJLVnVjRnowdWhtMXgxa3ZURm92RDdBeXZGSm9YbjZ2VzJKRllBbVYyM2RVX1BIY1kyV2c0ZU9ZVkU",
+      "summary": "1冊でわかる！改正早わかりシリーズ 高年齢者雇用安定法(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-01T10:29:17.852Z",
+      "isGuideline": false
+    },
+    {
       "id": "rosei:CBMiTEFVX3lxTE9TZkVTVXRvT2k5SEs4cUo3cWxvQjFtRENMdDFiMnJZVHpuUVdTYWpEdXRKT1dfZFU3dDZCN3hnSU1JN1hmQTNzcUJXZ1k",
       "source": "rosei_news",
       "title": "第4版 初任者・職場管理者のための労働基準法の本",
@@ -17527,6 +18254,20 @@
       "summary": "労働基準法の初学者および現場の管理職向けに、法律の基本事項を解説した書籍の第4版。人事労務担当者が新任者や管理職への教育・研修を行う際の参考資料として活用できる内容となっている。",
       "summarizedAt": "2026-09-04T22:14:22.542Z",
       "storyId": "rosei:CBMiTEFVX3lxTE9TZkVTVXRvT2k5SEs4cUo3cWxvQjFtRENMdDFiMnJZVHpuUVdTYWpEdXRKT1dfZFU3dDZCN3hnSU1JN1hmQTNzcUJXZ1k",
+      "isGuideline": false
+    },
+    {
+      "id": "rosei:CBMiTEFVX3lxTFBMYXBjazZfQXEtanI1NGxMYzlLQ1lIZUVtWGN4cmNOQlZmR291aHBzeERDRGpjVURvNXpETW5GR3JfOWpfZXBzRk9KQ24",
+      "source": "rosei_news",
+      "title": "第2版 これ1冊でぜんぶわかる！労働時間制度と36協定",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBMYXBjazZfQXEtanI1NGxMYzlLQ1lIZUVtWGN4cmNOQlZmR291aHBzeERDRGpjVURvNXpETW5GR3JfOWpfZXBzRk9KQ24?oc=5",
+      "publishedAt": "2022-04-05T07:00:48.000Z",
+      "category": "労政時報",
+      "fetchedAt": "2026-12-01T10:29:07.565Z",
+      "relevanceChecked": true,
+      "storyId": "rosei:CBMiTEFVX3lxTFBMYXBjazZfQXEtanI1NGxMYzlLQ1lIZUVtWGN4cmNOQlZmR291aHBzeERDRGpjVURvNXpETW5GR3JfOWpfZXBzRk9KQ24",
+      "summary": "第2版 これ1冊でぜんぶわかる！労働時間制度と36協定(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-01T10:29:19.626Z",
       "isGuideline": false
     },
     {
@@ -17544,6 +18285,20 @@
       "isGuideline": false
     },
     {
+      "id": "rosei:CBMiTEFVX3lxTE1jNlZHajhqSEc1YTdVOEI5QlhwUlRTZjRwamRuNHZlX3Z4SVNrM1dLUUNDQ1dGSnBQaDhrZTBmd3lpVWlFTkRMTWVqNzY",
+      "source": "rosei_news",
+      "title": "第2版 同一労働同一賃金対応の手引き",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1jNlZHajhqSEc1YTdVOEI5QlhwUlRTZjRwamRuNHZlX3Z4SVNrM1dLUUNDQ1dGSnBQaDhrZTBmd3lpVWlFTkRMTWVqNzY?oc=5",
+      "publishedAt": "2022-04-04T15:33:46.000Z",
+      "category": "労政時報",
+      "fetchedAt": "2026-12-01T10:29:07.565Z",
+      "relevanceChecked": true,
+      "storyId": "rosei:CBMiTEFVX3lxTE1jNlZHajhqSEc1YTdVOEI5QlhwUlRTZjRwamRuNHZlX3Z4SVNrM1dLUUNDQ1dGSnBQaDhrZTBmd3lpVWlFTkRMTWVqNzY",
+      "summary": "第2版 同一労働同一賃金対応の手引き(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-01T10:29:19.241Z",
+      "isGuideline": true
+    },
+    {
       "id": "rosei:CBMiTEFVX3lxTE5PT0RpV3hJQjUwRVlNWXM2TmJGT2xTaDdIcWs3QzRuTlBLSVIxTERNbjVxQ1lJWEh3VFZOdnlFVEJra0R2Sm5GbkxlM00",
       "source": "rosei_news",
       "title": "働き方改革時代の規程集",
@@ -17555,6 +18310,20 @@
       "summary": "「働き方改革時代の規程集」は、働き方改革関連法に対応した就業規則や社内規程の整備・見直しに関する参考資料と考えられます。人事労務担当者は自社の規程が法改正に適合しているか確認し、必要に応じて改定を検討すべきです。",
       "summarizedAt": "2026-09-04T22:14:19.252Z",
       "storyId": "rosei:CBMiTEFVX3lxTE5PT0RpV3hJQjUwRVlNWXM2TmJGT2xTaDdIcWs3QzRuTlBLSVIxTERNbjVxQ1lJWEh3VFZOdnlFVEJra0R2Sm5GbkxlM00",
+      "isGuideline": false
+    },
+    {
+      "id": "rosei:CBMiTEFVX3lxTE5kbG9qT1cwazVKN0lZN3JOUTcxY3d0QVlhbTMxVVN3TEttUlFUSFdTUVUyN01yNDFJYndVZUhGNEliQmUwQXA0UW4tZlc",
+      "source": "rosei_news",
+      "title": "これ1冊で安心！働き方改革法の実務がしっかりとわかる本",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5kbG9qT1cwazVKN0lZN3JOUTcxY3d0QVlhbTMxVVN3TEttUlFUSFdTUVUyN01yNDFJYndVZUhGNEliQmUwQXA0UW4tZlc?oc=5",
+      "publishedAt": "2022-04-04T08:46:28.000Z",
+      "category": "労政時報",
+      "fetchedAt": "2026-12-01T10:29:07.565Z",
+      "relevanceChecked": true,
+      "storyId": "rosei:CBMiTEFVX3lxTE5kbG9qT1cwazVKN0lZN3JOUTcxY3d0QVlhbTMxVVN3TEttUlFUSFdTUVUyN01yNDFJYndVZUhGNEliQmUwQXA0UW4tZlc",
+      "summary": "これ1冊で安心！働き方改革法の実務がしっかりとわかる本(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-01T10:29:16.467Z",
       "isGuideline": false
     },
     {
@@ -17639,6 +18408,20 @@
       "storyId": "rosei:CBMiTEFVX3lxTE9VQkZLdlg3TEt6bWRoWGVoTDdlZnA2N2NsOXBRZGkzTXNZdFN0bFFjZl83TmNUNTI2M0xhWlNheVpNZmttaU9sdEtzbDU",
       "summary": "労働基準法の令和3年版の下巻が発行されました。最新の法改正内容や行政解釈を反映した内容となっているため、労務管理の実務対応や就業規則の見直しを行う際の参考資料として活用することが推奨されます。",
       "summarizedAt": "2026-11-30T03:14:28.769Z",
+      "isGuideline": false
+    },
+    {
+      "id": "rosei:CBMiTEFVX3lxTE5VM1lITHRGaTBVeUpreXEyXzRYY3psNzZpTTlQOERrWU9IUGZIdEJndXRFTGpBMzhOZjVXSlV4S1FqSkdZdURVQV80VTg",
+      "source": "rosei_news",
+      "title": "ジョブ型雇用入門",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5VM1lITHRGaTBVeUpreXEyXzRYY3psNzZpTTlQOERrWU9IUGZIdEJndXRFTGpBMzhOZjVXSlV4S1FqSkdZdURVQV80VTg?oc=5",
+      "publishedAt": "2022-04-04T00:37:52.000Z",
+      "category": "労政時報",
+      "fetchedAt": "2026-12-01T10:29:07.565Z",
+      "relevanceChecked": true,
+      "storyId": "rosei:CBMiTEFVX3lxTE5VM1lITHRGaTBVeUpreXEyXzRYY3psNzZpTTlQOERrWU9IUGZIdEJndXRFTGpBMzhOZjVXSlV4S1FqSkdZdURVQV80VTg",
+      "summary": "ジョブ型雇用入門(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-01T10:29:19.366Z",
       "isGuideline": false
     },
     {
@@ -17807,6 +18590,20 @@
       "storyId": "rosei:CBMiVEFVX3lxTE1tMVZ1NzZ1TktjcEJqek90R1cyR3VET293aEtvUTE0anFfaFJkZlNBekVKWXZGMnFhMXJNSjcyUFJjUzhqOEdCY1JZdThUNnBZd3BxRg",
       "summary": "労働条件を定める就業規則・労働協約・労働契約の三者について、それぞれの効力関係や優先順位、適用場面における違いを理解し、自社の規程類が法的に適切な体系となっているか確認する必要があります。",
       "summarizedAt": "2026-10-07T01:16:54.855Z",
+      "isGuideline": false
+    },
+    {
+      "id": "rosei:CBMiVEFVX3lxTE1YU1Y5MFBDUEFHWHg3alZwdmpGTFJYYUltaXNady1sanQtRFNQblJVdXpjUVNfY2xCWEhsWUZuLW1uR0xuc3RRUUNWUmJZQU5kRnp4Wg",
+      "source": "rosei_news",
+      "title": "賃金の範囲",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1YU1Y5MFBDUEFHWHg3alZwdmpGTFJYYUltaXNady1sanQtRFNQblJVdXpjUVNfY2xCWEhsWUZuLW1uR0xuc3RRUUNWUmJZQU5kRnp4Wg?oc=5",
+      "publishedAt": "2022-02-01T08:00:00.000Z",
+      "category": "労政時報",
+      "fetchedAt": "2026-12-01T10:29:07.565Z",
+      "relevanceChecked": true,
+      "storyId": "rosei:CBMiVEFVX3lxTE1YU1Y5MFBDUEFHWHg3alZwdmpGTFJYYUltaXNady1sanQtRFNQblJVdXpjUVNfY2xCWEhsWUZuLW1uR0xuc3RRUUNWUmJZQU5kRnp4Wg",
+      "summary": "賃金の範囲(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-01T10:29:19.493Z",
       "isGuideline": false
     },
     {
@@ -18469,6 +19266,20 @@
       "isGuideline": false
     },
     {
+      "id": "nikkei:CBMimAFBVV95cUxNbFJWakJvZFZ4cTJQVU80QlhhbHFKZ3FYM0JOWk5kbngxdFJkdWFIVm9OekRLUVcydEVDZDV0TFJHYlRleEN0d3ZxMlBKSk1SUmtURTFRVGdYLTdtRWdaMDFyS0xyT0Z1WFZVODF4X0MyNGdQdnowdnlXZGpGV0RGU3hIVUlmS2k4RmpSVEFGa1RpVTVUbHdFZw",
+      "source": "nikkei_news",
+      "title": "「2000人退職」人手不足でもトヨタが大増産した謎の6年間 （2ページ目）",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNbFJWakJvZFZ4cTJQVU80QlhhbHFKZ3FYM0JOWk5kbngxdFJkdWFIVm9OekRLUVcydEVDZDV0TFJHYlRleEN0d3ZxMlBKSk1SUmtURTFRVGdYLTdtRWdaMDFyS0xyT0Z1WFZVODF4X0MyNGdQdnowdnlXZGpGV0RGU3hIVUlmS2k4RmpSVEFGa1RpVTVUbHdFZw?oc=5",
+      "publishedAt": "2019-09-19T07:00:00.000Z",
+      "category": "日経新聞",
+      "fetchedAt": "2026-12-01T10:29:07.564Z",
+      "relevanceChecked": true,
+      "storyId": "nikkei:CBMimAFBVV95cUxNbFJWakJvZFZ4cTJQVU80QlhhbHFKZ3FYM0JOWk5kbngxdFJkdWFIVm9OekRLUVcydEVDZDV0TFJHYlRleEN0d3ZxMlBKSk1SUmtURTFRVGdYLTdtRWdaMDFyS0xyT0Z1WFZVODF4X0MyNGdQdnowdnlXZGpGV0RGU3hIVUlmS2k4RmpSVEFGa1RpVTVUbHdFZw",
+      "summary": "「2000人退職」人手不足でもトヨタが大増産した謎の6年間 （2ページ目）(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-01T10:29:14.999Z",
+      "isGuideline": false
+    },
+    {
       "id": "nikkei:CBMiZ0FVX3lxTFBEeThta0QxX3hTbFpoVFJFdHBwOUV3a0V3MkJnUWh4cnE2RFZ4bUtVT1diQjhfV3A1ZDFDaEZ2Y2ZJdjlwREVaai1MZVF6ZEhoNUo2LVNvQXlIYWdER002NG42b1I0eU0",
       "source": "nikkei_news",
       "title": "「人手不足を何とかして！」、中小企業の叫びにAIは応えられるか",
@@ -18494,6 +19305,20 @@
       "storyId": "nikkei:CBMickFVX3lxTE5tSGVJV2NRWFcxNnB3THoxdFRMcDFKUVhtSV9yc181Ti0zOERhMFU2U3ZndVUxR3JiRjZOUDN0WWF0aUZSRHVmMlIwMzZacDhuNk9CLVBxcGNCekwzQmFPM01XQUF6SUR4MjFpNkZKU3VMQQ",
       "summary": "この見出しのみからは労働法制の具体的な変更点や企業の対応義務は読み取れませんが、男性育休取得者が座談会で「ママの輪」への参加や在宅での孤立感について語った事例として、男性育休者への支援体制や復帰後のフォロー施策を検討する際の参考情報となります。",
       "summarizedAt": "2026-09-19T22:13:39.017Z",
+      "isGuideline": false
+    },
+    {
+      "id": "nikkei:CBMilgFBVV95cUxNUVNmT2Nwb01QS0J5c3J2a1NUZjQ3SHYzTDRiLTI0Y3YybnMwYll6eVgzbmhwNWZKcHpfSXRRZlNia1g3akhmMUlDMXdwZVQxcDVzN0FUdE9fMnp1bFA1Y1ZHY184R05BQTdfUE5PZ0NFZ0haU2NfcGZfaUZnOWdSdW9hVDVENjY1cWJ0RU5HWDR3ZlZGWlE",
+      "source": "nikkei_news",
+      "title": "トラックの人手不足問題に一石、ナンバーをAIで読み取り効率化 （2ページ目）",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUVNmT2Nwb01QS0J5c3J2a1NUZjQ3SHYzTDRiLTI0Y3YybnMwYll6eVgzbmhwNWZKcHpfSXRRZlNia1g3akhmMUlDMXdwZVQxcDVzN0FUdE9fMnp1bFA1Y1ZHY184R05BQTdfUE5PZ0NFZ0haU2NfcGZfaUZnOWdSdW9hVDVENjY1cWJ0RU5HWDR3ZlZGWlE?oc=5",
+      "publishedAt": "2019-07-12T07:00:00.000Z",
+      "category": "日経新聞",
+      "fetchedAt": "2026-12-01T10:29:07.564Z",
+      "relevanceChecked": true,
+      "storyId": "nikkei:CBMilgFBVV95cUxNUVNmT2Nwb01QS0J5c3J2a1NUZjQ3SHYzTDRiLTI0Y3YybnMwYll6eVgzbmhwNWZKcHpfSXRRZlNia1g3akhmMUlDMXdwZVQxcDVzN0FUdE9fMnp1bFA1Y1ZHY184R05BQTdfUE5PZ0NFZ0haU2NfcGZfaUZnOWdSdW9hVDVENjY1cWJ0RU5HWDR3ZlZGWlE",
+      "summary": "トラックの人手不足問題に一石、ナンバーをAIで読み取り効率化 （2ページ目）(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-01T10:29:15.104Z",
       "isGuideline": false
     },
     {
@@ -18662,6 +19487,20 @@
       "storyId": "rosei:CBMiVEFVX3lxTE1OdlNDX3FYZl9TSndNNi0zbzNXdWtLc2JWRUlIdTBEVkh2Y19rdXpES2dpUm85WDlWV05FQi1pMjlreWhVczVfMzNHbnNJLVR1UGxrTg",
       "summary": "# 要約\n\n36協定の特別条項は、通常の時間外労働の上限を超えて労働させる必要がある場合に、労使間で特別に定める協定であり、年720時間以内などの上限規制を遵守した上で、臨時的な特別の事情がある場合に限り締結できます。",
       "summarizedAt": "2026-09-16T22:14:22.442Z",
+      "isGuideline": false
+    },
+    {
+      "id": "nikkei:CBMilgFBVV95cUxNM0RtY21NbnE3enM3WXMxYl9WcHdMX1FadUpER1pFX1ZnaFgyTHRtNW1NcDlia3BpMUNoUHJZcjBhcHFGdDZOT3JNWndNMjdsc1VLWlJxX1VsV2RGa09NR2FOaW5YWFE3V09meFJqQl95aFNMRE0wQU9IQ19zam9JQWI0Q3YtUWM0azhZaDlqTHFQV242OWc",
+      "source": "nikkei_news",
+      "title": "メガバンクも店舗省人化 人手不足のコンビニはレジ無人化が急務 （2ページ目）",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNM0RtY21NbnE3enM3WXMxYl9WcHdMX1FadUpER1pFX1ZnaFgyTHRtNW1NcDlia3BpMUNoUHJZcjBhcHFGdDZOT3JNWndNMjdsc1VLWlJxX1VsV2RGa09NR2FOaW5YWFE3V09meFJqQl95aFNMRE0wQU9IQ19zam9JQWI0Q3YtUWM0azhZaDlqTHFQV242OWc?oc=5",
+      "publishedAt": "2019-03-04T08:00:00.000Z",
+      "category": "日経新聞",
+      "fetchedAt": "2026-12-01T10:29:07.564Z",
+      "relevanceChecked": true,
+      "storyId": "nikkei:CBMilgFBVV95cUxNM0RtY21NbnE3enM3WXMxYl9WcHdMX1FadUpER1pFX1ZnaFgyTHRtNW1NcDlia3BpMUNoUHJZcjBhcHFGdDZOT3JNWndNMjdsc1VLWlJxX1VsV2RGa09NR2FOaW5YWFE3V09meFJqQl95aFNMRE0wQU9IQ19zam9JQWI0Q3YtUWM0azhZaDlqTHFQV242OWc",
+      "summary": "メガバンクも店舗省人化 人手不足のコンビニはレジ無人化が急務 （2ページ目）(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-01T10:29:14.887Z",
       "isGuideline": false
     },
     {
@@ -18956,6 +19795,20 @@
       "storyId": "nikkei:CBMib0FVX3lxTFBlanprTzZqZm5PUWJfS0d3M3hYXzdLV29kV21ueWp5clhCNHpQUllOQVJ0dUZDSzRMenNEWkUyblJodUlWVE4tVTNoVUhaT3BHX0ZjNWdVOTNSb0NneGdNcTYzbmFFaG5sOW9qMkxyMA",
       "summary": "【要約】\n労働組合の有無による職場の違いについて解説した記事です。人事・労務担当者は、組合の有無が賃金交渉や労働条件決定のプロセスに与える影響を理解し、自社の労使関係の特性を踏まえた適切な対応が求められます。\n\n（99文字）",
       "summarizedAt": "2026-09-19T22:14:05.733Z",
+      "isGuideline": false
+    },
+    {
+      "id": "rosei:CBMiVEFVX3lxTE1XcVZzV191V3o2bG9sLXJRdHNqUDlsTEQ4eVd6aEE3MlVPYXByQUJlWTZuVTA3R096dXJIdG1KR1Nsd0x0TzVGNUU2c1lUWWtVTHBOLQ",
+      "source": "rosei_news",
+      "title": "第11回 定年後の賃金ダウンは違法！？ 注目の判決への対応法",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1XcVZzV191V3o2bG9sLXJRdHNqUDlsTEQ4eVd6aEE3MlVPYXByQUJlWTZuVTA3R096dXJIdG1KR1Nsd0x0TzVGNUU2c1lUWWtVTHBOLQ?oc=5",
+      "publishedAt": "2016-07-01T07:00:00.000Z",
+      "category": "労政時報",
+      "fetchedAt": "2026-12-01T10:29:07.565Z",
+      "relevanceChecked": true,
+      "storyId": "rosei:CBMiVEFVX3lxTE1XcVZzV191V3o2bG9sLXJRdHNqUDlsTEQ4eVd6aEE3MlVPYXByQUJlWTZuVTA3R096dXJIdG1KR1Nsd0x0TzVGNUU2c1lUWWtVTHBOLQ",
+      "summary": "第11回 定年後の賃金ダウンは違法！？ 注目の判決への対応法(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-01T10:29:16.597Z",
       "isGuideline": false
     },
     {
@@ -19294,6 +20147,20 @@
       "summary": "申し訳ございませんが、提供されたタイトル「労働組合」だけでは、具体的な法改正内容や実務上の変更点を読み取ることができません。記事の詳細情報や副題などの追加情報があれば、適切な要約を作成できます。",
       "summarizedAt": "2026-09-07T22:14:53.218Z",
       "storyId": "rosei:CBMiVEFVX3lxTE13ckxtSHRnOURBQVFHTW1ZeGJlRkNHcE9hV3NGNDVmbWZrYy1FQnlrT3JjR3U1LWQySGRMajdtQUdna1Qyc3RuRWZESDZ2ZXVLeDhzYw",
+      "isGuideline": false
+    },
+    {
+      "id": "rosei:CBMiVEFVX3lxTE1LOGxIaVVWTUhtMFR0SngxLUNfNldNS1hQZzVIRkZ2UWlIOHJwTm5aTEZSZ2VPZUhKSDRNS1BfZU5QMDdIWENON1g1Nk9TSmZwNXd2cw",
+      "source": "rosei_news",
+      "title": "第1回 給与水準を調べる① ～賃金構造基本統計調査を見てみよう～",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1LOGxIaVVWTUhtMFR0SngxLUNfNldNS1hQZzVIRkZ2UWlIOHJwTm5aTEZSZ2VPZUhKSDRNS1BfZU5QMDdIWENON1g1Nk9TSmZwNXd2cw?oc=5",
+      "publishedAt": "2010-08-12T07:00:00.000Z",
+      "category": "労政時報",
+      "fetchedAt": "2026-12-01T10:29:07.565Z",
+      "relevanceChecked": true,
+      "storyId": "rosei:CBMiVEFVX3lxTE1LOGxIaVVWTUhtMFR0SngxLUNfNldNS1hQZzVIRkZ2UWlIOHJwTm5aTEZSZ2VPZUhKSDRNS1BfZU5QMDdIWENON1g1Nk9TSmZwNXd2cw",
+      "summary": "第1回 給与水準を調べる① ～賃金構造基本統計調査を見てみよう～(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-01T10:29:18.869Z",
       "isGuideline": false
     },
     {
