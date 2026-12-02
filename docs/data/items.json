@@ -1,6 +1,213 @@
 {
-  "updatedAt": "2026-12-01T10:29:19.998Z",
+  "updatedAt": "2026-12-02T17:18:19.896Z",
   "items": [
+    {
+      "id": "egov:344M50002000024:20270101",
+      "source": "egov_law_update",
+      "title": "職業能力開発促進法施行規則 — 職業能力開発促進法施行規則の一部を改正する省令(施行日: 20270101)",
+      "url": "https://elaws.e-gov.go.jp/document?lawid=344M50002000024_20270101_506M60000100117",
+      "publishedAt": "2026-12-02T17:18:12.293Z",
+      "category": "法令改正 (府省令)",
+      "fetchedAt": "2026-12-02T17:18:11.006Z",
+      "storyId": "egov:344M50002000024:20270101",
+      "summary": "職業能力開発促進法施行規則 — 職業能力開発促進法施行規則の一部を改正する省令(施行日: 20270101)",
+      "summarizedAt": "2026-12-02T17:18:17.100Z",
+      "detail": {
+        "changes": "職業能力開発促進法施行規則 — 職業能力開発促進法施行規則の一部を改正する省令(施行日: 20270101)。",
+        "actions": [
+          "改正後の条文を確認し、自社の就業規則・社内手続・届出書式への影響を確認する"
+        ],
+        "basis": "limited"
+      },
+      "stage": "施行",
+      "isGuideline": false
+    },
+    {
+      "id": "egov:344M50002000024:20261113",
+      "source": "egov_law_update",
+      "title": "職業能力開発促進法施行規則 — 職業能力開発促進法施行規則の一部を改正する省令(施行日: 20261113)",
+      "url": "https://elaws.e-gov.go.jp/document?lawid=344M50002000024_20261113_508M60000100154",
+      "publishedAt": "2026-12-02T17:18:12.293Z",
+      "category": "法令改正 (府省令)",
+      "fetchedAt": "2026-12-02T17:18:11.006Z",
+      "storyId": "egov:344M50002000024:20261113",
+      "summary": "職業能力開発促進法施行規則 — 職業能力開発促進法施行規則の一部を改正する省令(施行日: 20261113)",
+      "summarizedAt": "2026-12-02T17:18:17.197Z",
+      "detail": {
+        "changes": "職業能力開発促進法施行規則 — 職業能力開発促進法施行規則の一部を改正する省令(施行日: 20261113)。",
+        "actions": [
+          "改正後の条文を確認し、自社の就業規則・社内手続・届出書式への影響を確認する"
+        ],
+        "basis": "limited"
+      },
+      "stage": "施行",
+      "isGuideline": false
+    },
+    {
+      "id": "nikkei:CBMibEFVX3lxTFBaMDBmdG94TWNlemh1bmdCeHNZUFFTWWI5cUY1bE9Udk41UFl3eGlmbU9jYVpZRF9hX1V2Y01KdjJ0Tjk4WlB1dE03LTBKd2p5VHVXZzRzVnlIVTFhenBIelBybng0bC1BUmsxZA",
+      "source": "nikkei_news",
+      "title": "ぴあ矢内社長「覚悟の給与削減」で雇用守る 赤字転落から最高益へ",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBaMDBmdG94TWNlemh1bmdCeHNZUFFTWWI5cUY1bE9Udk41UFl3eGlmbU9jYVpZRF9hX1V2Y01KdjJ0Tjk4WlB1dE03LTBKd2p5VHVXZzRzVnlIVTFhenBIelBybng0bC1BUmsxZA?oc=5",
+      "publishedAt": "2026-12-02T17:00:00.000Z",
+      "category": "日経新聞",
+      "fetchedAt": "2026-12-02T17:18:11.007Z",
+      "relevanceChecked": true,
+      "storyId": "nikkei:CBMibEFVX3lxTFBaMDBmdG94TWNlemh1bmdCeHNZUFFTWWI5cUY1bE9Udk41UFl3eGlmbU9jYVpZRF9hX1V2Y01KdjJ0Tjk4WlB1dE03LTBKd2p5VHVXZzRzVnlIVTFhenBIelBybng0bC1BUmsxZA",
+      "summary": "ぴあ矢内社長「覚悟の給与削減」で雇用守る 赤字転落から最高益へ(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-02T17:18:17.604Z",
+      "isGuideline": false
+    },
+    {
+      "id": "nikkei:CBMibEFVX3lxTFBFUU1qV0p5ZWlhdnlzT1dfNjYzWnBKSWdZcGdMdlJNYnR2QkRZc1pTOGVwcXl4V2pqY0dja1cwTm5ObjU4dnJCR2JqZFVqNUhURjlPdmQ0NDkxMlZYZzVEWUkyM19CQnhYaGpodg",
+      "source": "nikkei_news",
+      "title": "11月の米民間雇用7.6万人増、市場予想上回る ADP調査",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBFUU1qV0p5ZWlhdnlzT1dfNjYzWnBKSWdZcGdMdlJNYnR2QkRZc1pTOGVwcXl4V2pqY0dja1cwTm5ObjU4dnJCR2JqZFVqNUhURjlPdmQ0NDkxMlZYZzVEWUkyM19CQnhYaGpodg?oc=5",
+      "publishedAt": "2026-12-02T16:34:43.000Z",
+      "category": "日経新聞",
+      "fetchedAt": "2026-12-02T17:18:11.007Z",
+      "relevanceChecked": true,
+      "storyId": "nikkei:CBMibEFVX3lxTFBFUU1qV0p5ZWlhdnlzT1dfNjYzWnBKSWdZcGdMdlJNYnR2QkRZc1pTOGVwcXl4V2pqY0dja1cwTm5ObjU4dnJCR2JqZFVqNUhURjlPdmQ0NDkxMlZYZzVEWUkyM19CQnhYaGpodg",
+      "summary": "11月の米民間雇用7.6万人増、市場予想上回る ADP調査(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-02T17:18:17.407Z",
+      "isGuideline": false
+    },
+    {
+      "id": "nikkei:CBMibEFVX3lxTE9lWUhQRzBaRUVYMWNwZXBiQjJ4WWpLblhzSkloQ3FkbFpjLTIxSnJGM0dfUGFCMl9yQkRsMDZaTG9MRjZwUDdrNG5xLXFsU05rVW1MLXYzR21mcjNPLS1OMTZxS1p5enJ6UXhmRA",
+      "source": "nikkei_news",
+      "title": "群馬経済研究会が会合 経営者らが雇用や賃上げ、物価など情報交換",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9lWUhQRzBaRUVYMWNwZXBiQjJ4WWpLblhzSkloQ3FkbFpjLTIxSnJGM0dfUGFCMl9yQkRsMDZaTG9MRjZwUDdrNG5xLXFsU05rVW1MLXYzR21mcjNPLS1OMTZxS1p5enJ6UXhmRA?oc=5",
+      "publishedAt": "2026-12-02T10:15:00.000Z",
+      "category": "日経新聞",
+      "fetchedAt": "2026-12-02T17:18:11.007Z",
+      "relevanceChecked": true,
+      "storyId": "nikkei:CBMibEFVX3lxTE9lWUhQRzBaRUVYMWNwZXBiQjJ4WWpLblhzSkloQ3FkbFpjLTIxSnJGM0dfUGFCMl9yQkRsMDZaTG9MRjZwUDdrNG5xLXFsU05rVW1MLXYzR21mcjNPLS1OMTZxS1p5enJ6UXhmRA",
+      "summary": "群馬経済研究会が会合 経営者らが雇用や賃上げ、物価など情報交換(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-02T17:18:17.505Z",
+      "isGuideline": false
+    },
+    {
+      "id": "nikkei:CBMibEFVX3lxTFB4WFR3T2tDWkcxNUxmc3A3Z3QwSFgwQ2E5WS1LWnN1TEFWQ2dDWEoxdk9FdWowRkF6UXh2TnZxQndjTVp2czVycDZuZ29PaHNRR093NFFDZUFRV28xT3BYRnlBNnhmclZrMDUyTQ",
+      "source": "nikkei_news",
+      "title": "賃金「2030年に26年比15%増」 連合が初の中期目標、インフレ反映",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB4WFR3T2tDWkcxNUxmc3A3Z3QwSFgwQ2E5WS1LWnN1TEFWQ2dDWEoxdk9FdWowRkF6UXh2TnZxQndjTVp2czVycDZuZ29PaHNRR093NFFDZUFRV28xT3BYRnlBNnhmclZrMDUyTQ?oc=5",
+      "publishedAt": "2026-12-02T05:37:12.000Z",
+      "category": "日経新聞",
+      "fetchedAt": "2026-12-02T17:18:11.007Z",
+      "relevanceChecked": true,
+      "storyId": "nikkei:CBMibEFVX3lxTFB4WFR3T2tDWkcxNUxmc3A3Z3QwSFgwQ2E5WS1LWnN1TEFWQ2dDWEoxdk9FdWowRkF6UXh2TnZxQndjTVp2czVycDZuZ29PaHNRR093NFFDZUFRV28xT3BYRnlBNnhmclZrMDUyTQ",
+      "summary": "賃金「2030年に26年比15%増」 連合が初の中期目標、インフレ反映(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-02T17:18:17.300Z",
+      "isGuideline": false
+    },
+    {
+      "id": "mhlw:https://www.mhlw.go.jp/stf/newpage_77741.html",
+      "source": "mhlw_news",
+      "title": "「第95回 労働政策審議会勤労者生活分科会中小企業退職金共済部会」を開催します（開催案内）",
+      "url": "https://www.mhlw.go.jp/stf/newpage_77741.html",
+      "publishedAt": "2026-12-02T05:00:00.000Z",
+      "category": "厚労省 報道・新着情報",
+      "fetchedAt": "2026-12-02T17:18:11.460Z",
+      "storyId": "mhlw:https://www.mhlw.go.jp/stf/newpage_77741.html",
+      "summary": "「第95回 労働政策審議会勤労者生活分科会中小企業退職金共済部会」を開催します（開催案内）(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-02T17:18:16.598Z",
+      "stage": "審議会検討",
+      "isGuideline": false
+    },
+    {
+      "id": "mhlw:https://www.mhlw.go.jp/stf/newpage_77667.html",
+      "source": "mhlw_news",
+      "title": "第40回特定石綿被害建設業務労働者等認定審査会専門委員会　開催案内",
+      "url": "https://www.mhlw.go.jp/stf/newpage_77667.html",
+      "publishedAt": "2026-12-02T05:00:00.000Z",
+      "category": "厚労省 報道・新着情報",
+      "fetchedAt": "2026-12-02T17:18:11.460Z",
+      "storyId": "mhlw:https://www.mhlw.go.jp/stf/newpage_77667.html",
+      "summary": "第40回特定石綿被害建設業務労働者等認定審査会専門委員会　開催案内(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-02T17:18:16.695Z",
+      "isGuideline": false
+    },
+    {
+      "id": "mhlw:https://www.mhlw.go.jp/stf/newpage_77564.html",
+      "source": "mhlw_news",
+      "title": "第217回労働政策審議会労働条件分科会　開催案内",
+      "url": "https://www.mhlw.go.jp/stf/newpage_77564.html",
+      "publishedAt": "2026-12-02T05:00:00.000Z",
+      "category": "厚労省 報道・新着情報",
+      "fetchedAt": "2026-12-02T17:18:11.460Z",
+      "storyId": "mhlw:https://www.mhlw.go.jp/stf/newpage_77564.html",
+      "summary": "第217回労働政策審議会労働条件分科会　開催案内(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-02T17:18:16.792Z",
+      "stage": "審議会検討",
+      "isGuideline": false
+    },
+    {
+      "id": "nikkei:CBMibEFVX3lxTFBJYm9VSDFYM0RHTTdUb0dtRFlnckxDNjVGZG40OFpnOG92RTg3LTVaR2wtNEJ4TW14a2NVRko5NnlJQ2VwSXNsLXdkWVhNQjB2d24xVGszUnprQ1gwQ1V4VTVEVENta1RLdl90Xw",
+      "source": "nikkei_news",
+      "title": "トラック運賃4.5%高「まだ足りぬ」 運転手の賃上げに中東危機が影",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBJYm9VSDFYM0RHTTdUb0dtRFlnckxDNjVGZG40OFpnOG92RTg3LTVaR2wtNEJ4TW14a2NVRko5NnlJQ2VwSXNsLXdkWVhNQjB2d24xVGszUnprQ1gwQ1V4VTVEVENta1RLdl90Xw?oc=5",
+      "publishedAt": "2026-12-02T02:00:00.000Z",
+      "category": "日経新聞",
+      "fetchedAt": "2026-12-02T17:18:11.007Z",
+      "relevanceChecked": true,
+      "storyId": "nikkei:CBMibEFVX3lxTFBJYm9VSDFYM0RHTTdUb0dtRFlnckxDNjVGZG40OFpnOG92RTg3LTVaR2wtNEJ4TW14a2NVRko5NnlJQ2VwSXNsLXdkWVhNQjB2d24xVGszUnprQ1gwQ1V4VTVEVENta1RLdl90Xw",
+      "summary": "トラック運賃4.5%高「まだ足りぬ」 運転手の賃上げに中東危機が影(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-02T17:18:18.058Z",
+      "isGuideline": false
+    },
+    {
+      "id": "mhlw:https://www.mhlw.go.jp/stf/newpage_77735.html",
+      "source": "mhlw_news",
+      "title": "人事労務マガジン定例第194号　年次有給休暇を取得しやすい職場づくりに取り組みましょう 他",
+      "url": "https://www.mhlw.go.jp/stf/newpage_77735.html",
+      "publishedAt": "2026-12-02T01:00:00.000Z",
+      "category": "厚労省 報道・新着情報",
+      "fetchedAt": "2026-12-02T17:18:11.460Z",
+      "storyId": "mhlw:https://www.mhlw.go.jp/stf/newpage_77735.html",
+      "summary": "人事労務マガジン定例第194号　年次有給休暇を取得しやすい職場づくりに取り組みましょう 他(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-02T17:18:16.899Z",
+      "isGuideline": false
+    },
+    {
+      "id": "mhlw:https://www.mhlw.go.jp/toukei/oshirase/261202-01.html",
+      "source": "mhlw_news",
+      "title": "令和８(2026)年 雇用動向調査(下半期) にご協力をお願いします",
+      "url": "https://www.mhlw.go.jp/toukei/oshirase/261202-01.html",
+      "publishedAt": "2026-12-02T01:00:00.000Z",
+      "category": "厚労省 報道・新着情報",
+      "fetchedAt": "2026-12-02T17:18:11.460Z",
+      "storyId": "mhlw:https://www.mhlw.go.jp/toukei/oshirase/261202-01.html",
+      "summary": "令和８(2026)年 雇用動向調査(下半期) にご協力をお願いします(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-02T17:18:17.006Z",
+      "isGuideline": false
+    },
+    {
+      "id": "nikkei:CBMiZ0FVX3lxTFBoMXJ2UlVycmRUNVUybmVWSVBBWHRjSGh4VkZOcGpIdTBZZE1DaXVRR2xuNUJOS3FRd24yeHpDS2pKbnYyUmV3UGI4RHZyRGxKZHVoVXZfWWYtNGVmVWc2eThDU3JYc1k",
+      "source": "nikkei_news",
+      "title": "ストレスの割に給料は少ないよね 「上司のようになりたくない」若手の本音",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBoMXJ2UlVycmRUNVUybmVWSVBBWHRjSGh4VkZOcGpIdTBZZE1DaXVRR2xuNUJOS3FRd24yeHpDS2pKbnYyUmV3UGI4RHZyRGxKZHVoVXZfWWYtNGVmVWc2eThDU3JYc1k?oc=5",
+      "publishedAt": "2026-12-01T20:00:00.000Z",
+      "category": "日経新聞",
+      "fetchedAt": "2026-12-02T17:18:11.007Z",
+      "relevanceChecked": true,
+      "storyId": "nikkei:CBMiZ0FVX3lxTFBoMXJ2UlVycmRUNVUybmVWSVBBWHRjSGh4VkZOcGpIdTBZZE1DaXVRR2xuNUJOS3FRd24yeHpDS2pKbnYyUmV3UGI4RHZyRGxKZHVoVXZfWWYtNGVmVWc2eThDU3JYc1k",
+      "summary": "ストレスの割に給料は少ないよね 「上司のようになりたくない」若手の本音(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-02T17:18:17.871Z",
+      "isGuideline": false
+    },
+    {
+      "id": "nikkei:CBMibEFVX3lxTFB2QXFlMHhMOXBOWm1abXJWSHRtdEVadnJyUWh4aTlsY2NxXzBFWXRJNktMbmo1Qjc0bThVYVV6aDdRMWl5Z3dJZjN5aXBBNmh6ZWI3V2l4NkJuOHQ1eGIzNlVRRENCNnVOcjVZdA",
+      "source": "nikkei_news",
+      "title": "人手不足で働き手の価値上昇、それでも「豊かになった実感がない」古屋星斗",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB2QXFlMHhMOXBOWm1abXJWSHRtdEVadnJyUWh4aTlsY2NxXzBFWXRJNktMbmo1Qjc0bThVYVV6aDdRMWl5Z3dJZjN5aXBBNmh6ZWI3V2l4NkJuOHQ1eGIzNlVRRENCNnVOcjVZdA?oc=5",
+      "publishedAt": "2026-12-01T15:01:00.000Z",
+      "category": "日経新聞",
+      "fetchedAt": "2026-12-02T17:18:11.007Z",
+      "relevanceChecked": true,
+      "storyId": "nikkei:CBMibEFVX3lxTFB2QXFlMHhMOXBOWm1abXJWSHRtdEVadnJyUWh4aTlsY2NxXzBFWXRJNktMbmo1Qjc0bThVYVV6aDdRMWl5Z3dJZjN5aXBBNmh6ZWI3V2l4NkJuOHQ1eGIzNlVRRENCNnVOcjVZdA",
+      "summary": "人手不足で働き手の価値上昇、それでも「豊かになった実感がない」古屋星斗(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-02T17:18:17.676Z",
+      "isGuideline": false
+    },
     {
       "id": "nikkei:CBMibEFVX3lxTFBNbVlqd09uejMzdk5wenpwVDBwZUlXU01rSHJWRWVYTnIwWXJZY0NLbmZoajVQUXFicmF6eEI4OGduRWFhRkpuTGc3Ml9XUzJzY0x4YmNFT0V1T01vbWFvSVhHZVJTTkhEbEIzNg",
       "source": "nikkei_news",
@@ -13,6 +220,20 @@
       "storyId": "nikkei:CBMibEFVX3lxTFBNbVlqd09uejMzdk5wenpwVDBwZUlXU01rSHJWRWVYTnIwWXJZY0NLbmZoajVQUXFicmF6eEI4OGduRWFhRkpuTGc3Ml9XUzJzY0x4YmNFT0V1T01vbWFvSVhHZVJTTkhEbEIzNg",
       "summary": "愛知労働局長が建設中の「ららアリーナ」視察 労災防止を発信(詳細は元記事を参照)",
       "summarizedAt": "2026-12-01T10:29:13.222Z",
+      "isGuideline": false
+    },
+    {
+      "id": "nikkei:CBMibEFVX3lxTFBFeE5aSEJCOWIzM0JvVklwQ2k0S05BZjdyZzBraUEwSXM4NVB1SlM1cDVESjAtNXV2OE80NmhxU0pVTHVoZW1FSDJKT1FVTGhodVI4Mk9iU3BNeXpYZEtEeTFYSWcyVXhyYjhTaw",
+      "source": "nikkei_news",
+      "title": "関西百貨店の11月、主要9店中7店が減収 免税制度変更で",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBFeE5aSEJCOWIzM0JvVklwQ2k0S05BZjdyZzBraUEwSXM4NVB1SlM1cDVESjAtNXV2OE80NmhxU0pVTHVoZW1FSDJKT1FVTGhodVI4Mk9iU3BNeXpYZEtEeTFYSWcyVXhyYjhTaw?oc=5",
+      "publishedAt": "2026-12-01T10:00:00.000Z",
+      "category": "日経新聞",
+      "fetchedAt": "2026-12-02T17:18:11.007Z",
+      "relevanceChecked": true,
+      "storyId": "nikkei:CBMibEFVX3lxTFBFeE5aSEJCOWIzM0JvVklwQ2k0S05BZjdyZzBraUEwSXM4NVB1SlM1cDVESjAtNXV2OE80NmhxU0pVTHVoZW1FSDJKT1FVTGhodVI4Mk9iU3BNeXpYZEtEeTFYSWcyVXhyYjhTaw",
+      "summary": "関西百貨店の11月、主要9店中7店が減収 免税制度変更で(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-02T17:18:17.966Z",
       "isGuideline": false
     },
     {
@@ -14528,6 +14749,20 @@
       "relevanceChecked": true
     },
     {
+      "id": "rosei:CBMiVEFVX3lxTE1YZFhuS2lJX040SjVNOTFVek5VMjJ1QnFwSFFiZElSQnh6b0RjRFVHbUFfMmNXRlR6ZEVKeW43QXVNa3FkcGcyUmdBNlJDZlB1R1QtRA",
+      "source": "rosei_news",
+      "title": "大手賃上げ２年連続５％超 経団連集計、人材確保で",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1YZFhuS2lJX040SjVNOTFVek5VMjJ1QnFwSFFiZElSQnh6b0RjRFVHbUFfMmNXRlR6ZEVKeW43QXVNa3FkcGcyUmdBNlJDZlB1R1QtRA?oc=5",
+      "publishedAt": "2025-05-22T07:00:00.000Z",
+      "category": "労政時報",
+      "fetchedAt": "2026-12-02T17:18:11.008Z",
+      "relevanceChecked": true,
+      "storyId": "rosei:CBMiVEFVX3lxTE1YZFhuS2lJX040SjVNOTFVek5VMjJ1QnFwSFFiZElSQnh6b0RjRFVHbUFfMmNXRlR6ZEVKeW43QXVNa3FkcGcyUmdBNlJDZlB1R1QtRA",
+      "summary": "大手賃上げ２年連続５％超 経団連集計、人材確保で(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-02T17:18:18.254Z",
+      "isGuideline": false
+    },
+    {
       "id": "rosei:CBMiVEFVX3lxTFBMOTZ4cEgwcnhHeTFWU05hcVVuV2pzMGVsSHdUNzhpOUhzRGpNQTB4QTJETUJLNzJISTZMR0Y5UGRDWnc3R0psRFhwUUZrZlZPaUlMbA",
       "source": "rosei_news",
       "title": "政府、賃上げ実質１％目標 中小支援へ５カ年計画 ６０兆円投資、価格転嫁徹底",
@@ -18257,6 +18492,20 @@
       "isGuideline": false
     },
     {
+      "id": "rosei:CBMiTEFVX3lxTE51TWZaTWtlTk5idzNwS1lBR0xHRkxIUkItS1NuYkl5dHB6Y2VCQTlaMlp5SlBxUkxPZ2U0U213aUF0cWFTYUV1d1p1Tm4",
+      "source": "rosei_news",
+      "title": "実務Q&Aシリーズ 労働時間・休日・休暇",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE51TWZaTWtlTk5idzNwS1lBR0xHRkxIUkItS1NuYkl5dHB6Y2VCQTlaMlp5SlBxUkxPZ2U0U213aUF0cWFTYUV1d1p1Tm4?oc=5",
+      "publishedAt": "2022-04-05T07:02:46.000Z",
+      "category": "労政時報",
+      "fetchedAt": "2026-12-02T17:18:11.008Z",
+      "relevanceChecked": true,
+      "storyId": "rosei:CBMiTEFVX3lxTE51TWZaTWtlTk5idzNwS1lBR0xHRkxIUkItS1NuYkl5dHB6Y2VCQTlaMlp5SlBxUkxPZ2U0U213aUF0cWFTYUV1d1p1Tm4",
+      "summary": "実務Q&Aシリーズ 労働時間・休日・休暇(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-02T17:18:18.154Z",
+      "isGuideline": true
+    },
+    {
       "id": "rosei:CBMiTEFVX3lxTFBMYXBjazZfQXEtanI1NGxMYzlLQ1lIZUVtWGN4cmNOQlZmR291aHBzeERDRGpjVURvNXpETW5GR3JfOWpfZXBzRk9KQ24",
       "source": "rosei_news",
       "title": "第2版 これ1冊でぜんぶわかる！労働時間制度と36協定",
@@ -19319,6 +19568,20 @@
       "storyId": "nikkei:CBMilgFBVV95cUxNUVNmT2Nwb01QS0J5c3J2a1NUZjQ3SHYzTDRiLTI0Y3YybnMwYll6eVgzbmhwNWZKcHpfSXRRZlNia1g3akhmMUlDMXdwZVQxcDVzN0FUdE9fMnp1bFA1Y1ZHY184R05BQTdfUE5PZ0NFZ0haU2NfcGZfaUZnOWdSdW9hVDVENjY1cWJ0RU5HWDR3ZlZGWlE",
       "summary": "トラックの人手不足問題に一石、ナンバーをAIで読み取り効率化 （2ページ目）(詳細は元記事を参照)",
       "summarizedAt": "2026-12-01T10:29:15.104Z",
+      "isGuideline": false
+    },
+    {
+      "id": "nikkei:CBMimAFBVV95cUxOWmU2MGsxYzBhLXhjTHRmNWtWZGtxUWhkZThwUGZTZG9ER3NIVm8xandIOTFFTUNBS1BpQTdXVm5kY2F6T2o2a3d1eW9rTVZXZmpYc3cteWFLWVc2UE1NU3o1bU5yVHFhcVp5RDZpS0hiU21nQWZSQkJVRE9CZEhpYWNkTG9MU3puY1RteGc5dW9Ta0dHelF0SQ",
+      "source": "nikkei_news",
+      "title": "トラックの人手不足問題に一石、ナンバーをAIで読み取り効率化 （3ページ目）",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWmU2MGsxYzBhLXhjTHRmNWtWZGtxUWhkZThwUGZTZG9ER3NIVm8xandIOTFFTUNBS1BpQTdXVm5kY2F6T2o2a3d1eW9rTVZXZmpYc3cteWFLWVc2UE1NU3o1bU5yVHFhcVp5RDZpS0hiU21nQWZSQkJVRE9CZEhpYWNkTG9MU3puY1RteGc5dW9Ta0dHelF0SQ?oc=5",
+      "publishedAt": "2019-07-12T07:00:00.000Z",
+      "category": "日経新聞",
+      "fetchedAt": "2026-12-02T17:18:11.007Z",
+      "relevanceChecked": true,
+      "storyId": "nikkei:CBMimAFBVV95cUxOWmU2MGsxYzBhLXhjTHRmNWtWZGtxUWhkZThwUGZTZG9ER3NIVm8xandIOTFFTUNBS1BpQTdXVm5kY2F6T2o2a3d1eW9rTVZXZmpYc3cteWFLWVc2UE1NU3o1bU5yVHFhcVp5RDZpS0hiU21nQWZSQkJVRE9CZEhpYWNkTG9MU3puY1RteGc5dW9Ta0dHelF0SQ",
+      "summary": "トラックの人手不足問題に一石、ナンバーをAIで読み取り効率化 （3ページ目）(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-02T17:18:17.777Z",
       "isGuideline": false
     },
     {
