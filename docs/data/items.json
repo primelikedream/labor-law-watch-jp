@@ -1,6 +1,104 @@
 {
-  "updatedAt": "2026-12-02T17:18:19.896Z",
+  "updatedAt": "2026-12-03T21:23:58.799Z",
   "items": [
+    {
+      "id": "nikkei:CBMibEFVX3lxTE9ZNHhaSGRwcnV0eWJ0dGticlRydlBQdHNEeUZoTm9LV2JoNkJFeDFMT3FQa3RmVFpHQzBBRDBkUzl0TGdfM1BoTzA3OGs2ZEp0NmtQdDJhYW9FNE0xNld0b3F5MGRKWDc0MFg1bQ",
+      "source": "nikkei_news",
+      "title": "ジャパネットHD、正社員15%賃上げ AIなど専門スキル手当",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ZNHhaSGRwcnV0eWJ0dGticlRydlBQdHNEeUZoTm9LV2JoNkJFeDFMT3FQa3RmVFpHQzBBRDBkUzl0TGdfM1BoTzA3OGs2ZEp0NmtQdDJhYW9FNE0xNld0b3F5MGRKWDc0MFg1bQ?oc=5",
+      "publishedAt": "2026-12-03T19:00:00.000Z",
+      "category": "日経新聞",
+      "fetchedAt": "2026-12-03T21:23:51.765Z",
+      "relevanceChecked": true,
+      "storyId": "nikkei:CBMibEFVX3lxTE9ZNHhaSGRwcnV0eWJ0dGticlRydlBQdHNEeUZoTm9LV2JoNkJFeDFMT3FQa3RmVFpHQzBBRDBkUzl0TGdfM1BoTzA3OGs2ZEp0NmtQdDJhYW9FNE0xNld0b3F5MGRKWDc0MFg1bQ",
+      "summary": "ジャパネットHD、正社員15%賃上げ AIなど専門スキル手当(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-03T21:23:58.048Z",
+      "isGuideline": false
+    },
+    {
+      "id": "nikkei:CBMibEFVX3lxTE5VcVU0NnpYNmlMMHNGcDFkMmlqeGRDMmlXZGtxRC1RbnZaeXEweHBMT3FzWVpUZldVUjhWZGd0cE9hSGdRMXA2dHROX1I1c085bnRINm1KdnY4Nl8zNnYtdFN3UkF2VUZKNmh6RA",
+      "source": "nikkei_news",
+      "title": "雇用保険料率1.35%で据え置き 2027年度、厚労省方針",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5VcVU0NnpYNmlMMHNGcDFkMmlqeGRDMmlXZGtxRC1RbnZaeXEweHBMT3FzWVpUZldVUjhWZGd0cE9hSGdRMXA2dHROX1I1c085bnRINm1KdnY4Nl8zNnYtdFN3UkF2VUZKNmh6RA?oc=5",
+      "publishedAt": "2026-12-03T11:35:33.000Z",
+      "category": "日経新聞",
+      "fetchedAt": "2026-12-03T21:23:51.765Z",
+      "relevanceChecked": true,
+      "storyId": "nikkei:CBMibEFVX3lxTE5VcVU0NnpYNmlMMHNGcDFkMmlqeGRDMmlXZGtxRC1RbnZaeXEweHBMT3FzWVpUZldVUjhWZGd0cE9hSGdRMXA2dHROX1I1c085bnRINm1KdnY4Nl8zNnYtdFN3UkF2VUZKNmh6RA",
+      "summary": "雇用保険料率1.35%で据え置き 2027年度、厚労省方針(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-03T21:23:57.548Z",
+      "isGuideline": false
+    },
+    {
+      "id": "rosei:CBMiW0FVX3lxTE0xWFJxSVhVWUVOTlpnR2FnbjF2UGVESkV6SnNQcDNtdk5LTE1aU0p2QkhaT242UkpDUGdlVnFSaHVoZ0FtZnVsQVJoSHBRSG94V0N1eVQ2M25iWkE",
+      "source": "rosei_news",
+      "title": "『職場のハラスメント～適正な対応と実務～』",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0xWFJxSVhVWUVOTlpnR2FnbjF2UGVESkV6SnNQcDNtdk5LTE1aU0p2QkhaT242UkpDUGdlVnFSaHVoZ0FtZnVsQVJoSHBRSG94V0N1eVQ2M25iWkE?oc=5",
+      "publishedAt": "2026-12-03T07:33:57.000Z",
+      "category": "労政時報",
+      "fetchedAt": "2026-12-03T21:23:51.767Z",
+      "relevanceChecked": true,
+      "storyId": "rosei:CBMiW0FVX3lxTE0xWFJxSVhVWUVOTlpnR2FnbjF2UGVESkV6SnNQcDNtdk5LTE1aU0p2QkhaT242UkpDUGdlVnFSaHVoZ0FtZnVsQVJoSHBRSG94V0N1eVQ2M25iWkE",
+      "summary": "『職場のハラスメント～適正な対応と実務～』(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-03T21:23:58.168Z",
+      "isGuideline": false
+    },
+    {
+      "id": "nikkei:CBMiakFVX3lxTE5jbzFWeWxlM19tOHhpTkQyeVE2OHhPTWdibkQyQ0FmQ3dKd2tMUWhZR1ljWjJFX0tpWE1aMVZ0LWIwbkRMVHZmNFBIWnNCamkwY3dSU1hEOTRSb0twX2FtelhlX1dyaDM0Y0E",
+      "source": "nikkei_news",
+      "title": "ＴＢＳホールディングス[9401]：子会社雇用型執行役員向け株式報酬制度（RS信託）の導入及び信託における株式取得に関する事項の決定に関するお知らせ 2026年12月3日(適時開示) ：日経会社情報DIGITAL",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5jbzFWeWxlM19tOHhpTkQyeVE2OHhPTWdibkQyQ0FmQ3dKd2tMUWhZR1ljWjJFX0tpWE1aMVZ0LWIwbkRMVHZmNFBIWnNCamkwY3dSU1hEOTRSb0twX2FtelhlX1dyaDM0Y0E?oc=5",
+      "publishedAt": "2026-12-03T07:30:00.000Z",
+      "category": "日経新聞",
+      "fetchedAt": "2026-12-03T21:23:51.765Z",
+      "relevanceChecked": true,
+      "storyId": "nikkei:CBMiakFVX3lxTE5jbzFWeWxlM19tOHhpTkQyeVE2OHhPTWdibkQyQ0FmQ3dKd2tMUWhZR1ljWjJFX0tpWE1aMVZ0LWIwbkRMVHZmNFBIWnNCamkwY3dSU1hEOTRSb0twX2FtelhlX1dyaDM0Y0E",
+      "summary": "ＴＢＳホールディングス[9401]：子会社雇用型執行役員向け株式報酬制度（RS信託）の導入及び信託における株式取得に関する事項の決定に関するお知らせ 2026年12月3日(適時開示) ：日経会社情報DIGITAL(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-03T21:23:57.658Z",
+      "isGuideline": false
+    },
+    {
+      "id": "rosei:CBMiVEFVX3lxTE9pVEhDNEJTQllWRDgzUGwwVjZJQWVwblEzZnpIZHp1UDF2X2VfVDlxSW43TjBpM2lGUnlVM1dGX0NDWFJZdXhUUmZEOEM3Rm1wQ1ZTeQ",
+      "source": "rosei_news",
+      "title": "賃上げ６％中心、５％以上 連合、２７年春闘方針決定",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9pVEhDNEJTQllWRDgzUGwwVjZJQWVwblEzZnpIZHp1UDF2X2VfVDlxSW43TjBpM2lGUnlVM1dGX0NDWFJZdXhUUmZEOEM3Rm1wQ1ZTeQ?oc=5",
+      "publishedAt": "2026-12-02T23:05:10.000Z",
+      "category": "労政時報",
+      "fetchedAt": "2026-12-03T21:23:51.767Z",
+      "relevanceChecked": true,
+      "storyId": "rosei:CBMiVEFVX3lxTE9pVEhDNEJTQllWRDgzUGwwVjZJQWVwblEzZnpIZHp1UDF2X2VfVDlxSW43TjBpM2lGUnlVM1dGX0NDWFJZdXhUUmZEOEM3Rm1wQ1ZTeQ",
+      "summary": "賃上げ６％中心、５％以上 連合、２７年春闘方針決定(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-03T21:23:58.671Z",
+      "isGuideline": false
+    },
+    {
+      "id": "nikkei:CBMibEFVX3lxTE9MUE05dEI1NDRLWGNQZnBoRkxOMUdYczUzU2I2cXp6R01FSWN6T2NwM1R3alVDM1puVkRGTE02LVZTelVhZFRuLUd3LU5zX3c1VW84SHBjWFpYbnZlT1g4RlZsaFlKeTJEUWtIOA",
+      "source": "nikkei_news",
+      "title": "NY円相場、続落 1ドル=160円80〜90銭 米労働市場の強さや米利上げ観測が重荷",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9MUE05dEI1NDRLWGNQZnBoRkxOMUdYczUzU2I2cXp6R01FSWN6T2NwM1R3alVDM1puVkRGTE02LVZTelVhZFRuLUd3LU5zX3c1VW84SHBjWFpYbnZlT1g4RlZsaFlKeTJEUWtIOA?oc=5",
+      "publishedAt": "2026-12-02T22:50:15.000Z",
+      "category": "日経新聞",
+      "fetchedAt": "2026-12-03T21:23:51.765Z",
+      "relevanceChecked": true,
+      "storyId": "nikkei:CBMibEFVX3lxTE9MUE05dEI1NDRLWGNQZnBoRkxOMUdYczUzU2I2cXp6R01FSWN6T2NwM1R3alVDM1puVkRGTE02LVZTelVhZFRuLUd3LU5zX3c1VW84SHBjWFpYbnZlT1g4RlZsaFlKeTJEUWtIOA",
+      "summary": "NY円相場、続落 1ドル=160円80〜90銭 米労働市場の強さや米利上げ観測が重荷(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-03T21:23:57.778Z",
+      "isGuideline": false
+    },
+    {
+      "id": "nikkei:CBMibEFVX3lxTE96dDJsTE05akRaYXBzTHkwTWswS3cwVDdBZXFvYlV0RmhZcVpDZkNoWllKMHpraFFDc1IzaDVqalRhSDltQUZoU2tvM2N3cVZLeU9GR0xUejkwblpKM2FaQURqb2kzeGJmWktoeA",
+      "source": "nikkei_news",
+      "title": "農業派遣YUIME、外国人材30年に3倍 沖縄や北海道…繁閑で産地移動",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE96dDJsTE05akRaYXBzTHkwTWswS3cwVDdBZXFvYlV0RmhZcVpDZkNoWllKMHpraFFDc1IzaDVqalRhSDltQUZoU2tvM2N3cVZLeU9GR0xUejkwblpKM2FaQURqb2kzeGJmWktoeA?oc=5",
+      "publishedAt": "2026-12-02T20:00:00.000Z",
+      "category": "日経新聞",
+      "fetchedAt": "2026-12-03T21:23:51.765Z",
+      "relevanceChecked": true,
+      "storyId": "nikkei:CBMibEFVX3lxTE96dDJsTE05akRaYXBzTHkwTWswS3cwVDdBZXFvYlV0RmhZcVpDZkNoWllKMHpraFFDc1IzaDVqalRhSDltQUZoU2tvM2N3cVZLeU9GR0xUejkwblpKM2FaQURqb2kzeGJmWktoeA",
+      "summary": "農業派遣YUIME、外国人材30年に3倍 沖縄や北海道…繁閑で産地移動(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-03T21:23:57.894Z",
+      "isGuideline": false
+    },
     {
       "id": "egov:344M50002000024:20270101",
       "source": "egov_law_update",
@@ -13767,6 +13865,20 @@
       "relevanceChecked": true
     },
     {
+      "id": "rosei:CBMiXEFVX3lxTFBLTjdaenBEM3d4RFpQby1wU2ozMmR1RDJDLVJKdGNZOHFBU2RmQnRranZqNWVIV2I0ZEUtQ21HcmhsZWFwRHZvUERaSjhwT0o5ZFRvU1lkazV3NlJo",
+      "source": "rosei_news",
+      "title": "『社外でのハラスメントを防止する【宴会・出張・接待】』",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBLTjdaenBEM3d4RFpQby1wU2ozMmR1RDJDLVJKdGNZOHFBU2RmQnRranZqNWVIV2I0ZEUtQ21HcmhsZWFwRHZvUERaSjhwT0o5ZFRvU1lkazV3NlJo?oc=5",
+      "publishedAt": "2025-12-04T06:41:05.000Z",
+      "category": "労政時報",
+      "fetchedAt": "2026-12-03T21:23:51.767Z",
+      "relevanceChecked": true,
+      "storyId": "rosei:CBMiXEFVX3lxTFBLTjdaenBEM3d4RFpQby1wU2ozMmR1RDJDLVJKdGNZOHFBU2RmQnRranZqNWVIV2I0ZEUtQ21HcmhsZWFwRHZvUERaSjhwT0o5ZFRvU1lkazV3NlJo",
+      "summary": "『社外でのハラスメントを防止する【宴会・出張・接待】』(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-03T21:23:58.543Z",
+      "isGuideline": false
+    },
+    {
       "id": "rosei:CBMiW0FVX3lxTFBFOUVJYmI4aGxtdXh3NkVucFNWa3ZPY0U0VkNwXzRwZGE2cHp4Vk1lS2ZxeXBMZ2t5a3ptSFhXOTJMRk43enc3NEhlbURxS0Y4S2pOX01rd0U4WmM",
       "source": "rosei_news",
       "title": "『職場のハラスメント～適正な対応と実務～』",
@@ -14775,6 +14887,20 @@
       "isGuideline": false,
       "storyId": "rosei:CBMiVEFVX3lxTFBMOTZ4cEgwcnhHeTFWU05hcVVuV2pzMGVsSHdUNzhpOUhzRGpNQTB4QTJETUJLNzJISTZMR0Y5UGRDWnc3R0psRFhwUUZrZlZPaUlMbA",
       "relevanceChecked": true
+    },
+    {
+      "id": "rosei:CBMiVEFVX3lxTE5VWlFoclk2SEtTc0djd1YzNTl4NlNqbGJHMk00RVptdkd6VWVFNXBtcGhWcFNMX0dKVm85Tmhadk5heU0zZTc5WGVoYldpUWZsYnc5aw",
+      "source": "rosei_news",
+      "title": "人事が知っておきたい注目テーマ・トレンド情報 ～就活ハラスメント編～",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5VWlFoclk2SEtTc0djd1YzNTl4NlNqbGJHMk00RVptdkd6VWVFNXBtcGhWcFNMX0dKVm85Tmhadk5heU0zZTc5WGVoYldpUWZsYnc5aw?oc=5",
+      "publishedAt": "2025-05-13T07:00:00.000Z",
+      "category": "労政時報",
+      "fetchedAt": "2026-12-03T21:23:51.767Z",
+      "relevanceChecked": true,
+      "storyId": "rosei:CBMiVEFVX3lxTE5VWlFoclk2SEtTc0djd1YzNTl4NlNqbGJHMk00RVptdkd6VWVFNXBtcGhWcFNMX0dKVm85Tmhadk5heU0zZTc5WGVoYldpUWZsYnc5aw",
+      "summary": "人事が知っておきたい注目テーマ・トレンド情報 ～就活ハラスメント編～(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-03T21:23:58.434Z",
+      "isGuideline": false
     },
     {
       "id": "rosei:CBMiVEFVX3lxTE5ZeEJsbGVMTmJEMmV6MDVOU0lvb21jNEFlbGl5ckFjYV9CWTdOZGxFazNqVXp4ZnJOMXA3cjNPaFFSWDNoelJaSkc5WUEzLUxTRkI0Ug",
@@ -16938,6 +17064,20 @@
       "isGuideline": false
     },
     {
+      "id": "rosei:CBMiVEFVX3lxTE0zLXFIYk5xMWRjdGptcndfRFlWMjlPN3JsUFpSQkx2S3JUWGdOT2VkQkUyd2Jvd196ZWxtbG1zNVVvWi10bTVNM2JTZWVqb282SjJVag",
+      "source": "rosei_news",
+      "title": "連合と経団連トップ会談 物価高上回る賃上げ確認 中小価格転嫁へ重要局面",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0zLXFIYk5xMWRjdGptcndfRFlWMjlPN3JsUFpSQkx2S3JUWGdOT2VkQkUyd2Jvd196ZWxtbG1zNVVvWi10bTVNM2JTZWVqb282SjJVag?oc=5",
+      "publishedAt": "2024-02-01T08:00:00.000Z",
+      "category": "労政時報",
+      "fetchedAt": "2026-12-03T21:23:51.767Z",
+      "relevanceChecked": true,
+      "storyId": "rosei:CBMiVEFVX3lxTE0zLXFIYk5xMWRjdGptcndfRFlWMjlPN3JsUFpSQkx2S3JUWGdOT2VkQkUyd2Jvd196ZWxtbG1zNVVvWi10bTVNM2JTZWVqb282SjJVag",
+      "summary": "連合と経団連トップ会談 物価高上回る賃上げ確認 中小価格転嫁へ重要局面(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-03T21:23:58.795Z",
+      "isGuideline": false
+    },
+    {
       "id": "rosei:CBMiVEFVX3lxTFBmQWZrc2ROclhWaVpKQmxDSTVCVE4zaGtBQ3o5TkNkT2lXazJpV21LcTJjZ0FNM1NzSVVOcC01eU5IZ04xdFhlb252ZkFVZENhQ1lJZg",
       "source": "rosei_news",
       "title": "『人事担当者のためのハラスメント防止研修ハンドブック ハラスメント防止研修の準備 実践 研修後まで』",
@@ -17062,6 +17202,20 @@
       "storyId": "rosei:CBMiVEFVX3lxTE9QcTBWLXc4dXY1LUN1Q2FkTFdhaENVLUZjQzg3VXNIUGpNTlA0RFVLSjE4V2dGQ3k5OVB6U0cwU3p0S21RZ25ySjBrYVNtVFVVRUtDLQ",
       "isGuideline": false,
       "relevanceChecked": true
+    },
+    {
+      "id": "rosei:CBMiVEFVX3lxTE41S0U1b193cktsdFhCa080TnhIazRISVhTVmpKcm14MXNBM3g2SEZFRi1fMzFEQ2JHOTJQU2lLSXppSFRKMk80YXZoT1VXZFV2ZGtIMQ",
+      "source": "rosei_news",
+      "title": "男性の育児休業推進のため、男性の取得についてのみ一部有給化することは問題か",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE41S0U1b193cktsdFhCa080TnhIazRISVhTVmpKcm14MXNBM3g2SEZFRi1fMzFEQ2JHOTJQU2lLSXppSFRKMk80YXZoT1VXZFV2ZGtIMQ?oc=5",
+      "publishedAt": "2024-01-12T08:00:00.000Z",
+      "category": "労政時報",
+      "fetchedAt": "2026-12-03T21:23:51.767Z",
+      "relevanceChecked": true,
+      "storyId": "rosei:CBMiVEFVX3lxTE41S0U1b193cktsdFhCa080TnhIazRISVhTVmpKcm14MXNBM3g2SEZFRi1fMzFEQ2JHOTJQU2lLSXppSFRKMk80YXZoT1VXZFV2ZGtIMQ",
+      "summary": "男性の育児休業推進のため、男性の取得についてのみ一部有給化することは問題か(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-03T21:23:58.296Z",
+      "isGuideline": false
     },
     {
       "id": "rosei:CBMiVEFVX3lxTE9DamtzakphRGVIeFVRMnlRSlNGaEdjTlE2bURFbUplZmhCSUFwbzRDVWFvNk8wTGYtQzQ4VnE2RHNpVk0xZXhNWXlhWTZ3RF92Sk1FOA",
