@@ -1,6 +1,132 @@
 {
-  "updatedAt": "2026-12-03T21:23:58.799Z",
+  "updatedAt": "2026-12-04T10:57:44.394Z",
   "items": [
+    {
+      "id": "nikkei:CBMibEFVX3lxTE12QTVOSy1MY3h0dkJnZExDR01QTUhDaFRPRERrSDM2OTFhTWdYaENEeXpZRXdVcjJFdkg1eUNGUFFlT0lCdWVqTHd3NWZnY1VRTEFpaXBDdnBrTU9TbEs2MEZQanIzSUpPZmM1bQ",
+      "source": "nikkei_news",
+      "title": "日商・小林会頭、中小賃上げ税制の廃止・縮小なら「増税に実質等しい」",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE12QTVOSy1MY3h0dkJnZExDR01QTUhDaFRPRERrSDM2OTFhTWdYaENEeXpZRXdVcjJFdkg1eUNGUFFlT0lCdWVqTHd3NWZnY1VRTEFpaXBDdnBrTU9TbEs2MEZQanIzSUpPZmM1bQ?oc=5",
+      "publishedAt": "2026-12-04T08:40:05.000Z",
+      "category": "日経新聞",
+      "fetchedAt": "2026-12-04T10:57:37.185Z",
+      "relevanceChecked": true,
+      "storyId": "nikkei:CBMibEFVX3lxTE12QTVOSy1MY3h0dkJnZExDR01QTUhDaFRPRERrSDM2OTFhTWdYaENEeXpZRXdVcjJFdkg1eUNGUFFlT0lCdWVqTHd3NWZnY1VRTEFpaXBDdnBrTU9TbEs2MEZQanIzSUpPZmM1bQ",
+      "summary": "日商・小林会頭、中小賃上げ税制の廃止・縮小なら「増税に実質等しい」(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-04T10:57:43.407Z",
+      "isGuideline": false
+    },
+    {
+      "id": "nikkei:CBMibEFVX3lxTE0za3hGay1CY0FjSzE4aHJOcnptVWxsME9vakNjOVdsT2pKcU5UWmJyYmZqZU1FbEJDWUU2V3lWVWVacFgxLVV0TkNjTWdCdGd3cDA0YWExbER2N1NzR1dSUTZ0d1lGZEY5OTdqWA",
+      "source": "nikkei_news",
+      "title": "商品15時45分 金が反落 米雇用統計前に利益確定 原油は続落",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0za3hGay1CY0FjSzE4aHJOcnptVWxsME9vakNjOVdsT2pKcU5UWmJyYmZqZU1FbEJDWUU2V3lWVWVacFgxLVV0TkNjTWdCdGd3cDA0YWExbER2N1NzR1dSUTZ0d1lGZEY5OTdqWA?oc=5",
+      "publishedAt": "2026-12-04T07:30:46.000Z",
+      "category": "日経新聞",
+      "fetchedAt": "2026-12-04T10:57:37.185Z",
+      "relevanceChecked": true,
+      "storyId": "nikkei:CBMibEFVX3lxTE0za3hGay1CY0FjSzE4aHJOcnptVWxsME9vakNjOVdsT2pKcU5UWmJyYmZqZU1FbEJDWUU2V3lWVWVacFgxLVV0TkNjTWdCdGd3cDA0YWExbER2N1NzR1dSUTZ0d1lGZEY5OTdqWA",
+      "summary": "商品15時45分 金が反落 米雇用統計前に利益確定 原油は続落(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-04T10:57:43.109Z",
+      "isGuideline": false
+    },
+    {
+      "id": "mhlw:https://www.mhlw.go.jp/stf/shingi/shingi-tingin_127941_00015.html",
+      "source": "mhlw_news",
+      "title": "中央最低賃金審議会 (検討小委員会)",
+      "url": "https://www.mhlw.go.jp/stf/shingi/shingi-tingin_127941_00015.html",
+      "publishedAt": "2026-12-04T07:00:00.000Z",
+      "category": "厚労省 報道・新着情報",
+      "fetchedAt": "2026-12-04T10:57:37.750Z",
+      "storyId": "mhlw:https://www.mhlw.go.jp/stf/shingi/shingi-tingin_127941_00015.html",
+      "summary": "中央最低賃金審議会 (検討小委員会)(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-04T10:57:42.901Z",
+      "stage": "審議会検討",
+      "isGuideline": false
+    },
+    {
+      "id": "nikkei:CBMibEFVX3lxTFB1dWpZbXhEVlpVdXVSVkNrMzVYcEljQUtVa1A2TmVPd2Y1ZkNleE5VMkJLUmFvQWdGU3NOcm9SMnQ4aUN4clVIMFZHeWJ2bW5EU1NUQWJ1SlV6YUFvemk5Yjc2dlVRenMxd2xJSQ",
+      "source": "nikkei_news",
+      "title": "外為14時 円相場、160円台後半で小動き 米雇用統計控えて様子見",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB1dWpZbXhEVlpVdXVSVkNrMzVYcEljQUtVa1A2TmVPd2Y1ZkNleE5VMkJLUmFvQWdGU3NOcm9SMnQ4aUN4clVIMFZHeWJ2bW5EU1NUQWJ1SlV6YUFvemk5Yjc2dlVRenMxd2xJSQ?oc=5",
+      "publishedAt": "2026-12-04T05:27:52.000Z",
+      "category": "日経新聞",
+      "fetchedAt": "2026-12-04T10:57:37.185Z",
+      "relevanceChecked": true,
+      "storyId": "nikkei:CBMibEFVX3lxTFB1dWpZbXhEVlpVdXVSVkNrMzVYcEljQUtVa1A2TmVPd2Y1ZkNleE5VMkJLUmFvQWdGU3NOcm9SMnQ4aUN4clVIMFZHeWJ2bW5EU1NUQWJ1SlV6YUFvemk5Yjc2dlVRenMxd2xJSQ",
+      "summary": "外為14時 円相場、160円台後半で小動き 米雇用統計控えて様子見(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-04T10:57:43.302Z",
+      "isGuideline": false
+    },
+    {
+      "id": "nikkei:CBMibEFVX3lxTE1fQXRLWG5xQWFqQkEzUXR0N0h3Q0hDVGk2ZlpkXzdYMEFtRkNGa0oyT1c4S0dpQ3A3R2lqVE12ZVU4UndnXzlCVC1jenRrQkEyMlcwN2d3c21RVGJkZ3IxdFFpRTViYWdac1lkWg",
+      "source": "nikkei_news",
+      "title": "東証14時 日経平均は引き続き安い 米雇用統計前に買い限定",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1fQXRLWG5xQWFqQkEzUXR0N0h3Q0hDVGk2ZlpkXzdYMEFtRkNGa0oyT1c4S0dpQ3A3R2lqVE12ZVU4UndnXzlCVC1jenRrQkEyMlcwN2d3c21RVGJkZ3IxdFFpRTViYWdac1lkWg?oc=5",
+      "publishedAt": "2026-12-04T05:16:21.000Z",
+      "category": "日経新聞",
+      "fetchedAt": "2026-12-04T10:57:37.185Z",
+      "relevanceChecked": true,
+      "storyId": "nikkei:CBMibEFVX3lxTE1fQXRLWG5xQWFqQkEzUXR0N0h3Q0hDVGk2ZlpkXzdYMEFtRkNGa0oyT1c4S0dpQ3A3R2lqVE12ZVU4UndnXzlCVC1jenRrQkEyMlcwN2d3c21RVGJkZ3IxdFFpRTViYWdac1lkWg",
+      "summary": "東証14時 日経平均は引き続き安い 米雇用統計前に買い限定(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-04T10:57:43.016Z",
+      "isGuideline": false
+    },
+    {
+      "id": "rosei:CBMiVEFVX3lxTE5LOU52NmFJMWZ1eXVGdVdBLVJBb2NBVnZYWDRUVXp5a0hHRzdlbkQtRXVSTnVuX2FxWWhoQi1aOHZXNEFkTkJVb1JvOFdNcGswbkwwdA",
+      "source": "rosei_news",
+      "title": "2027年賃上げ見通しと経済・経営環境",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5LOU52NmFJMWZ1eXVGdVdBLVJBb2NBVnZYWDRUVXp5a0hHRzdlbkQtRXVSTnVuX2FxWWhoQi1aOHZXNEFkTkJVb1JvOFdNcGswbkwwdA?oc=5",
+      "publishedAt": "2026-12-04T04:07:51.000Z",
+      "category": "労政時報",
+      "fetchedAt": "2026-12-04T10:57:37.186Z",
+      "relevanceChecked": true,
+      "storyId": "rosei:CBMiVEFVX3lxTE5LOU52NmFJMWZ1eXVGdVdBLVJBb2NBVnZYWDRUVXp5a0hHRzdlbkQtRXVSTnVuX2FxWWhoQi1aOHZXNEFkTkJVb1JvOFdNcGswbkwwdA",
+      "summary": "2027年賃上げ見通しと経済・経営環境(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-04T10:57:44.282Z",
+      "isGuideline": false
+    },
+    {
+      "id": "nikkei:CBMibEFVX3lxTFB5UEF3ejFtV0ZzbmpCOVdROU5TcmlYd2VBazlSYWNhT1RLLXJPZUVGdzJ4dzZLOWowa1dTV3JDSFc5Yl9mY3BzLTNvSXFYUlllQTRoems5eEhscTVkakZVNmtWTkRyZEo1LXlvRQ",
+      "source": "nikkei_news",
+      "title": "｢高齢者｣定義検討へPT設置表明、8日初会合 医療制度や雇用に影響",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB5UEF3ejFtV0ZzbmpCOVdROU5TcmlYd2VBazlSYWNhT1RLLXJPZUVGdzJ4dzZLOWowa1dTV3JDSFc5Yl9mY3BzLTNvSXFYUlllQTRoems5eEhscTVkakZVNmtWTkRyZEo1LXlvRQ?oc=5",
+      "publishedAt": "2026-12-04T03:33:32.000Z",
+      "category": "日経新聞",
+      "fetchedAt": "2026-12-04T10:57:37.185Z",
+      "relevanceChecked": true,
+      "storyId": "nikkei:CBMibEFVX3lxTFB5UEF3ejFtV0ZzbmpCOVdROU5TcmlYd2VBazlSYWNhT1RLLXJPZUVGdzJ4dzZLOWowa1dTV3JDSFc5Yl9mY3BzLTNvSXFYUlllQTRoems5eEhscTVkakZVNmtWTkRyZEo1LXlvRQ",
+      "summary": "｢高齢者｣定義検討へPT設置表明、8日初会合 医療制度や雇用に影響(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-04T10:57:43.203Z",
+      "isGuideline": false
+    },
+    {
+      "id": "rosei:CBMiVEFVX3lxTE9VTUxPbFhnZjVtc2thRjAzNjVBZVdidUl1VVotcjVsN3RWZjlFUC1pQ0VaU3dRRGVmMjh6Wl80bVNFSUZGTVFPN01KS1Z3bjQxVUJtRA",
+      "source": "rosei_news",
+      "title": "介護を理由とする「所定外労働の制限」を適用する場合、固定残業代を不支給としてもよいか",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9VTUxPbFhnZjVtc2thRjAzNjVBZVdidUl1VVotcjVsN3RWZjlFUC1pQ0VaU3dRRGVmMjh6Wl80bVNFSUZGTVFPN01KS1Z3bjQxVUJtRA?oc=5",
+      "publishedAt": "2026-12-04T01:19:04.000Z",
+      "category": "労政時報",
+      "fetchedAt": "2026-12-04T10:57:37.186Z",
+      "relevanceChecked": true,
+      "storyId": "rosei:CBMiVEFVX3lxTE9VTUxPbFhnZjVtc2thRjAzNjVBZVdidUl1VVotcjVsN3RWZjlFUC1pQ0VaU3dRRGVmMjh6Wl80bVNFSUZGTVFPN01KS1Z3bjQxVUJtRA",
+      "summary": "介護を理由とする「所定外労働の制限」を適用する場合、固定残業代を不支給としてもよいか(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-04T10:57:44.390Z",
+      "isGuideline": false
+    },
+    {
+      "id": "rosei:CBMiVEFVX3lxTFBYeEgwU1ZfOUluTU1XTkpaT0tZQTl5czBhS1dZS3dnZE5aRzlFV21sdm01NUJudU94ZGFNaDdmbzBrbGhaelhjYlpzMnJVMjFka2lnLQ",
+      "source": "rosei_news",
+      "title": "雇用保険料率、据え置き ２７年度も１・３５％",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBYeEgwU1ZfOUluTU1XTkpaT0tZQTl5czBhS1dZS3dnZE5aRzlFV21sdm01NUJudU94ZGFNaDdmbzBrbGhaelhjYlpzMnJVMjFka2lnLQ?oc=5",
+      "publishedAt": "2026-12-03T23:25:00.000Z",
+      "category": "労政時報",
+      "fetchedAt": "2026-12-04T10:57:37.186Z",
+      "relevanceChecked": true,
+      "storyId": "rosei:CBMiVEFVX3lxTFBYeEgwU1ZfOUluTU1XTkpaT0tZQTl5czBhS1dZS3dnZE5aRzlFV21sdm01NUJudU94ZGFNaDdmbzBrbGhaelhjYlpzMnJVMjFka2lnLQ",
+      "summary": "雇用保険料率、据え置き ２７年度も１・３５％(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-04T10:57:43.627Z",
+      "isGuideline": false
+    },
     {
       "id": "nikkei:CBMibEFVX3lxTE9ZNHhaSGRwcnV0eWJ0dGticlRydlBQdHNEeUZoTm9LV2JoNkJFeDFMT3FQa3RmVFpHQzBBRDBkUzl0TGdfM1BoTzA3OGs2ZEp0NmtQdDJhYW9FNE0xNld0b3F5MGRKWDc0MFg1bQ",
       "source": "nikkei_news",
@@ -821,6 +947,20 @@
       "summary": "労働政策審議会雇用環境・均等分科会の第94回会合の資料が公開されました。雇用環境や均等施策に関する審議内容を確認し、今後の制度改正や企業対応の方向性を把握することが推奨されます。",
       "summarizedAt": "2026-11-27T03:59:28.974Z",
       "stage": "審議会検討",
+      "isGuideline": false
+    },
+    {
+      "id": "nikkei:CBMibkFVX3lxTE1meE56TlpnbWtqNHNzR09zMVYzTHE3NkJGOUQwNG01WThlZU54MTRvX2NWdF9xOEItQlZ0MmtSUlJtejhfelNsRXdtcEw0bTQ2clUyOW1ySmUybF9aNmwyU2NNU0FIU2FsR1ViTzZ3",
+      "source": "nikkei_news",
+      "title": "【東京/事務・サポート業務】※フルリモート勤務・残業無し！ | 株式会社マイナビが保有する転職・求人情報",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1meE56TlpnbWtqNHNzR09zMVYzTHE3NkJGOUQwNG01WThlZU54MTRvX2NWdF9xOEItQlZ0MmtSUlJtejhfelNsRXdtcEw0bTQ2clUyOW1ySmUybF9aNmwyU2NNU0FIU2FsR1ViTzZ3?oc=5",
+      "publishedAt": "2026-11-26T04:14:56.000Z",
+      "category": "日経新聞",
+      "fetchedAt": "2026-12-04T10:57:37.185Z",
+      "relevanceChecked": true,
+      "storyId": "nikkei:CBMibkFVX3lxTE1meE56TlpnbWtqNHNzR09zMVYzTHE3NkJGOUQwNG01WThlZU54MTRvX2NWdF9xOEItQlZ0MmtSUlJtejhfelNsRXdtcEw0bTQ2clUyOW1ySmUybF9aNmwyU2NNU0FIU2FsR1ViTzZ3",
+      "summary": "【東京/事務・サポート業務】※フルリモート勤務・残業無し！ | 株式会社マイナビが保有する転職・求人情報(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-04T10:57:43.520Z",
       "isGuideline": false
     },
     {
@@ -12786,6 +12926,20 @@
       "isGuideline": false
     },
     {
+      "id": "rosei:CBMiVEFVX3lxTE9EWmJja2NfWXBpV0NwRFlneFZNWl9neElIeUpSQ1NKaV9KUThPT3U5SURQVm1FOWxZT254WGJNUTduckNoV291LUdkZnZnVmJ1Z0Nteg",
+      "source": "rosei_news",
+      "title": "東京における中小企業の職種別モデル賃金（2025年）",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9EWmJja2NfWXBpV0NwRFlneFZNWl9neElIeUpSQ1NKaV9KUThPT3U5SURQVm1FOWxZT254WGJNUTduckNoV291LUdkZnZnVmJ1Z0Nteg?oc=5",
+      "publishedAt": "2026-03-27T07:00:00.000Z",
+      "category": "労政時報",
+      "fetchedAt": "2026-12-04T10:57:37.186Z",
+      "relevanceChecked": true,
+      "storyId": "rosei:CBMiVEFVX3lxTE9EWmJja2NfWXBpV0NwRFlneFZNWl9neElIeUpSQ1NKaV9KUThPT3U5SURQVm1FOWxZT254WGJNUTduckNoV291LUdkZnZnVmJ1Z0Nteg",
+      "summary": "東京における中小企業の職種別モデル賃金（2025年）(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-04T10:57:44.083Z",
+      "isGuideline": false
+    },
+    {
       "id": "nikkei:CBMibEFVX3lxTE9FVjhrdTlCRHBPWkJFU2VQMTE4OU02X3RNT0lyMUxKbEZvSGNVczhUMkVzM09jSVFNM1VnTnpzRWcyZjdPSXRxejZOcUN4WWhoX1RPZm1Vb0ZJMjRROF83d1ZqdXNhM24xUnQwVQ",
       "source": "nikkei_news",
       "title": "三井住友銀行、4%のベア決定 賃上げは10%超",
@@ -15647,6 +15801,20 @@
       "relevanceChecked": true
     },
     {
+      "id": "rosei:CBMiVEFVX3lxTFBzNkhDakhmYTVOejdZaS1Cd1h1SG9DOTl6dzBnaDRiRlFGam9xZW5QWnZsSGVtOURYTDFYRGxncVdZeTRKR00zRkt0WW5KaVNFeEhXVQ",
+      "source": "rosei_news",
+      "title": "１０月実質賃金０・４％減 確報３カ月連続マイナス",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBzNkhDakhmYTVOejdZaS1Cd1h1SG9DOTl6dzBnaDRiRlFGam9xZW5QWnZsSGVtOURYTDFYRGxncVdZeTRKR00zRkt0WW5KaVNFeEhXVQ?oc=5",
+      "publishedAt": "2024-12-24T08:00:00.000Z",
+      "category": "労政時報",
+      "fetchedAt": "2026-12-04T10:57:37.186Z",
+      "relevanceChecked": true,
+      "storyId": "rosei:CBMiVEFVX3lxTFBzNkhDakhmYTVOejdZaS1Cd1h1SG9DOTl6dzBnaDRiRlFGam9xZW5QWnZsSGVtOURYTDFYRGxncVdZeTRKR00zRkt0WW5KaVNFeEhXVQ",
+      "summary": "１０月実質賃金０・４％減 確報３カ月連続マイナス(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-04T10:57:43.876Z",
+      "isGuideline": false
+    },
+    {
       "id": "rosei:CBMiVEFVX3lxTE12WHB0WXVraFI3aHJRQ3pVTkp1bHhONndjajgxWG1fRlF0enVIMFdLbkY4dXZEXzF1WjMxcmtZSkYxR0RPMUV1YXBaM1VqNVlybkhmZA",
       "source": "rosei_news",
       "title": "公的年金１・９％増へ ２５年度、実質０・４％減 賃金上昇率より抑制",
@@ -17526,6 +17694,20 @@
       "isGuideline": false
     },
     {
+      "id": "rosei:CBMiW0FVX3lxTFBuZHBQUTRRT3Uta2dndVRUZ091bEpqcjZZOU5talhKQWxmcnh4Q0ZQLW1XQ0lZaExGNE56TzVQTHI5NzFXUkRVekFMNHIydW4xTlh0UGkyS19QLVk",
+      "source": "rosei_news",
+      "title": "『同一労働同一賃金を踏まえた60歳以降の再雇用制度・規程の見直し・運用の実務』",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBuZHBQUTRRT3Uta2dndVRUZ091bEpqcjZZOU5talhKQWxmcnh4Q0ZQLW1XQ0lZaExGNE56TzVQTHI5NzFXUkRVekFMNHIydW4xTlh0UGkyS19QLVk?oc=5",
+      "publishedAt": "2023-09-01T17:07:20.000Z",
+      "category": "労政時報",
+      "fetchedAt": "2026-12-04T10:57:37.186Z",
+      "relevanceChecked": true,
+      "storyId": "rosei:CBMiW0FVX3lxTFBuZHBQUTRRT3Uta2dndVRUZ091bEpqcjZZOU5talhKQWxmcnh4Q0ZQLW1XQ0lZaExGNE56TzVQTHI5NzFXUkRVekFMNHIydW4xTlh0UGkyS19QLVk",
+      "summary": "『同一労働同一賃金を踏まえた60歳以降の再雇用制度・規程の見直し・運用の実務』(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-04T10:57:43.779Z",
+      "isGuideline": false
+    },
+    {
       "id": "rosei:CBMiVEFVX3lxTE9KWTdvekZUU1pMT0t0V3dIV1hvOHZjM0d1ZnM5N053OHFkTDRYcFR3RVc2U1h5Sm9zelV3ZHJLRUZEa1p5OEQwU1FrZEZ2eGRDZlBFQw",
       "source": "rosei_news",
       "title": "賃上げ、国内投資を促進 税制改正要望、増税も焦点",
@@ -18506,6 +18688,20 @@
       "isGuideline": false
     },
     {
+      "id": "rosei:CBMiVEFVX3lxTFBuRkREU3RabU45eUFRZE5PZl80RXBzOXNlbXNNN0l2YnhWVEhycFFkd3g2bFZsNWducUtlbFNTclp6SURKTGo2cG1mMkFiXzhndUdMeQ",
+      "source": "rosei_news",
+      "title": "男女賃金差、開示義務付け ３００人超企業、非正規も 政府、今夏施行へ",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBuRkREU3RabU45eUFRZE5PZl80RXBzOXNlbXNNN0l2YnhWVEhycFFkd3g2bFZsNWducUtlbFNTclp6SURKTGo2cG1mMkFiXzhndUdMeQ?oc=5",
+      "publishedAt": "2022-05-20T07:00:00.000Z",
+      "category": "労政時報",
+      "fetchedAt": "2026-12-04T10:57:37.186Z",
+      "relevanceChecked": true,
+      "storyId": "rosei:CBMiVEFVX3lxTFBuRkREU3RabU45eUFRZE5PZl80RXBzOXNlbXNNN0l2YnhWVEhycFFkd3g2bFZsNWducUtlbFNTclp6SURKTGo2cG1mMkFiXzhndUdMeQ",
+      "summary": "男女賃金差、開示義務付け ３００人超企業、非正規も 政府、今夏施行へ(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-04T10:57:43.972Z",
+      "isGuideline": false
+    },
+    {
       "id": "rosei:CBMiWkFVX3lxTE5ZNS03MTJ3RVNmcndTdkdPYVpWZEFoUnA4M2tsOUVGbV9KMTlpZkxkajZNUm5ldFVKcVNwMS1wMDdpd2UtbDhCTl96d19ibFl4ZEhFWkRhd19kdw",
       "source": "rosei_news",
       "title": "『賃金制度の基礎知識』",
@@ -19415,6 +19611,21 @@
       "isGuideline": false,
       "storyId": "rosei:CBMiVEFVX3lxTE9PN0tnc2VCbzFNY3VFNWdWRW1NSmEwdjlTU19MUXM5SUthemo0RzZSV1hwekRheDdQRm8xbnlvSHZRc2dWVHZBOEoxMmZXN19fdkp2Yw",
       "relevanceChecked": true
+    },
+    {
+      "id": "rosei:CBMiVEFVX3lxTE5VOXlNXzl4d19QTkZjcDlnOXpJR0RSZE1YU092al9lNEtPSG1SMHBxWTVJM0FBT1J3OXRRblZOUmtReUx4VzQybVBmT0hOcFdQWmJ5Nw",
+      "source": "rosei_news",
+      "title": "労働者協同組合法が成立 地域課題の解決期待",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5VOXlNXzl4d19QTkZjcDlnOXpJR0RSZE1YU092al9lNEtPSG1SMHBxWTVJM0FBT1J3OXRRblZOUmtReUx4VzQybVBmT0hOcFdQWmJ5Nw?oc=5",
+      "publishedAt": "2020-12-04T08:00:00.000Z",
+      "category": "労政時報",
+      "fetchedAt": "2026-12-04T10:57:37.186Z",
+      "relevanceChecked": true,
+      "storyId": "rosei:CBMiVEFVX3lxTE5VOXlNXzl4d19QTkZjcDlnOXpJR0RSZE1YU092al9lNEtPSG1SMHBxWTVJM0FBT1J3OXRRblZOUmtReUx4VzQybVBmT0hOcFdQWmJ5Nw",
+      "summary": "労働者協同組合法が成立 地域課題の解決期待(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-04T10:57:44.176Z",
+      "stage": "成立・公布",
+      "isGuideline": false
     },
     {
       "id": "rosei:CBMiVEFVX3lxTE9zLXhIVEdpMmNHME93MXh6NDRHUzFJMkpPbTBsVUZaOXRhd3Bod3FwY0RDWXZpUTdvWG91RzFpcTlBcjZ5dzlQWF8yYmVlUUpFbkQxcg",
