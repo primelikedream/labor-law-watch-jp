@@ -1,6 +1,48 @@
 {
-  "updatedAt": "2026-12-04T10:57:44.394Z",
+  "updatedAt": "2026-12-05T03:27:40.551Z",
   "items": [
+    {
+      "id": "nikkei:CBMibEFVX3lxTFBESzFySEdHbjRLSXl2OVB0N1JtWlBLbElmbnVyNUtVem9xcU02d0FYNW9WN2s0LXZaTWpfSjBGNEE1T1ZUQTN3SnRrbVdMeXVUZGROeEZlTEVURWxsWU9fdi1Jb3VyaWxCRGktQg",
+      "source": "nikkei_news",
+      "title": "NY円相場、反発 1ドル=160円70〜80銭、米雇用統計受けドル売り",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBESzFySEdHbjRLSXl2OVB0N1JtWlBLbElmbnVyNUtVem9xcU02d0FYNW9WN2s0LXZaTWpfSjBGNEE1T1ZUQTN3SnRrbVdMeXVUZGROeEZlTEVURWxsWU9fdi1Jb3VyaWxCRGktQg?oc=5",
+      "publishedAt": "2026-12-04T23:09:07.000Z",
+      "category": "日経新聞",
+      "fetchedAt": "2026-12-05T03:27:34.081Z",
+      "relevanceChecked": true,
+      "storyId": "nikkei:CBMibEFVX3lxTFBESzFySEdHbjRLSXl2OVB0N1JtWlBLbElmbnVyNUtVem9xcU02d0FYNW9WN2s0LXZaTWpfSjBGNEE1T1ZUQTN3SnRrbVdMeXVUZGROeEZlTEVURWxsWU9fdi1Jb3VyaWxCRGktQg",
+      "summary": "NY円相場、反発 1ドル=160円70〜80銭、米雇用統計受けドル売り(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-05T03:27:39.693Z",
+      "isGuideline": false
+    },
+    {
+      "id": "nikkei:CBMibEFVX3lxTE5MejU2ZHF2MElWOU85MlB4dnFIQkRwZ3k1ZGdlYmkzRF85LURTVlZTMjNwTlIwakpWUTVkR1ZMZWFQYjhSaFhKT2NDaVZuc1UtS055dmttZjBhYXV0S1NiT1hnS1ZhLTFIa1hHNg",
+      "source": "nikkei_news",
+      "title": "NY債券、長期債反発 10年債利回り5.01% 米雇用統計やハイテク株安受け",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5MejU2ZHF2MElWOU85MlB4dnFIQkRwZ3k1ZGdlYmkzRF85LURTVlZTMjNwTlIwakpWUTVkR1ZMZWFQYjhSaFhKT2NDaVZuc1UtS055dmttZjBhYXV0S1NiT1hnS1ZhLTFIa1hHNg?oc=5",
+      "publishedAt": "2026-12-04T22:26:34.000Z",
+      "category": "日経新聞",
+      "fetchedAt": "2026-12-05T03:27:34.081Z",
+      "relevanceChecked": true,
+      "storyId": "nikkei:CBMibEFVX3lxTE5MejU2ZHF2MElWOU85MlB4dnFIQkRwZ3k1ZGdlYmkzRF85LURTVlZTMjNwTlIwakpWUTVkR1ZMZWFQYjhSaFhKT2NDaVZuc1UtS055dmttZjBhYXV0S1NiT1hnS1ZhLTFIa1hHNg",
+      "summary": "NY債券、長期債反発 10年債利回り5.01% 米雇用統計やハイテク株安受け(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-05T03:27:39.595Z",
+      "isGuideline": false
+    },
+    {
+      "id": "nikkei:CBMibEFVX3lxTE1QWlRFemVFNDIzVHd4a1dMaHNjUDFaRm9hTkVoV3Zxa2dOYzdKc1BkTm5sTkM3em1UYnJTMGJNRks5QThHNnBUdFlxM2I0N25JZGw4WVZOTDdacXphY0c2bjN3azNmakhxN1V4Zw",
+      "source": "nikkei_news",
+      "title": "ロンドン外為4日 ユーロ、対ドルで上昇に転じる 米雇用統計下振れで",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1QWlRFemVFNDIzVHd4a1dMaHNjUDFaRm9hTkVoV3Zxa2dOYzdKc1BkTm5sTkM3em1UYnJTMGJNRks5QThHNnBUdFlxM2I0N25JZGw4WVZOTDdacXphY0c2bjN3azNmakhxN1V4Zw?oc=5",
+      "publishedAt": "2026-12-04T17:10:40.000Z",
+      "category": "日経新聞",
+      "fetchedAt": "2026-12-05T03:27:34.081Z",
+      "relevanceChecked": true,
+      "storyId": "nikkei:CBMibEFVX3lxTE1QWlRFemVFNDIzVHd4a1dMaHNjUDFaRm9hTkVoV3Zxa2dOYzdKc1BkTm5sTkM3em1UYnJTMGJNRks5QThHNnBUdFlxM2I0N25JZGw4WVZOTDdacXphY0c2bjN3azNmakhxN1V4Zw",
+      "summary": "ロンドン外為4日 ユーロ、対ドルで上昇に転じる 米雇用統計下振れで(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-05T03:27:39.803Z",
+      "isGuideline": false
+    },
     {
       "id": "nikkei:CBMibEFVX3lxTE12QTVOSy1MY3h0dkJnZExDR01QTUhDaFRPRERrSDM2OTFhTWdYaENEeXpZRXdVcjJFdkg1eUNGUFFlT0lCdWVqTHd3NWZnY1VRTEFpaXBDdnBrTU9TbEs2MEZQanIzSUpPZmM1bQ",
       "source": "nikkei_news",
@@ -111,6 +153,20 @@
       "storyId": "rosei:CBMiVEFVX3lxTE9VTUxPbFhnZjVtc2thRjAzNjVBZVdidUl1VVotcjVsN3RWZjlFUC1pQ0VaU3dRRGVmMjh6Wl80bVNFSUZGTVFPN01KS1Z3bjQxVUJtRA",
       "summary": "介護を理由とする「所定外労働の制限」を適用する場合、固定残業代を不支給としてもよいか(詳細は元記事を参照)",
       "summarizedAt": "2026-12-04T10:57:44.390Z",
+      "isGuideline": false
+    },
+    {
+      "id": "rosei:CBMiVEFVX3lxTE13dGdvUzZTREt5X0ZvdVFIRHMzRGpkV2V6TXZUQ3JvR3BLZGpoQ2Z6RlNjVkxEaEpEM0FGQ2hFM29xR2lia1JpQkk2QnVNRnBLcWlCZQ",
+      "source": "rosei_news",
+      "title": "出向先でのセクシュアルハラスメントに対し、出向元企業が負うべき責任の範囲とは",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE13dGdvUzZTREt5X0ZvdVFIRHMzRGpkV2V6TXZUQ3JvR3BLZGpoQ2Z6RlNjVkxEaEpEM0FGQ2hFM29xR2lia1JpQkk2QnVNRnBLcWlCZQ?oc=5",
+      "publishedAt": "2026-12-04T01:18:35.000Z",
+      "category": "労政時報",
+      "fetchedAt": "2026-12-05T03:27:34.082Z",
+      "relevanceChecked": true,
+      "storyId": "rosei:CBMiVEFVX3lxTE13dGdvUzZTREt5X0ZvdVFIRHMzRGpkV2V6TXZUQ3JvR3BLZGpoQ2Z6RlNjVkxEaEpEM0FGQ2hFM29xR2lia1JpQkk2QnVNRnBLcWlCZQ",
+      "summary": "出向先でのセクシュアルハラスメントに対し、出向元企業が負うべき責任の範囲とは(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-05T03:27:40.548Z",
       "isGuideline": false
     },
     {
@@ -2161,6 +2217,20 @@
       "storyId": "nikkei:CBMibEFVX3lxTE1LaDYyNDJzZUVNaURWeXdtMWVvdGZVZGRQX1VkQkZ1NW45N0dfdDVwTHpZQ1BWMzEyTmxRem1NaFRvMXhpU3l1a2FxcWI5c1JaSldoR0ZlcGJIQ251WWJwRFVQblJIbTJNMTlkcg",
       "summary": "厚生労働省は、障害者雇用を代行する業務請負サービス事業者に対して登録制の導入を検討しています。企業の法定雇用率達成を支援する業者のうち、悪質な事業者を排除し、適正な障害者雇用を促進する狙いがあります。",
       "summarizedAt": "2026-11-12T02:45:24.607Z",
+      "isGuideline": false
+    },
+    {
+      "id": "nikkei:CBMiZ0FVX3lxTFB3LVR1V3NiN0RqSW13UE4zYzMzbTlMQ1dGcjJsTDNEaVVhX3hMTUdoeGVLQ21DVzFfZUQ0RlNOU2ZQRGJLSkw4NUFaRjhvQy1ELW1aS3hCR3AxNVFyRmZVWjBLTVdXanc",
+      "source": "nikkei_news",
+      "title": "先輩の育休で私が実質ワンオペに、上司は「短期間なので頑張って」と言う",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB3LVR1V3NiN0RqSW13UE4zYzMzbTlMQ1dGcjJsTDNEaVVhX3hMTUdoeGVLQ21DVzFfZUQ0RlNOU2ZQRGJLSkw4NUFaRjhvQy1ELW1aS3hCR3AxNVFyRmZVWjBLTVdXanc?oc=5",
+      "publishedAt": "2026-11-11T08:00:00.000Z",
+      "category": "日経新聞",
+      "fetchedAt": "2026-12-05T03:27:34.081Z",
+      "relevanceChecked": true,
+      "storyId": "nikkei:CBMiZ0FVX3lxTFB3LVR1V3NiN0RqSW13UE4zYzMzbTlMQ1dGcjJsTDNEaVVhX3hMTUdoeGVLQ21DVzFfZUQ0RlNOU2ZQRGJLSkw4NUFaRjhvQy1ELW1aS3hCR3AxNVFyRmZVWjBLTVdXanc",
+      "summary": "先輩の育休で私が実質ワンオペに、上司は「短期間なので頑張って」と言う(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-05T03:27:40.014Z",
       "isGuideline": false
     },
     {
@@ -16249,6 +16319,20 @@
       "isGuideline": false
     },
     {
+      "id": "nikkei:CBMirwFBVV95cUxNMFJIN29CRHpjUVpMMzRBNkU4ZGg3TUdyUkd6RlFqQnZ3bUJsLTN4UVRKenF5VHRzclNRQ3h2Z0pna2dlTVBfM0p5Sms2ODFrNV83bHlicTFDVzBzN245V2VhMkQ4ZGlYT2JUcEZGdTE0eUNKRTd0elk5V0c0VXFJaFdNcm5ISUZ0TzlHdjFpUEVhNzRQRzJ6QTBucTd0RTBVLUpBeFBYWWtmTEJFQjQw",
+      "source": "nikkei_news",
+      "title": "好業績下の賃上げラッシュ",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMFJIN29CRHpjUVpMMzRBNkU4ZGg3TUdyUkd6RlFqQnZ3bUJsLTN4UVRKenF5VHRzclNRQ3h2Z0pna2dlTVBfM0p5Sms2ODFrNV83bHlicTFDVzBzN245V2VhMkQ4ZGlYT2JUcEZGdTE0eUNKRTd0elk5V0c0VXFJaFdNcm5ISUZ0TzlHdjFpUEVhNzRQRzJ6QTBucTd0RTBVLUpBeFBYWWtmTEJFQjQw?oc=5",
+      "publishedAt": "2024-09-12T07:00:00.000Z",
+      "category": "日経新聞",
+      "fetchedAt": "2026-12-05T03:27:34.081Z",
+      "relevanceChecked": true,
+      "storyId": "nikkei:CBMirwFBVV95cUxNMFJIN29CRHpjUVpMMzRBNkU4ZGg3TUdyUkd6RlFqQnZ3bUJsLTN4UVRKenF5VHRzclNRQ3h2Z0pna2dlTVBfM0p5Sms2ODFrNV83bHlicTFDVzBzN245V2VhMkQ4ZGlYT2JUcEZGdTE0eUNKRTd0elk5V0c0VXFJaFdNcm5ISUZ0TzlHdjFpUEVhNzRQRzJ6QTBucTd0RTBVLUpBeFBYWWtmTEJFQjQw",
+      "summary": "好業績下の賃上げラッシュ(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-05T03:27:40.335Z",
+      "isGuideline": false
+    },
+    {
       "id": "rosei:CBMiVEFVX3lxTE5MZDVHa0hOX0Y0OXktREdjNnhPdk1hTmNjUExsNkNsU1pmdUc2UlRuclJNMWFGZWtWYW9OdkFDb0xjOU5SUmEwZWplcTdFZ2kyUnRuaw",
       "source": "rosei_news",
       "title": "人手不足、コロナ後深刻 ２４年版の労働経済白書",
@@ -17540,6 +17624,20 @@
       "isGuideline": false
     },
     {
+      "id": "nikkei:CBMiT0FVX3lxTE1DdEo4TVhXMnNqbWNRWkNnZ3dMRGIxM0J1ZU02ZEw4Sk5UdU9icTVnaW1BeER3dlVROVhXZk1DbWRzdjI1RmZzSnIxLTkwZ1k",
+      "source": "nikkei_news",
+      "title": "賃上げ・春闘2027 企業や業界の最新動向",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1DdEo4TVhXMnNqbWNRWkNnZ3dMRGIxM0J1ZU02ZEw4Sk5UdU9icTVnaW1BeER3dlVROVhXZk1DbWRzdjI1RmZzSnIxLTkwZ1k?oc=5",
+      "publishedAt": "2023-10-30T13:49:42.000Z",
+      "category": "日経新聞",
+      "fetchedAt": "2026-12-05T03:27:34.081Z",
+      "relevanceChecked": true,
+      "storyId": "nikkei:CBMiT0FVX3lxTE1DdEo4TVhXMnNqbWNRWkNnZ3dMRGIxM0J1ZU02ZEw4Sk5UdU9icTVnaW1BeER3dlVROVhXZk1DbWRzdjI1RmZzSnIxLTkwZ1k",
+      "summary": "賃上げ・春闘2027 企業や業界の最新動向(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-05T03:27:40.441Z",
+      "isGuideline": false
+    },
+    {
       "id": "nikkei:CBMiWEFVX3lxTE5HU2pEUjVJMF94UlJ5aVJkaS11QU02OElCOEZ6UUFBdFlJVjRTdXhCamNtU1Q1M1hvT2tsczdkM2dOXzZVTGxxZEM5S3FhaS1GYk9uOFdHWUU",
       "source": "nikkei_news",
       "title": "賃上げ・春闘2027 企業や業界の最新動向",
@@ -17650,6 +17748,20 @@
       "storyId": "rosei:CBMiW0FVX3lxTE9IWXQyRC0tOS1rM2FhY3VtaEltNzR2ZkdCdjhYUVNsTUZvTVZLeWhMUGYtZF90aHhGYlVYeFlBZXp0OWJNOUVaQlVKN0dObEdqNHZlRENkNThUa2c",
       "isGuideline": false,
       "relevanceChecked": true
+    },
+    {
+      "id": "nikkei:CBMi1wFBVV95cUxOWEdBMUFVb0E3aFhpVV8zX1VmbUpPSzdMdnFfdnBZOHF1bVVsdzJKb1E1eGpSeEhYX0N0dmdWRzdHdVJPMFZlZklfRnFDcWo5c1lrVm9rSkpXX0xna3hXbGFDcVJpaDBKeGc1SzdnakFyWkVlQ1VFRDVxQ24zT3NodzV0bmRmdVVIMXVhdmFIaXJ5VW9uaG5RYlV3TlN3NEllMlRVSmF0OHgzQTlvQjZmS0QyRER0Y3JQekNNallFNUV6cVJzSmpVTVNMZTU3b0NxWVhIN2Q5TQ",
+      "source": "nikkei_news",
+      "title": "再雇用者のモチベーション、「高まらない」が65％超（2ページ目）",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOWEdBMUFVb0E3aFhpVV8zX1VmbUpPSzdMdnFfdnBZOHF1bVVsdzJKb1E1eGpSeEhYX0N0dmdWRzdHdVJPMFZlZklfRnFDcWo5c1lrVm9rSkpXX0xna3hXbGFDcVJpaDBKeGc1SzdnakFyWkVlQ1VFRDVxQ24zT3NodzV0bmRmdVVIMXVhdmFIaXJ5VW9uaG5RYlV3TlN3NEllMlRVSmF0OHgzQTlvQjZmS0QyRER0Y3JQekNNallFNUV6cVJzSmpVTVNMZTU3b0NxWVhIN2Q5TQ?oc=5",
+      "publishedAt": "2023-09-29T07:00:00.000Z",
+      "category": "日経新聞",
+      "fetchedAt": "2026-12-05T03:27:34.081Z",
+      "relevanceChecked": true,
+      "storyId": "nikkei:CBMi1wFBVV95cUxOWEdBMUFVb0E3aFhpVV8zX1VmbUpPSzdMdnFfdnBZOHF1bVVsdzJKb1E1eGpSeEhYX0N0dmdWRzdHdVJPMFZlZklfRnFDcWo5c1lrVm9rSkpXX0xna3hXbGFDcVJpaDBKeGc1SzdnakFyWkVlQ1VFRDVxQ24zT3NodzV0bmRmdVVIMXVhdmFIaXJ5VW9uaG5RYlV3TlN3NEllMlRVSmF0OHgzQTlvQjZmS0QyRER0Y3JQekNNallFNUV6cVJzSmpVTVNMZTU3b0NxWVhIN2Q5TQ",
+      "summary": "再雇用者のモチベーション、「高まらない」が65％超（2ページ目）(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-05T03:27:39.909Z",
+      "isGuideline": false
     },
     {
       "id": "nikkei:CBMi9wFBVV95cUxOUU9ubGVZT3VHNTI3eGVvRVZWWkJ0bExiaWhjY2JicmpLTVpvUEJjc19WOGhaWUJfZmYycEk2bmF6MDJzSlFCQmJtckhVMGJRb1BGWEpNZFpfcVhBVXVFVW84c2RTblJzUWtOczZqTkZtMnRMMDBzTmxJczZ6X0oyMWlPb1lwaFhINVV6YnQ4cHZ6azlZbTFOV3dQRDFUd284bVlxUEFXRFVSSjdIV0JTUXVSdk15cU1aaXZoNGZUd1VXRU04YndmQW1pZE9QSXROUU9jM0pkWXZLWEhYSzd3cnV0eTRldXJWZ3ZEM2NJbUJUTkMyQ3k0",
@@ -18489,6 +18601,20 @@
       "storyId": "nikkei:CBMi4gFBVV95cUxNV21KWEQyUmNYTngwckZmaDNyeHBWOWZyV0d6bUMxZWFPaF9vUkFnV2Ziem5nT1JZMVA4aXJ4dU15SU5hNWJzNUU1VVNEdzdDVWtMTFJFbUlWRUZTZkRIaWhjejNGV1RRbjFXMFN1NkktcXRXdTVZa0h1VnlRX3BKZ3pxZHo5eDJGYmc1TlVFMUFjSXU4WmpXQTlCNVk1WW9vTm1CSUlkMXBrQWo3bjZIa3Zpb1VQZHI5d0ZRR1lYTW95Ul9ELWdvQW1rUlJzVUNkcjZTUE1Xa3RoX0hReWVwbHVB",
       "summary": "# 要約\n\n日本経済新聞が「賃上げ包囲網」という見出しで報じていますが、記事本文がないため具体的な法改正内容や企業が取るべき対応は不明です。賃上げに関する政策動向や法制度の変更可能性について、原文を確認する必要があります。\n\n(80字)",
       "summarizedAt": "2026-11-26T04:01:57.983Z",
+      "isGuideline": false
+    },
+    {
+      "id": "nikkei:CBMizAFBVV95cUxPR3JoRzNELVloN2lTRkhSUUh6Q3B5RDlVTG8xc1B0MWVuVzhQRE82NVpEaGhMY3pBcGRFSGoyZjNQc2gwVTdIN0lKU3IxTEJHaXp2YlliTGFXYlpRUnM0SnFNZ3NJODV3X3lpTGhGWFZHWGh0czk4Zm11azdVaXBWdGRtY21KU0xsQVBlR3luenBDSDljRUk3NHBrdzEwLVZzTWVXSUlGRjFqQV96T1A4QmhpTFp1SENLLUZITFhta2NmcVl3SHU0bEoxR0s",
+      "source": "nikkei_news",
+      "title": "賃上げ包囲網",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPR3JoRzNELVloN2lTRkhSUUh6Q3B5RDlVTG8xc1B0MWVuVzhQRE82NVpEaGhMY3pBcGRFSGoyZjNQc2gwVTdIN0lKU3IxTEJHaXp2YlliTGFXYlpRUnM0SnFNZ3NJODV3X3lpTGhGWFZHWGh0czk4Zm11azdVaXBWdGRtY21KU0xsQVBlR3luenBDSDljRUk3NHBrdzEwLVZzTWVXSUlGRjFqQV96T1A4QmhpTFp1SENLLUZITFhta2NmcVl3SHU0bEoxR0s?oc=5",
+      "publishedAt": "2022-07-20T07:00:00.000Z",
+      "category": "日経新聞",
+      "fetchedAt": "2026-12-05T03:27:34.081Z",
+      "relevanceChecked": true,
+      "storyId": "nikkei:CBMizAFBVV95cUxPR3JoRzNELVloN2lTRkhSUUh6Q3B5RDlVTG8xc1B0MWVuVzhQRE82NVpEaGhMY3pBcGRFSGoyZjNQc2gwVTdIN0lKU3IxTEJHaXp2YlliTGFXYlpRUnM0SnFNZ3NJODV3X3lpTGhGWFZHWGh0czk4Zm11azdVaXBWdGRtY21KU0xsQVBlR3luenBDSDljRUk3NHBrdzEwLVZzTWVXSUlGRjFqQV96T1A4QmhpTFp1SENLLUZITFhta2NmcVl3SHU0bEoxR0s",
+      "summary": "賃上げ包囲網(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-05T03:27:40.236Z",
       "isGuideline": false
     },
     {
@@ -19961,6 +20087,20 @@
       "storyId": "nikkei:CBMiWEFVX3lxTE9ybEVhM3dzWWl5OGFycVVKTXpfc3Jmb0dxOTIxN3dpSXZrX0NkaEF2N2k4SGJua2FZRllqbFZVUEp2NjBWTGxtSEg0SFpxVnd2aXVnQXo3blI",
       "summary": "【要約】\nハラスメント相談窓口の適切な対応が職場環境改善の鍵となるため、人事・労務担当者は相談を受けた際の傾聴姿勢、迅速な事実確認、プライバシー保護などの対応スキルを向上させる必要があります。\n\n(99字)",
       "summarizedAt": "2026-11-30T03:13:59.110Z",
+      "isGuideline": false
+    },
+    {
+      "id": "nikkei:CBMiZ0FVX3lxTE5Dbk9OcExOcVRfT3I0cGJtWHBqblBpTWFGNERBZzRlQlNzTVZzc2VvcWJsaE05b0xsSWV1cUJLYmNDVlRRb2s4VDZ5ekNkcTI5a2x0MDBfZUkxbmFDMnh2c1MzYnE5cWs",
+      "source": "nikkei_news",
+      "title": "パナソニックが病院用の自律搬送ロボ拡販へ、人手不足への「特効薬」になるか",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5Dbk9OcExOcVRfT3I0cGJtWHBqblBpTWFGNERBZzRlQlNzTVZzc2VvcWJsaE05b0xsSWV1cUJLYmNDVlRRb2s4VDZ5ekNkcTI5a2x0MDBfZUkxbmFDMnh2c1MzYnE5cWs?oc=5",
+      "publishedAt": "2019-06-21T07:00:00.000Z",
+      "category": "日経新聞",
+      "fetchedAt": "2026-12-05T03:27:34.081Z",
+      "relevanceChecked": true,
+      "storyId": "nikkei:CBMiZ0FVX3lxTE5Dbk9OcExOcVRfT3I0cGJtWHBqblBpTWFGNERBZzRlQlNzTVZzc2VvcWJsaE05b0xsSWV1cUJLYmNDVlRRb2s4VDZ5ekNkcTI5a2x0MDBfZUkxbmFDMnh2c1MzYnE5cWs",
+      "summary": "パナソニックが病院用の自律搬送ロボ拡販へ、人手不足への「特効薬」になるか(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-05T03:27:40.131Z",
       "isGuideline": false
     },
     {
