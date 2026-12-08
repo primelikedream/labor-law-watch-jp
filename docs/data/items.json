@@ -1,6 +1,174 @@
 {
-  "updatedAt": "2026-12-07T03:07:27.130Z",
+  "updatedAt": "2026-12-08T07:27:38.569Z",
   "items": [
+    {
+      "id": "nikkei:CBMiakFVX3lxTE9XZ0ZtZ3FZWGZFTVVNUmxLdjBiQ1pyTlFONGJDSnI4aHRpSUhZcm1LNzNwTzIxcmhrSm84OXljaWVlWWk3aEYyTm9iQ3BsaTdmeF9BWXIzeXlBaWVCYndBYnl3Vkd0WUt5d2c",
+      "source": "nikkei_news",
+      "title": "エスプール[2471]：障がい者雇用の「質」向上へ、電子日報システム「とどくノート」を2027年1月から提供 2026年12月8日(適時開示) ：日経会社情報DIGITAL",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9XZ0ZtZ3FZWGZFTVVNUmxLdjBiQ1pyTlFONGJDSnI4aHRpSUhZcm1LNzNwTzIxcmhrSm84OXljaWVlWWk3aEYyTm9iQ3BsaTdmeF9BWXIzeXlBaWVCYndBYnl3Vkd0WUt5d2c?oc=5",
+      "publishedAt": "2026-12-08T06:30:00.000Z",
+      "category": "日経新聞",
+      "fetchedAt": "2026-12-08T07:27:30.792Z",
+      "relevanceChecked": true,
+      "storyId": "nikkei:CBMiakFVX3lxTE9XZ0ZtZ3FZWGZFTVVNUmxLdjBiQ1pyTlFONGJDSnI4aHRpSUhZcm1LNzNwTzIxcmhrSm84OXljaWVlWWk3aEYyTm9iQ3BsaTdmeF9BWXIzeXlBaWVCYndBYnl3Vkd0WUt5d2c",
+      "summary": "エスプール[2471]：障がい者雇用の「質」向上へ、電子日報システム「とどくノート」を2027年1月から提供 2026年12月8日(適時開示) ：日経会社情報DIGITAL(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-08T07:27:37.242Z",
+      "isGuideline": false
+    },
+    {
+      "id": "nikkei:CBMibEFVX3lxTE04b0o2Nzc5UkJIckdHNTRPR2ZQa3Q4b0MzYXJFX243WmUxTGRXS3E3aExWV1dfSGxaZ0VsV0VuZkZnc3BEME1JUnlldmxtZEdHaWtlNUIwT0FpTFNGdDJVbUFlLWdXWTNrUURjZQ",
+      "source": "nikkei_news",
+      "title": "UAゼンセン、最大7%賃上げ要求 永島会長「労働者に適正分配を」",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE04b0o2Nzc5UkJIckdHNTRPR2ZQa3Q4b0MzYXJFX243WmUxTGRXS3E3aExWV1dfSGxaZ0VsV0VuZkZnc3BEME1JUnlldmxtZEdHaWtlNUIwT0FpTFNGdDJVbUFlLWdXWTNrUURjZQ?oc=5",
+      "publishedAt": "2026-12-08T05:26:35.000Z",
+      "category": "日経新聞",
+      "fetchedAt": "2026-12-08T07:27:30.792Z",
+      "relevanceChecked": true,
+      "storyId": "nikkei:CBMibEFVX3lxTE04b0o2Nzc5UkJIckdHNTRPR2ZQa3Q4b0MzYXJFX243WmUxTGRXS3E3aExWV1dfSGxaZ0VsV0VuZkZnc3BEME1JUnlldmxtZEdHaWtlNUIwT0FpTFNGdDJVbUFlLWdXWTNrUURjZQ",
+      "summary": "UAゼンセン、最大7%賃上げ要求 永島会長「労働者に適正分配を」(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-08T07:27:37.052Z",
+      "isGuideline": false
+    },
+    {
+      "id": "mhlw:https://www.mhlw.go.jp/stf/newpage_77863.html",
+      "source": "mhlw_news",
+      "title": "「第38回 労働政策審議会勤労者生活分科会」を開催します（開催案内）",
+      "url": "https://www.mhlw.go.jp/stf/newpage_77863.html",
+      "publishedAt": "2026-12-08T05:00:00.000Z",
+      "category": "厚労省 報道・新着情報",
+      "fetchedAt": "2026-12-08T07:27:31.233Z",
+      "storyId": "mhlw:https://www.mhlw.go.jp/stf/newpage_77863.html",
+      "summary": "「第38回 労働政策審議会勤労者生活分科会」を開催します（開催案内）(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-08T07:27:36.558Z",
+      "stage": "審議会検討",
+      "isGuideline": false
+    },
+    {
+      "id": "mhlw:https://www.mhlw.go.jp/stf/newpage_77633.html",
+      "source": "mhlw_news",
+      "title": "第218回労働政策審議会労働条件分科会　開催案内",
+      "url": "https://www.mhlw.go.jp/stf/newpage_77633.html",
+      "publishedAt": "2026-12-08T05:00:00.000Z",
+      "category": "厚労省 報道・新着情報",
+      "fetchedAt": "2026-12-08T07:27:31.233Z",
+      "storyId": "mhlw:https://www.mhlw.go.jp/stf/newpage_77633.html",
+      "summary": "第218回労働政策審議会労働条件分科会　開催案内(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-08T07:27:36.658Z",
+      "stage": "審議会検討",
+      "isGuideline": false
+    },
+    {
+      "id": "mhlw:https://www.mhlw.go.jp/stf/newpage_77880.html",
+      "source": "mhlw_news",
+      "title": "2026年11月13日　第42回労働政策審議会労働政策基本部会議事録",
+      "url": "https://www.mhlw.go.jp/stf/newpage_77880.html",
+      "publishedAt": "2026-12-08T03:00:00.000Z",
+      "category": "厚労省 報道・新着情報",
+      "fetchedAt": "2026-12-08T07:27:31.233Z",
+      "storyId": "mhlw:https://www.mhlw.go.jp/stf/newpage_77880.html",
+      "summary": "2026年11月13日　第42回労働政策審議会労働政策基本部会議事録(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-08T07:27:36.753Z",
+      "stage": "審議会検討",
+      "isGuideline": false
+    },
+    {
+      "id": "nikkei:CBMibEFVX3lxTE82SDJ3NVV1QXFXaFFneHUxcDkzYWtFb1c1V0c0ZmV1aEVZQ3pUNXhySmQwNGJEeC1BWUpSbEtPNUItSEZHLTVlX0RBQ1dIeVlUSmZoNFg0clpMQ3Mta01pX0h0RVotUUNtb2FpdQ",
+      "source": "nikkei_news",
+      "title": "裁量労働制が試す労使の力量 やりがいと健康の二兎を追え",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE82SDJ3NVV1QXFXaFFneHUxcDkzYWtFb1c1V0c0ZmV1aEVZQ3pUNXhySmQwNGJEeC1BWUpSbEtPNUItSEZHLTVlX0RBQ1dIeVlUSmZoNFg0clpMQ3Mta01pX0h0RVotUUNtb2FpdQ?oc=5",
+      "publishedAt": "2026-12-08T01:30:00.000Z",
+      "category": "日経新聞",
+      "fetchedAt": "2026-12-08T07:27:30.792Z",
+      "relevanceChecked": true,
+      "storyId": "nikkei:CBMibEFVX3lxTE82SDJ3NVV1QXFXaFFneHUxcDkzYWtFb1c1V0c0ZmV1aEVZQ3pUNXhySmQwNGJEeC1BWUpSbEtPNUItSEZHLTVlX0RBQ1dIeVlUSmZoNFg0clpMQ3Mta01pX0h0RVotUUNtb2FpdQ",
+      "summary": "裁量労働制が試す労使の力量 やりがいと健康の二兎を追え(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-08T07:27:37.342Z",
+      "isGuideline": false
+    },
+    {
+      "id": "nikkei:CBMibEFVX3lxTE9HUkxYczdwWUxhbjlaZElHOVl1VE43dFRpWENBRHV6cU01cElOOVZqV216dWxTbHFjWkpQMGVzblFhNHQzcnBtRWpsRlFlQnVhQVpGb054ZWJucmFUYlYxUm04a0tqWFUyVy00dQ",
+      "source": "nikkei_news",
+      "title": "10月の実質賃金0.9%増、10カ月連続プラス 最低賃金引き上げを反映",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9HUkxYczdwWUxhbjlaZElHOVl1VE43dFRpWENBRHV6cU01cElOOVZqV216dWxTbHFjWkpQMGVzblFhNHQzcnBtRWpsRlFlQnVhQVpGb054ZWJucmFUYlYxUm04a0tqWFUyVy00dQ?oc=5",
+      "publishedAt": "2026-12-07T23:30:00.000Z",
+      "category": "日経新聞",
+      "fetchedAt": "2026-12-08T07:27:30.792Z",
+      "relevanceChecked": true,
+      "storyId": "nikkei:CBMibEFVX3lxTE9HUkxYczdwWUxhbjlaZElHOVl1VE43dFRpWENBRHV6cU01cElOOVZqV216dWxTbHFjWkpQMGVzblFhNHQzcnBtRWpsRlFlQnVhQVpGb054ZWJucmFUYlYxUm04a0tqWFUyVy00dQ",
+      "summary": "10月の実質賃金0.9%増、10カ月連続プラス 最低賃金引き上げを反映(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-08T07:27:36.950Z",
+      "isGuideline": false
+    },
+    {
+      "id": "nikkei:CBMifkFVX3lxTE9ZWXNTaFNGOElZUTFiM1gyaHVyRDRvZ2o0WTN1NnRuNG9UVXhJWThtOVVMZzMwWU1odE13QnZLUzM1b2pYNVZ0d19HeDJuRjhXVk1WQUN2UU1McHBxVlVENDR1bERHLU9FTFhfSkZEQTJvWkxuYVFWOVdyV2tCUQ",
+      "source": "nikkei_news",
+      "title": "人気の理由は？「トラック→タクシー、転職倍増」など3本をお届けします",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9ZWXNTaFNGOElZUTFiM1gyaHVyRDRvZ2o0WTN1NnRuNG9UVXhJWThtOVVMZzMwWU1odE13QnZLUzM1b2pYNVZ0d19HeDJuRjhXVk1WQUN2UU1McHBxVlVENDR1bERHLU9FTFhfSkZEQTJvWkxuYVFWOVdyV2tCUQ?oc=5",
+      "publishedAt": "2026-12-07T20:00:02.000Z",
+      "category": "日経新聞",
+      "fetchedAt": "2026-12-08T07:27:30.792Z",
+      "relevanceChecked": true,
+      "storyId": "nikkei:CBMifkFVX3lxTE9ZWXNTaFNGOElZUTFiM1gyaHVyRDRvZ2o0WTN1NnRuNG9UVXhJWThtOVVMZzMwWU1odE13QnZLUzM1b2pYNVZ0d19HeDJuRjhXVk1WQUN2UU1McHBxVlVENDR1bERHLU9FTFhfSkZEQTJvWkxuYVFWOVdyV2tCUQ",
+      "summary": "人気の理由は？「トラック→タクシー、転職倍増」など3本をお届けします(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-08T07:27:37.445Z",
+      "isGuideline": false
+    },
+    {
+      "id": "nikkei:CBMibEFVX3lxTE9MLXFQSF9yQy1UOFZiQnlVOV9VY0xlX19vbVhvSmx6V3lNM0xzTTgyZUN5dmIzNFgycDRMZGl1YnhCdDk3R213TVJpQ2tVcTlkMElqcVMtdjVxMldaQ0Y4ZHlsTHFaODZ6N2NIaw",
+      "source": "nikkei_news",
+      "title": "障害者雇用、機会拡大から働きがいへ AIや資格者育成で接し方向上",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9MLXFQSF9yQy1UOFZiQnlVOV9VY0xlX19vbVhvSmx6V3lNM0xzTTgyZUN5dmIzNFgycDRMZGl1YnhCdDk3R213TVJpQ2tVcTlkMElqcVMtdjVxMldaQ0Y4ZHlsTHFaODZ6N2NIaw?oc=5",
+      "publishedAt": "2026-12-07T20:00:00.000Z",
+      "category": "日経新聞",
+      "fetchedAt": "2026-12-08T07:27:30.792Z",
+      "relevanceChecked": true,
+      "storyId": "nikkei:CBMibEFVX3lxTE9MLXFQSF9yQy1UOFZiQnlVOV9VY0xlX19vbVhvSmx6V3lNM0xzTTgyZUN5dmIzNFgycDRMZGl1YnhCdDk3R213TVJpQ2tVcTlkMElqcVMtdjVxMldaQ0Y4ZHlsTHFaODZ6N2NIaw",
+      "summary": "障害者雇用、機会拡大から働きがいへ AIや資格者育成で接し方向上(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-08T07:27:37.147Z",
+      "isGuideline": false
+    },
+    {
+      "id": "nikkei:CBMibEFVX3lxTFB3LXFLaEx0RUhyMjNnNVZRSW85UWIwTlVnZllucWVOV1VhdzBmb3pOMVp4aFRoaVNyZUc3WmhvWFNCNUdDdE1xVGdmY2d5U1RTNlc2QndVNjVWZXhHZDFUakZrM3dZZ3BLTWZ6bA",
+      "source": "nikkei_news",
+      "title": "賃上げ促進税制の廃止・縮小「慎重に検討を」 筒井経団連会長",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB3LXFLaEx0RUhyMjNnNVZRSW85UWIwTlVnZllucWVOV1VhdzBmb3pOMVp4aFRoaVNyZUc3WmhvWFNCNUdDdE1xVGdmY2d5U1RTNlc2QndVNjVWZXhHZDFUakZrM3dZZ3BLTWZ6bA?oc=5",
+      "publishedAt": "2026-12-07T09:26:15.000Z",
+      "category": "日経新聞",
+      "fetchedAt": "2026-12-08T07:27:30.792Z",
+      "relevanceChecked": true,
+      "storyId": "nikkei:CBMibEFVX3lxTFB3LXFLaEx0RUhyMjNnNVZRSW85UWIwTlVnZllucWVOV1VhdzBmb3pOMVp4aFRoaVNyZUc3WmhvWFNCNUdDdE1xVGdmY2d5U1RTNlc2QndVNjVWZXhHZDFUakZrM3dZZ3BLTWZ6bA",
+      "summary": "賃上げ促進税制の廃止・縮小「慎重に検討を」 筒井経団連会長(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-08T07:27:37.632Z",
+      "isGuideline": false
+    },
+    {
+      "id": "nikkei:CBMiZ0FVX3lxTE0xSmlaX3JHMzlkdklpN1NxdFRZdXRROS1QdklxSnJPWnpTa2l3SFI3M3VReTl5a3M4WHR4d0gwX0FXS2NrUDNpRV9jMHphZG1OUjNsZ1VibWtRUG93VGVsQzlnbk5XZkk",
+      "source": "nikkei_news",
+      "title": "インフロニア岐部社長「人手不足でもうかってよいのか」 デリダの哲学",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0xSmlaX3JHMzlkdklpN1NxdFRZdXRROS1QdklxSnJPWnpTa2l3SFI3M3VReTl5a3M4WHR4d0gwX0FXS2NrUDNpRV9jMHphZG1OUjNsZ1VibWtRUG93VGVsQzlnbk5XZkk?oc=5",
+      "publishedAt": "2026-12-07T08:00:00.000Z",
+      "category": "日経新聞",
+      "fetchedAt": "2026-12-08T07:27:30.792Z",
+      "relevanceChecked": true,
+      "storyId": "nikkei:CBMiZ0FVX3lxTE0xSmlaX3JHMzlkdklpN1NxdFRZdXRROS1QdklxSnJPWnpTa2l3SFI3M3VReTl5a3M4WHR4d0gwX0FXS2NrUDNpRV9jMHphZG1OUjNsZ1VibWtRUG93VGVsQzlnbk5XZkk",
+      "summary": "インフロニア岐部社長「人手不足でもうかってよいのか」 デリダの哲学(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-08T07:27:37.534Z",
+      "isGuideline": false
+    },
+    {
+      "id": "mhlw:https://www.mhlw.go.jp/stf/newpage_77363.html",
+      "source": "mhlw_news",
+      "title": "第34回キャリアコンサルタント登録制度等に関する検討会を12月14日に開催します",
+      "url": "https://www.mhlw.go.jp/stf/newpage_77363.html",
+      "publishedAt": "2026-12-07T05:00:00.000Z",
+      "category": "厚労省 報道・新着情報",
+      "fetchedAt": "2026-12-08T07:27:31.233Z",
+      "storyId": "mhlw:https://www.mhlw.go.jp/stf/newpage_77363.html",
+      "summary": "第34回キャリアコンサルタント登録制度等に関する検討会を12月14日に開催します(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-08T07:27:36.856Z",
+      "stage": "審議会検討",
+      "isGuideline": false
+    },
     {
       "id": "nikkei:CBMibEFVX3lxTE5kOHdfYUR1VkI5bjZzRktwUm9PWWxpZXNmVkVnYWRIMmFIZi1fZDZfaDRJY1o0V2paMExfa3dYUEZMd1FSTV9UV3hWcTZCaHMyMjNHek9kWlZqQkxqdWN1b25Yd3hJQkI0ajdyYw",
       "source": "nikkei_news",
@@ -139,6 +307,20 @@
       "storyId": "nikkei:CBMibEFVX3lxTFAtRmMtOFJPVlY5SEota2ZTX3N5N1NKRHFZVmF1WnZxbU92cm9rYWJnOW52SWFKWjVUeUp5MC1sN2s0cGhqSHpYWEFZcF9rejE5SFM4aEpoY2hySlUyZGpkb1NZdkNEUGdMNnJabg",
       "summary": "国会対応が多いと医療費高い？ 元厚労官僚が促す働き方改革(詳細は元記事を参照)",
       "summarizedAt": "2026-12-06T03:04:06.946Z",
+      "isGuideline": false
+    },
+    {
+      "id": "rosei:CBMiVEFVX3lxTE9zU2tUMnIzdFYyZ25KblNHejR5RTZibERBZ1NRRnR2MHZFNG04X0VHM2RFamhoRHFsYXp2UE9BSkNONThtdUI2TldtVFk4TEVBbXk5dg",
+      "source": "rosei_news",
+      "title": "けが予防で専属理学療法士 企業が雇用、人手不足懸念 元気な職場、生産性向上",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9zU2tUMnIzdFYyZ25KblNHejR5RTZibERBZ1NRRnR2MHZFNG04X0VHM2RFamhoRHFsYXp2UE9BSkNONThtdUI2TldtVFk4TEVBbXk5dg?oc=5",
+      "publishedAt": "2026-12-05T08:00:00.000Z",
+      "category": "労政時報",
+      "fetchedAt": "2026-12-08T07:27:30.793Z",
+      "relevanceChecked": true,
+      "storyId": "rosei:CBMiVEFVX3lxTE9zU2tUMnIzdFYyZ25KblNHejR5RTZibERBZ1NRRnR2MHZFNG04X0VHM2RFamhoRHFsYXp2UE9BSkNONThtdUI2TldtVFk4TEVBbXk5dg",
+      "summary": "けが予防で専属理学療法士 企業が雇用、人手不足懸念 元気な職場、生産性向上(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-08T07:27:37.834Z",
       "isGuideline": false
     },
     {
@@ -12842,6 +13024,20 @@
       "isGuideline": false
     },
     {
+      "id": "rosei:CBMiVEFVX3lxTE5qQzU5NGozUTVmNXozRGpfTDFpbzZwcEZyVWpMWEt0TEo1Z0tnQmEtbU9QdE52Sy1xQy16cmxYLUJkQ2lBWDdBM05yakpCRjhteDFLOA",
+      "source": "rosei_news",
+      "title": "育休から復帰せずに退職した場合に、退職金を減額または不支給とすることは問題か",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5qQzU5NGozUTVmNXozRGpfTDFpbzZwcEZyVWpMWEt0TEo1Z0tnQmEtbU9QdE52Sy1xQy16cmxYLUJkQ2lBWDdBM05yakpCRjhteDFLOA?oc=5",
+      "publishedAt": "2026-05-08T07:00:00.000Z",
+      "category": "労政時報",
+      "fetchedAt": "2026-12-08T07:27:30.793Z",
+      "relevanceChecked": true,
+      "storyId": "rosei:CBMiVEFVX3lxTE5qQzU5NGozUTVmNXozRGpfTDFpbzZwcEZyVWpMWEt0TEo1Z0tnQmEtbU9QdE52Sy1xQy16cmxYLUJkQ2lBWDdBM05yakpCRjhteDFLOA",
+      "summary": "育休から復帰せずに退職した場合に、退職金を減額または不支給とすることは問題か(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-08T07:27:38.133Z",
+      "isGuideline": false
+    },
+    {
       "id": "nikkei:CBMibEFVX3lxTE9pbG1TYUdhNFh1OFphT0N5MXhKMkg5ck8xN280X2lpVHhvTkxoOFF6REU3VG84VUljUmZPdE1Tbl9jOHFtLXNjLTJnZU9qV1VDQjZTcGlPclZzUExJbTJFUm44Y21ERU11d21GVA",
       "source": "nikkei_news",
       "title": "定年後も賃金下げない 日立の新たな再雇用制が問う「ジョブ型の本質」",
@@ -14199,6 +14395,20 @@
       "isGuideline": false,
       "storyId": "rosei:CBMiVEFVX3lxTE9KaWdieWQxN0JhQ1J1VzZMVzRFeUt3NTNFdS0ybGJPRVJvMnY4dU40eFBrN2cySmdVUVZGR21ZbFNndnljVjAxQWhtRzRrTTM3aGRYYw",
       "relevanceChecked": true
+    },
+    {
+      "id": "rosei:CBMiVEFVX3lxTE13Y21pbXE0S2p0STNBM3NSZjZJaVFxNlpocU1PNXlJbVgxcF9ROGgtRG8wamoyNlYtUG9XZ0VZbjFRUThBRkpRZzZhNHZ0a3c5dEw4Uw",
+      "source": "rosei_news",
+      "title": "深刻なセクハラが生じるおそれを否定できない育成方法を採る会社において、一般的なハラスメント対策だけでは足りないというべき場合がある",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE13Y21pbXE0S2p0STNBM3NSZjZJaVFxNlpocU1PNXlJbVgxcF9ROGgtRG8wamoyNlYtUG9XZ0VZbjFRUThBRkpRZzZhNHZ0a3c5dEw4Uw?oc=5",
+      "publishedAt": "2025-12-12T08:00:00.000Z",
+      "category": "労政時報",
+      "fetchedAt": "2026-12-08T07:27:30.793Z",
+      "relevanceChecked": true,
+      "storyId": "rosei:CBMiVEFVX3lxTE13Y21pbXE0S2p0STNBM3NSZjZJaVFxNlpocU1PNXlJbVgxcF9ROGgtRG8wamoyNlYtUG9XZ0VZbjFRUThBRkpRZzZhNHZ0a3c5dEw4Uw",
+      "summary": "深刻なセクハラが生じるおそれを否定できない育成方法を採る会社において、一般的なハラスメント対策だけでは足りないというべき場合がある(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-08T07:27:38.282Z",
+      "isGuideline": false
     },
     {
       "id": "rosei:CBMiVEFVX3lxTE1vZG04MldmbTlZRUdJazlUZ2d1NER5aFZGd0ZJSE96bFpORnJUbWJDWm5oeUUtU0J2Qk1UdEQ2MmRNX3ZINEtPbU9lbzkyYzdyN0o2RA",
@@ -18184,6 +18394,20 @@
       "isGuideline": false
     },
     {
+      "id": "rosei:CBMiVEFVX3lxTE1xWmVfZTl0aGdyTkgtMUcydnNNTDlvSDRqc09kR2VPM2dKZGdRbEk5TjdyS0lrdzNISVhIa3h4NFpjOEpZQzAxUWU5X2s4N3QwUlVYTw",
+      "source": "rosei_news",
+      "title": "育休「応援手当」助成拡充 政府、同僚の負担軽減",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1xWmVfZTl0aGdyTkgtMUcydnNNTDlvSDRqc09kR2VPM2dKZGdRbEk5TjdyS0lrdzNISVhIa3h4NFpjOEpZQzAxUWU5X2s4N3QwUlVYTw?oc=5",
+      "publishedAt": "2023-03-20T07:00:00.000Z",
+      "category": "労政時報",
+      "fetchedAt": "2026-12-08T07:27:30.793Z",
+      "relevanceChecked": true,
+      "storyId": "rosei:CBMiVEFVX3lxTE1xWmVfZTl0aGdyTkgtMUcydnNNTDlvSDRqc09kR2VPM2dKZGdRbEk5TjdyS0lrdzNISVhIa3h4NFpjOEpZQzAxUWU5X2s4N3QwUlVYTw",
+      "summary": "育休「応援手当」助成拡充 政府、同僚の負担軽減(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-08T07:27:38.565Z",
+      "isGuideline": false
+    },
+    {
       "id": "nikkei:CBMiZ0FVX3lxTE4wZi1NcTh1cVpIWVF4cUEzUjJVOExWcjNsQjlvT1d2bHJYNkY2cTVMOXE5SGlXVElpT05wb3g0YkNIQkRCUDAzc1F6S3RnN2NXeHpKeEc4dnZYVGczY3RObXNwNnFuUGc",
       "source": "nikkei_news",
       "title": "これって残業させ放題？「名ばかりSE」のプログラマーが直面する裁量労働制",
@@ -18265,6 +18489,20 @@
       "storyId": "nikkei:CBMiVkFVX3lxTE9Gc2Q5OGpIU2N2UHBtbnI0RTRXMVU3WTRVUnczTnNUWGdWcHVQRzlwVnVLNUt2U1UzNC1JdWlDT1NLeXlQSDNaVG4wUngzUmpIbEx3T1Jn",
       "summary": "【要約】\n見出しのみでは具体的な法改正や施策の内容が不明ですが、パワーハラスメントに関する情報として労務・人事担当者は関連法制や職場環境改善の最新動向を確認する必要があります。\n\n（※本文情報がないため、具体的な変更点や対応事項は記載できません）",
       "summarizedAt": "2026-11-01T00:48:51.737Z",
+      "isGuideline": false
+    },
+    {
+      "id": "rosei:CBMiVEFVX3lxTE1UUFgxYmlmU3RVVHpMcy1xQzdGYVVEVXpPQXcwSi1ldkxXMy1VM2FZR0RFS21hT3ZRbnRtWGN2VXhoVGdBZERfanFSdGdqTTk2MTVzQg",
+      "source": "rosei_news",
+      "title": "パワハラ被害の訴え棄却 旭川医科大の准教授ら",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1UUFgxYmlmU3RVVHpMcy1xQzdGYVVEVXpPQXcwSi1ldkxXMy1VM2FZR0RFS21hT3ZRbnRtWGN2VXhoVGdBZERfanFSdGdqTTk2MTVzQg?oc=5",
+      "publishedAt": "2023-02-20T08:00:00.000Z",
+      "category": "労政時報",
+      "fetchedAt": "2026-12-08T07:27:30.793Z",
+      "relevanceChecked": true,
+      "storyId": "rosei:CBMiVEFVX3lxTE1UUFgxYmlmU3RVVHpMcy1xQzdGYVVEVXpPQXcwSi1ldkxXMy1VM2FZR0RFS21hT3ZRbnRtWGN2VXhoVGdBZERfanFSdGdqTTk2MTVzQg",
+      "summary": "パワハラ被害の訴え棄却 旭川医科大の准教授ら(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-08T07:27:38.373Z",
       "isGuideline": false
     },
     {
@@ -19907,6 +20145,20 @@
       "isGuideline": false
     },
     {
+      "id": "rosei:CBMiVEFVX3lxTE90R2I4SThMdWlwQWhva2R5d3J1XzRtc0hSWjZZWExwUkg3QVYxMTJEM0VDOUZQZmhCS3VjTEN2ek1xai1yTE1fNGdvaHhQVTBuM3pVYQ",
+      "source": "rosei_news",
+      "title": "育休働き掛け企業の義務に 個別面談や書面配布",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE90R2I4SThMdWlwQWhva2R5d3J1XzRtc0hSWjZZWExwUkg3QVYxMTJEM0VDOUZQZmhCS3VjTEN2ek1xai1yTE1fNGdvaHhQVTBuM3pVYQ?oc=5",
+      "publishedAt": "2020-12-14T08:00:00.000Z",
+      "category": "労政時報",
+      "fetchedAt": "2026-12-08T07:27:30.793Z",
+      "relevanceChecked": true,
+      "storyId": "rosei:CBMiVEFVX3lxTE90R2I4SThMdWlwQWhva2R5d3J1XzRtc0hSWjZZWExwUkg3QVYxMTJEM0VDOUZQZmhCS3VjTEN2ek1xai1yTE1fNGdvaHhQVTBuM3pVYQ",
+      "summary": "育休働き掛け企業の義務に 個別面談や書面配布(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-08T07:27:38.470Z",
+      "isGuideline": false
+    },
+    {
       "id": "rosei:CBMiVEFVX3lxTE9PN0tnc2VCbzFNY3VFNWdWRW1NSmEwdjlTU19MUXM5SUthemo0RzZSV1hwekRheDdQRm8xbnlvSHZRc2dWVHZBOEoxMmZXN19fdkp2Yw",
       "source": "rosei_news",
       "title": "雇い止め、女性敗訴確定 育休復帰後、最高裁",
@@ -19950,6 +20202,20 @@
       "isGuideline": false
     },
     {
+      "id": "rosei:CBMiVEFVX3lxTE9jb1BTVnZHMEtYT205VmFsdnR3bVMzS295clhqQUt2dUpuWnFfTndMTkUwUV8xLWwzV29SWjJkeGRjUEhWal94dkpQQjJIYms5SU1MUw",
+      "source": "rosei_news",
+      "title": "保険料免除、抜け穴残す 育休中、賞与は条件厳格化",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9jb1BTVnZHMEtYT205VmFsdnR3bVMzS295clhqQUt2dUpuWnFfTndMTkUwUV8xLWwzV29SWjJkeGRjUEhWal94dkpQQjJIYms5SU1MUw?oc=5",
+      "publishedAt": "2020-11-26T08:00:00.000Z",
+      "category": "労政時報",
+      "fetchedAt": "2026-12-08T07:27:30.793Z",
+      "relevanceChecked": true,
+      "storyId": "rosei:CBMiVEFVX3lxTE9jb1BTVnZHMEtYT205VmFsdnR3bVMzS295clhqQUt2dUpuWnFfTndMTkUwUV8xLWwzV29SWjJkeGRjUEhWal94dkpQQjJIYms5SU1MUw",
+      "summary": "保険料免除、抜け穴残す 育休中、賞与は条件厳格化(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-08T07:27:38.038Z",
+      "isGuideline": false
+    },
+    {
       "id": "rosei:CBMiVEFVX3lxTE5sOEFYT3h1NUpnTk51VlN5MEh0ajJ3QU44ODJWckVTb0xnV3NkVmdhVGhrNDdWOFV6TXNERUhHMjZZdl85ZTJ2ZVM1QnpmZUpGd2Q5Xw",
       "source": "rosei_news",
       "title": "再雇用賃金、大幅減は違法 自動車学校に賠償命令",
@@ -19962,6 +20228,20 @@
       "isGuideline": false,
       "storyId": "rosei:CBMiVEFVX3lxTE5sOEFYT3h1NUpnTk51VlN5MEh0ajJ3QU44ODJWckVTb0xnV3NkVmdhVGhrNDdWOFV6TXNERUhHMjZZdl85ZTJ2ZVM1QnpmZUpGd2Q5Xw",
       "relevanceChecked": true
+    },
+    {
+      "id": "rosei:CBMiVEFVX3lxTE5mcVBmVWJacVVQci1pTUJLZzBsN0lfdzNqSXh5TlJFdi1wb3REMFc0c0k0UV9mLU1haVBrN0xrSWZ5X0UxU2RIOHRrZ2c0NUQ0NC1VOQ",
+      "source": "rosei_news",
+      "title": "男性育休の促進制度導入 不妊治療、年末に工程 社保会議、菅政権で初",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5mcVBmVWJacVVQci1pTUJLZzBsN0lfdzNqSXh5TlJFdi1wb3REMFc0c0k0UV9mLU1haVBrN0xrSWZ5X0UxU2RIOHRrZ2c0NUQ0NC1VOQ?oc=5",
+      "publishedAt": "2020-10-15T07:00:00.000Z",
+      "category": "労政時報",
+      "fetchedAt": "2026-12-08T07:27:30.793Z",
+      "relevanceChecked": true,
+      "storyId": "rosei:CBMiVEFVX3lxTE5mcVBmVWJacVVQci1pTUJLZzBsN0lfdzNqSXh5TlJFdi1wb3REMFc0c0k0UV9mLU1haVBrN0xrSWZ5X0UxU2RIOHRrZ2c0NUQ0NC1VOQ",
+      "summary": "男性育休の促進制度導入 不妊治療、年末に工程 社保会議、菅政権で初(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-08T07:27:37.938Z",
+      "isGuideline": false
     },
     {
       "id": "rosei:CBMiVEFVX3lxTFBTM2xqZkdZNFNocl9WLWtzVjhmTEZaXzZERjlnNFhqTU9lX1VaTDVucUtzeExkaWIwUW05emhHaDRabFZMRC12ajJzSVhFU1V1VGlObw",
@@ -20745,6 +21025,20 @@
       "storyId": "nikkei:CBMib0FVX3lxTFBlanprTzZqZm5PUWJfS0d3M3hYXzdLV29kV21ueWp5clhCNHpQUllOQVJ0dUZDSzRMenNEWkUyblJodUlWVE4tVTNoVUhaT3BHX0ZjNWdVOTNSb0NneGdNcTYzbmFFaG5sOW9qMkxyMA",
       "summary": "【要約】\n労働組合の有無による職場の違いについて解説した記事です。人事・労務担当者は、組合の有無が賃金交渉や労働条件決定のプロセスに与える影響を理解し、自社の労使関係の特性を踏まえた適切な対応が求められます。\n\n（99文字）",
       "summarizedAt": "2026-09-19T22:14:05.733Z",
+      "isGuideline": false
+    },
+    {
+      "id": "nikkei:CBMibEFVX3lxTE81SXcwa2tISXVnV1FNSFoweEVvOVRaN1p3bkhpOHRMb0tXUnJMeWZMdkVGY0pMNmRBRG84YXZJN3MzVDZzTGlsNjN3Q3RzSGR6MmRLZDRrXzE4ZVQ0N2pUd1BGYjZOVlNOa3ZNVg",
+      "source": "nikkei_news",
+      "title": "労働組合がある職場とない職場、何が違うの？",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE81SXcwa2tISXVnV1FNSFoweEVvOVRaN1p3bkhpOHRMb0tXUnJMeWZMdkVGY0pMNmRBRG84YXZJN3MzVDZzTGlsNjN3Q3RzSGR6MmRLZDRrXzE4ZVQ0N2pUd1BGYjZOVlNOa3ZNVg?oc=5",
+      "publishedAt": "2016-07-04T07:00:00.000Z",
+      "category": "日経新聞",
+      "fetchedAt": "2026-12-08T07:27:30.792Z",
+      "relevanceChecked": true,
+      "storyId": "nikkei:CBMibEFVX3lxTE81SXcwa2tISXVnV1FNSFoweEVvOVRaN1p3bkhpOHRMb0tXUnJMeWZMdkVGY0pMNmRBRG84YXZJN3MzVDZzTGlsNjN3Q3RzSGR6MmRLZDRrXzE4ZVQ0N2pUd1BGYjZOVlNOa3ZNVg",
+      "summary": "労働組合がある職場とない職場、何が違うの？(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-08T07:27:37.727Z",
       "isGuideline": false
     },
     {
