@@ -1,6 +1,62 @@
 {
-  "updatedAt": "2026-12-11T11:26:53.754Z",
+  "updatedAt": "2026-12-12T11:44:55.560Z",
   "items": [
+    {
+      "id": "nikkei:CBMibEFVX3lxTE5JY3NVSUwySEJBdnA0cmhkLWdfWTV3Ynkyd1NSQnA0cDBfMXlQVFotN1BCT3JsUXFqWEd1VlUyN3J1RndlWC02RnM0TWxHamdwYVY5dDJoQ0RITWpvVmNiQ1ZjZ1VfQlhsWVNETQ",
+      "source": "nikkei_news",
+      "title": "賃上げ促進税制とは 大企業向けは2025年度末に廃止",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5JY3NVSUwySEJBdnA0cmhkLWdfWTV3Ynkyd1NSQnA0cDBfMXlQVFotN1BCT3JsUXFqWEd1VlUyN3J1RndlWC02RnM0TWxHamdwYVY5dDJoQ0RITWpvVmNiQ1ZjZ1VfQlhsWVNETQ?oc=5",
+      "publishedAt": "2026-12-12T10:31:42.000Z",
+      "category": "日経新聞",
+      "fetchedAt": "2026-12-12T11:44:49.834Z",
+      "relevanceChecked": true,
+      "storyId": "nikkei:CBMibEFVX3lxTE5JY3NVSUwySEJBdnA0cmhkLWdfWTV3Ynkyd1NSQnA0cDBfMXlQVFotN1BCT3JsUXFqWEd1VlUyN3J1RndlWC02RnM0TWxHamdwYVY5dDJoQ0RITWpvVmNiQ1ZjZ1VfQlhsWVNETQ",
+      "summary": "賃上げ促進税制とは 大企業向けは2025年度末に廃止(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-12T11:44:55.388Z",
+      "isGuideline": false
+    },
+    {
+      "id": "nikkei:CBMibEFVX3lxTE1GX09Wajdpa3VrWVM5LU8xRTJLQkpQX1YyRm1LQm9Yc0ZWTGkyVk40Q0lJYTdndzhJV3lUcFFYR0Q1U0pTdDlKZkh1NGFNNHA5cTdwT3RqbDNGODkxYU1qdFdJQUxiV3VFM2xFbQ",
+      "source": "nikkei_news",
+      "title": "中小企業向け賃上げ減税の即時廃止見送りへ 要件は厳格に、政府・与党",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1GX09Wajdpa3VrWVM5LU8xRTJLQkpQX1YyRm1LQm9Yc0ZWTGkyVk40Q0lJYTdndzhJV3lUcFFYR0Q1U0pTdDlKZkh1NGFNNHA5cTdwT3RqbDNGODkxYU1qdFdJQUxiV3VFM2xFbQ?oc=5",
+      "publishedAt": "2026-12-12T10:00:00.000Z",
+      "category": "日経新聞",
+      "fetchedAt": "2026-12-12T11:44:49.834Z",
+      "relevanceChecked": true,
+      "storyId": "nikkei:CBMibEFVX3lxTE1GX09Wajdpa3VrWVM5LU8xRTJLQkpQX1YyRm1LQm9Yc0ZWTGkyVk40Q0lJYTdndzhJV3lUcFFYR0Q1U0pTdDlKZkh1NGFNNHA5cTdwT3RqbDNGODkxYU1qdFdJQUxiV3VFM2xFbQ",
+      "summary": "中小企業向け賃上げ減税の即時廃止見送りへ 要件は厳格に、政府・与党(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-12T11:44:55.207Z",
+      "isGuideline": false
+    },
+    {
+      "id": "nikkei:CBMibEFVX3lxTE9UdjNXMkFOQW9FWDZMV1BNaVVoYkp1enJZTE5WN2syeHpzUzI5a1YtZGRTWi05YVFQTG85bnRRYUpsTElkbmx5UzdSYkY4a1NXOUlVb29aTGR5QzUyOHBjZWt2UXJ4ckxDVkp0dw",
+      "source": "nikkei_news",
+      "title": "NY市、アマゾン配送の外注モデルを規制 配送員の直接雇用を促す",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9UdjNXMkFOQW9FWDZMV1BNaVVoYkp1enJZTE5WN2syeHpzUzI5a1YtZGRTWi05YVFQTG85bnRRYUpsTElkbmx5UzdSYkY4a1NXOUlVb29aTGR5QzUyOHBjZWt2UXJ4ckxDVkp0dw?oc=5",
+      "publishedAt": "2026-12-11T20:43:57.000Z",
+      "category": "日経新聞",
+      "fetchedAt": "2026-12-12T11:44:49.834Z",
+      "relevanceChecked": true,
+      "storyId": "nikkei:CBMibEFVX3lxTE9UdjNXMkFOQW9FWDZMV1BNaVVoYkp1enJZTE5WN2syeHpzUzI5a1YtZGRTWi05YVFQTG85bnRRYUpsTElkbmx5UzdSYkY4a1NXOUlVb29aTGR5QzUyOHBjZWt2UXJ4ckxDVkp0dw",
+      "summary": "NY市、アマゾン配送の外注モデルを規制 配送員の直接雇用を促す(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-12T11:44:55.114Z",
+      "isGuideline": false
+    },
+    {
+      "id": "nikkei:CBMibEFVX3lxTE9Tc2RoSl9wcEVUSW9BUzNES0toR1NjNHpqQ3V6MjZJdjJ1SjJpencwMEhYXzFBd1Z4S3o4Q2lOaDJsdEw4aFIzNWFmWUNXZFN4NzBiV0tjdGtzVC1qTko0SzBKMUdMQWRDMEJ1NA",
+      "source": "nikkei_news",
+      "title": "メキシコ最低賃金、10年前の3倍に迫る 脱貧困へ中南米で突出",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9Tc2RoSl9wcEVUSW9BUzNES0toR1NjNHpqQ3V6MjZJdjJ1SjJpencwMEhYXzFBd1Z4S3o4Q2lOaDJsdEw4aFIzNWFmWUNXZFN4NzBiV0tjdGtzVC1qTko0SzBKMUdMQWRDMEJ1NA?oc=5",
+      "publishedAt": "2026-12-11T16:27:38.000Z",
+      "category": "日経新聞",
+      "fetchedAt": "2026-12-12T11:44:49.834Z",
+      "relevanceChecked": true,
+      "storyId": "nikkei:CBMibEFVX3lxTE9Tc2RoSl9wcEVUSW9BUzNES0toR1NjNHpqQ3V6MjZJdjJ1SjJpencwMEhYXzFBd1Z4S3o4Q2lOaDJsdEw4aFIzNWFmWUNXZFN4NzBiV0tjdGtzVC1qTko0SzBKMUdMQWRDMEJ1NA",
+      "summary": "メキシコ最低賃金、10年前の3倍に迫る 脱貧困へ中南米で突出(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-12T11:44:55.027Z",
+      "isGuideline": false
+    },
     {
       "id": "nikkei:CBMibEFVX3lxTFBKblNUZDhnVE1UZS1nejJWbUp2M1g0c2RjMFN6LTVnZklJa3hvMk5Vd2JfSDhtcGdrNUwzQjltZnJWSTVJeGtweWFpSkpzSGRISTlsM3g5N041SEpFNjN2ZTBuTTZKUXNmak5jYQ",
       "source": "nikkei_news",
@@ -97,6 +153,20 @@
       "storyId": "nikkei:CBMiakFVX3lxTE1DNDdZWENTcHdhT0tEbDFDYWNnQmVCS1hUTzFVaVdEZFBjVmxfZVVKdWtIaWJwUkozLV9JTmFxYlJJY0VyX0VhYlRZd0VhbzhqZmJGbjhXZzBZbjIxdU9sMzBSa0hDOUV2RVE",
       "summary": "イフジ産業[2924]：中堅・中小・スタートアップ企業の賃上げに向けた省力化等の大規模成長投資補助金の交付決定に関するお知らせ 2026年12月11日(適時開示) ：日経会社情報DIGITAL(詳細は元記事を参照)",
       "summarizedAt": "2026-12-11T11:26:53.599Z",
+      "isGuideline": false
+    },
+    {
+      "id": "nikkei:CBMibEFVX3lxTFBIa3pBaWY5UmdyMUplczRTM0k5QnJ3Uk1NYTc3R09vcTZ0bXRYTW5Xd2Z2SWhHb1ZVM3NpMXBxYWZUUHozUHVNTzI4M2ZaeFRfUzV0U0NrMjBlUktmUnlqZVg0T1ZlOXBuWXFRNw",
+      "source": "nikkei_news",
+      "title": "転職先に示した「富裕層リスト」 人脈に期待した社長、成果なく解雇",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBIa3pBaWY5UmdyMUplczRTM0k5QnJ3Uk1NYTc3R09vcTZ0bXRYTW5Xd2Z2SWhHb1ZVM3NpMXBxYWZUUHozUHVNTzI4M2ZaeFRfUzV0U0NrMjBlUktmUnlqZVg0T1ZlOXBuWXFRNw?oc=5",
+      "publishedAt": "2026-12-11T01:00:00.000Z",
+      "category": "日経新聞",
+      "fetchedAt": "2026-12-12T11:44:49.834Z",
+      "relevanceChecked": true,
+      "storyId": "nikkei:CBMibEFVX3lxTFBIa3pBaWY5UmdyMUplczRTM0k5QnJ3Uk1NYTc3R09vcTZ0bXRYTW5Xd2Z2SWhHb1ZVM3NpMXBxYWZUUHozUHVNTzI4M2ZaeFRfUzV0U0NrMjBlUktmUnlqZVg0T1ZlOXBuWXFRNw",
+      "summary": "転職先に示した「富裕層リスト」 人脈に期待した社長、成果なく解雇(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-12T11:44:55.296Z",
       "isGuideline": false
     },
     {
@@ -3656,6 +3726,20 @@
       "storyId": "rosei:CBMiW0FVX3lxTFAwMzQzSzlRTUNOVHBDUF9YSnVkYVVyN3JXU0ZBcjJhSVVBVnk2NWdXQXpPYmhsakswUjhCLTJjYURnQldCd3JnNWFmWTV3OVJ6RFoybTkzd1dYQ1E",
       "summary": "ハラスメント事案が発生した際に、相談窓口の担当者が適切に対応するための実務手順やポイントについて解説しています。初期対応から事実確認、関係者への聴取、記録作成など、窓口担当者が押さえるべき具体的な対応方法を確認できます。",
       "summarizedAt": "2026-11-03T03:22:29.401Z",
+      "isGuideline": false
+    },
+    {
+      "id": "rosei:CBMiW0FVX3lxTFBKOFlhTFNxVkF0a1MwU0NyZnAzZGNpSFMtVkV4U0FUV0RGeHAzMHRoQ1diT0xlcmNGNmgxVTlDa28yZy1EbHR5NU5qVjk3MS1xNlhVbnkyY3hNNTA",
+      "source": "rosei_news",
+      "title": "『労働基準法の基礎知識』",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBKOFlhTFNxVkF0a1MwU0NyZnAzZGNpSFMtVkV4U0FUV0RGeHAzMHRoQ1diT0xlcmNGNmgxVTlDa28yZy1EbHR5NU5qVjk3MS1xNlhVbnkyY3hNNTA?oc=5",
+      "publishedAt": "2026-11-02T01:12:51.000Z",
+      "category": "労政時報",
+      "fetchedAt": "2026-12-12T11:44:49.835Z",
+      "relevanceChecked": true,
+      "storyId": "rosei:CBMiW0FVX3lxTFBKOFlhTFNxVkF0a1MwU0NyZnAzZGNpSFMtVkV4U0FUV0RGeHAzMHRoQ1diT0xlcmNGNmgxVTlDa28yZy1EbHR5NU5qVjk3MS1xNlhVbnkyY3hNNTA",
+      "summary": "『労働基準法の基礎知識』(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-12T11:44:55.472Z",
       "isGuideline": false
     },
     {
@@ -13937,6 +14021,20 @@
       "storyId": "nikkei:CBMifkFVX3lxTE1aRW54MS1KTDBjejhLMVJBX0wtLTdfTGoyTmdJVzIxX1BrSFh0QTlQSG9FTGVRVW51eU1RWElzZU5IOHhLQVpfNEZxWENKUkF6QlBhdE1SZkpoeFRCSUZELWFlUWEwazJ1TnRvV21OZWlTb0xra1pBemdxODYwZw",
       "summary": "2026年春闘において日立やNTTなど大手企業が大幅な賃上げを実施し順調な滑り出しを見せていますが、イラン情勢が今後の交渉に影響を及ぼす可能性があります。(79字)",
       "summarizedAt": "2026-11-23T02:23:47.212Z",
+      "isGuideline": false
+    },
+    {
+      "id": "rosei:CBMiXEFVX3lxTFBmeXVuWGVURG02WVl3V2tvS1hWQ3J6U3kzaUZHS01JckdNY1d3Q1ZxbnoyQ3lJckYyZ2FXRExFMTFiU1RESFRwdTdFd2ViMUkyY3BpYWJsbXJTV3Fq",
+      "source": "rosei_news",
+      "title": "『ハラスメント予防 被害者にならないために』",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBmeXVuWGVURG02WVl3V2tvS1hWQ3J6U3kzaUZHS01JckdNY1d3Q1ZxbnoyQ3lJckYyZ2FXRExFMTFiU1RESFRwdTdFd2ViMUkyY3BpYWJsbXJTV3Fq?oc=5",
+      "publishedAt": "2026-03-24T03:22:54.000Z",
+      "category": "労政時報",
+      "fetchedAt": "2026-12-12T11:44:49.835Z",
+      "relevanceChecked": true,
+      "storyId": "rosei:CBMiXEFVX3lxTFBmeXVuWGVURG02WVl3V2tvS1hWQ3J6U3kzaUZHS01JckdNY1d3Q1ZxbnoyQ3lJckYyZ2FXRExFMTFiU1RESFRwdTdFd2ViMUkyY3BpYWJsbXJTV3Fq",
+      "summary": "『ハラスメント予防 被害者にならないために』(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-12T11:44:55.556Z",
       "isGuideline": false
     },
     {
