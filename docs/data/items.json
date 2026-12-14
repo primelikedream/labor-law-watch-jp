@@ -1,6 +1,216 @@
 {
-  "updatedAt": "2026-12-13T09:29:44.150Z",
+  "updatedAt": "2026-12-14T09:54:12.758Z",
   "items": [
+    {
+      "id": "egov:347M50002000008:20261130",
+      "source": "egov_law_update",
+      "title": "労働保険の保険料の徴収等に関する法律施行規則 — 労働者災害補償保険法施行規則及び労働保険の保険料の徴収等に関する法律施行規則の一部を改正する省令(施行日: 20261130)",
+      "url": "https://elaws.e-gov.go.jp/document?lawid=347M50002000008_20261130_508M60000100160",
+      "publishedAt": "2026-12-14T09:54:04.139Z",
+      "category": "法令改正 (府省令)",
+      "fetchedAt": "2026-12-14T09:54:02.579Z",
+      "storyId": "egov:347M50002000008:20261130",
+      "summary": "労働保険の保険料の徴収等に関する法律施行規則 — 労働者災害補償保険法施行規則及び労働保険の保険料の徴収等に関する法律施行規則の一部を改正する省令(施行日: 20261130)",
+      "summarizedAt": "2026-12-14T09:54:09.572Z",
+      "detail": {
+        "changes": "労働保険の保険料の徴収等に関する法律施行規則 — 労働者災害補償保険法施行規則及び労働保険の保険料の徴収等に関する法律施行規則の一部を改正する省令(施行日: 20261130)。",
+        "actions": [
+          "改正後の条文を確認し、自社の就業規則・社内手続・届出書式への影響を確認する"
+        ],
+        "basis": "limited"
+      },
+      "stage": "施行",
+      "isGuideline": false
+    },
+    {
+      "id": "egov:330M50002000022:20261130",
+      "source": "egov_law_update",
+      "title": "労働者災害補償保険法施行規則 — 労働者災害補償保険法施行規則及び労働保険の保険料の徴収等に関する法律施行規則の一部を改正する省令(施行日: 20261130)",
+      "url": "https://elaws.e-gov.go.jp/document?lawid=330M50002000022_20261130_508M60000100160",
+      "publishedAt": "2026-12-14T09:54:04.139Z",
+      "category": "法令改正 (府省令)",
+      "fetchedAt": "2026-12-14T09:54:02.579Z",
+      "storyId": "egov:330M50002000022:20261130",
+      "summary": "労働者災害補償保険法施行規則 — 労働者災害補償保険法施行規則及び労働保険の保険料の徴収等に関する法律施行規則の一部を改正する省令(施行日: 20261130)",
+      "summarizedAt": "2026-12-14T09:54:09.677Z",
+      "detail": {
+        "changes": "労働者災害補償保険法施行規則 — 労働者災害補償保険法施行規則及び労働保険の保険料の徴収等に関する法律施行規則の一部を改正する省令(施行日: 20261130)。",
+        "actions": [
+          "改正後の条文を確認し、自社の就業規則・社内手続・届出書式への影響を確認する"
+        ],
+        "basis": "limited"
+      },
+      "stage": "施行",
+      "isGuideline": false
+    },
+    {
+      "id": "nikkei:CBMibEFVX3lxTE5ldVdWaHVGdFFnZy1qdXNUa3BVSm9sRlFvOFZycGFueVI0OVRNaWFCdjVGOWxhZGlmeUxGQ0dYcnhhaGZiRTd2bGJTMU5CYVF1SGY4dU1KN29hc3pqcWtweDFrVmJFTm5PZXJtSQ",
+      "source": "nikkei_news",
+      "title": "長野県企業の景況感改善、設備・人手不足が制約 日銀12月短観",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ldVdWaHVGdFFnZy1qdXNUa3BVSm9sRlFvOFZycGFueVI0OVRNaWFCdjVGOWxhZGlmeUxGQ0dYcnhhaGZiRTd2bGJTMU5CYVF1SGY4dU1KN29hc3pqcWtweDFrVmJFTm5PZXJtSQ?oc=5",
+      "publishedAt": "2026-12-14T09:30:00.000Z",
+      "category": "日経新聞",
+      "fetchedAt": "2026-12-14T09:54:02.580Z",
+      "relevanceChecked": true,
+      "storyId": "nikkei:CBMibEFVX3lxTE5ldVdWaHVGdFFnZy1qdXNUa3BVSm9sRlFvOFZycGFueVI0OVRNaWFCdjVGOWxhZGlmeUxGQ0dYcnhhaGZiRTd2bGJTMU5CYVF1SGY4dU1KN29hc3pqcWtweDFrVmJFTm5PZXJtSQ",
+      "summary": "長野県企業の景況感改善、設備・人手不足が制約 日銀12月短観(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-14T09:54:10.921Z",
+      "isGuideline": false
+    },
+    {
+      "id": "nikkei:CBMibEFVX3lxTE5OcjhRR2lsWHpwUnFmUWtzWGRxV19ucFh3c2haNE91SHliT3V5dmIxczh4MHZOVFhPazZiQXJnY3VZc2tPMEoxeWVFTHlFaVJULUpsY3BycjJnR0dvYTUxYXZWR2VTOTFmM2xKUg",
+      "source": "nikkei_news",
+      "title": "日銀12月短観、利上げ継続後押し 景況感・収益堅調で賃上げ途切れず",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5OcjhRR2lsWHpwUnFmUWtzWGRxV19ucFh3c2haNE91SHliT3V5dmIxczh4MHZOVFhPazZiQXJnY3VZc2tPMEoxeWVFTHlFaVJULUpsY3BycjJnR0dvYTUxYXZWR2VTOTFmM2xKUg?oc=5",
+      "publishedAt": "2026-12-14T06:30:00.000Z",
+      "category": "日経新聞",
+      "fetchedAt": "2026-12-14T09:54:02.580Z",
+      "relevanceChecked": true,
+      "storyId": "nikkei:CBMibEFVX3lxTE5OcjhRR2lsWHpwUnFmUWtzWGRxV19ucFh3c2haNE91SHliT3V5dmIxczh4MHZOVFhPazZiQXJnY3VZc2tPMEoxeWVFTHlFaVJULUpsY3BycjJnR0dvYTUxYXZWR2VTOTFmM2xKUg",
+      "summary": "日銀12月短観、利上げ継続後押し 景況感・収益堅調で賃上げ途切れず(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-14T09:54:10.717Z",
+      "isGuideline": false
+    },
+    {
+      "id": "nikkei:CBMibEFVX3lxTFBqN1VoSTF3Mmw4c2cwRmtRSXdTNE5QYk1mOEczNEZDempvSUZwNVlXbEpyOUVneGhkY200eTlzQW4yYmNZZVRjSXVVWm1lOFJZXzNMZVhMTTRPNmkxZl9iZXVPT2RBQkhxUjlVNw",
+      "source": "nikkei_news",
+      "title": "京都経営者協会に賃上げなど要請 労働局と京都府・市",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBqN1VoSTF3Mmw4c2cwRmtRSXdTNE5QYk1mOEczNEZDempvSUZwNVlXbEpyOUVneGhkY200eTlzQW4yYmNZZVRjSXVVWm1lOFJZXzNMZVhMTTRPNmkxZl9iZXVPT2RBQkhxUjlVNw?oc=5",
+      "publishedAt": "2026-12-14T06:02:44.000Z",
+      "category": "日経新聞",
+      "fetchedAt": "2026-12-14T09:54:02.580Z",
+      "relevanceChecked": true,
+      "storyId": "nikkei:CBMibEFVX3lxTFBqN1VoSTF3Mmw4c2cwRmtRSXdTNE5QYk1mOEczNEZDempvSUZwNVlXbEpyOUVneGhkY200eTlzQW4yYmNZZVRjSXVVWm1lOFJZXzNMZVhMTTRPNmkxZl9iZXVPT2RBQkhxUjlVNw",
+      "summary": "京都経営者協会に賃上げなど要請 労働局と京都府・市(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-14T09:54:09.982Z",
+      "isGuideline": false
+    },
+    {
+      "id": "mhlw:https://www.mhlw.go.jp/stf/newpage_77636.html",
+      "source": "mhlw_news",
+      "title": "第219回労働政策審議会労働条件分科会　開催案内",
+      "url": "https://www.mhlw.go.jp/stf/newpage_77636.html",
+      "publishedAt": "2026-12-14T05:00:00.000Z",
+      "category": "厚労省 報道・新着情報",
+      "fetchedAt": "2026-12-14T09:54:03.152Z",
+      "storyId": "mhlw:https://www.mhlw.go.jp/stf/newpage_77636.html",
+      "summary": "第219回労働政策審議会労働条件分科会　開催案内(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-14T09:54:09.152Z",
+      "stage": "審議会検討",
+      "isGuideline": false
+    },
+    {
+      "id": "nikkei:CBMid0FVX3lxTE9kVGViam1CZXNKS2E4THBWUUdRNml1Y1hKSC1qNnUwWTg4dTVjVXY5dlkwb0hpU3pTa3YxYmNPZ3hsdE5PcWZXVk9lRXUwMTFoc1FzX0FwMVNxeFZ5Wkc1WkNmUFZvR1pJMEppemJ6bjhKRF85N2lR",
+      "source": "nikkei_news",
+      "title": "欧州に中国製繊維製品が大量流入、米関税が影響か 域内雇用に打撃",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9kVGViam1CZXNKS2E4THBWUUdRNml1Y1hKSC1qNnUwWTg4dTVjVXY5dlkwb0hpU3pTa3YxYmNPZ3hsdE5PcWZXVk9lRXUwMTFoc1FzX0FwMVNxeFZ5Wkc1WkNmUFZvR1pJMEppemJ6bjhKRF85N2lR?oc=5",
+      "publishedAt": "2026-12-14T02:30:00.000Z",
+      "category": "日経新聞",
+      "fetchedAt": "2026-12-14T09:54:02.580Z",
+      "relevanceChecked": true,
+      "storyId": "nikkei:CBMid0FVX3lxTE9kVGViam1CZXNKS2E4THBWUUdRNml1Y1hKSC1qNnUwWTg4dTVjVXY5dlkwb0hpU3pTa3YxYmNPZ3hsdE5PcWZXVk9lRXUwMTFoc1FzX0FwMVNxeFZ5Wkc1WkNmUFZvR1pJMEppemJ6bjhKRF85N2lR",
+      "summary": "欧州に中国製繊維製品が大量流入、米関税が影響か 域内雇用に打撃(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-14T09:54:10.191Z",
+      "isGuideline": false
+    },
+    {
+      "id": "nikkei:CBMiYkFVX3lxTFBlNGZXT1N3ZmNIa3hwRG9PTmk0WjU4b1d0eDZJMEN6UEZxak1wQ3FmZG8tMjlTT1BOaXB0Q0U0T2JSUDFfbUdJODJPSmRXVzFYYjUteC1tcFpLTFc0ZWg5bUdB",
+      "source": "nikkei_news",
+      "title": "【WEB面接可】監査スタッフ（スタッフ～シニア～マネージャー）★リモート勤務可／働き方相談可★",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBlNGZXT1N3ZmNIa3hwRG9PTmk0WjU4b1d0eDZJMEN6UEZxak1wQ3FmZG8tMjlTT1BOaXB0Q0U0T2JSUDFfbUdJODJPSmRXVzFYYjUteC1tcFpLTFc0ZWg5bUdB?oc=5",
+      "publishedAt": "2026-12-14T02:00:33.000Z",
+      "category": "日経新聞",
+      "fetchedAt": "2026-12-14T09:54:02.580Z",
+      "relevanceChecked": true,
+      "storyId": "nikkei:CBMiYkFVX3lxTFBlNGZXT1N3ZmNIa3hwRG9PTmk0WjU4b1d0eDZJMEN6UEZxak1wQ3FmZG8tMjlTT1BOaXB0Q0U0T2JSUDFfbUdJODJPSmRXVzFYYjUteC1tcFpLTFc0ZWg5bUdB",
+      "summary": "【WEB面接可】監査スタッフ（スタッフ～シニア～マネージャー）★リモート勤務可／働き方相談可★(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-14T09:54:10.512Z",
+      "isGuideline": false
+    },
+    {
+      "id": "mhlw:https://www.mhlw.go.jp/stf/newpage_78012.html",
+      "source": "mhlw_news",
+      "title": "第37回労働政策審議会勤労者生活分科会　議事録",
+      "url": "https://www.mhlw.go.jp/stf/newpage_78012.html",
+      "publishedAt": "2026-12-14T01:00:00.000Z",
+      "category": "厚労省 報道・新着情報",
+      "fetchedAt": "2026-12-14T09:54:03.152Z",
+      "storyId": "mhlw:https://www.mhlw.go.jp/stf/newpage_78012.html",
+      "summary": "第37回労働政策審議会勤労者生活分科会　議事録(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-14T09:54:09.256Z",
+      "stage": "審議会検討",
+      "isGuideline": false
+    },
+    {
+      "id": "nikkei:CBMiYkFVX3lxTE9JS0F3RkpHbE9la0hWZzZNaVZ2NldSSGZwaVdWYnVDcTFVTnN4MVZaOF9NeWpZTWFpZlp2WFIyaTFkRk9YTEZhUWpQMktfNDhSV19nTFJPd0Fzb0RUb3g0V1Z3",
+      "source": "nikkei_news",
+      "title": "【グループCSOサポートスタッフ】リモート・フレックスあり！/年間休日120日以上/働き方◎",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9JS0F3RkpHbE9la0hWZzZNaVZ2NldSSGZwaVdWYnVDcTFVTnN4MVZaOF9NeWpZTWFpZlp2WFIyaTFkRk9YTEZhUWpQMktfNDhSV19nTFJPd0Fzb0RUb3g0V1Z3?oc=5",
+      "publishedAt": "2026-12-14T00:02:35.000Z",
+      "category": "日経新聞",
+      "fetchedAt": "2026-12-14T09:54:02.580Z",
+      "relevanceChecked": true,
+      "storyId": "nikkei:CBMiYkFVX3lxTE9JS0F3RkpHbE9la0hWZzZNaVZ2NldSSGZwaVdWYnVDcTFVTnN4MVZaOF9NeWpZTWFpZlp2WFIyaTFkRk9YTEZhUWpQMktfNDhSV19nTFJPd0Fzb0RUb3g0V1Z3",
+      "summary": "【グループCSOサポートスタッフ】リモート・フレックスあり！/年間休日120日以上/働き方◎(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-14T09:54:10.616Z",
+      "isGuideline": false
+    },
+    {
+      "id": "nikkei:CBMibEFVX3lxTE9HUWJmSXAwUDRvVGd0S3Zid2JLdTc0V3hwazdSdTQtSjJXdFhyZE9lLWtsYnMyWXh1ZXB4U0FOeEhvbXZkU3dKdDY4V2hiakxIdzdjQnRCZEwtajVaeUZEVERhNWZJREtaYl8xVA",
+      "source": "nikkei_news",
+      "title": "農業法人の労働実態、農水省が調査 家族ぐるみからの構造変化に対応",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9HUWJmSXAwUDRvVGd0S3Zid2JLdTc0V3hwazdSdTQtSjJXdFhyZE9lLWtsYnMyWXh1ZXB4U0FOeEhvbXZkU3dKdDY4V2hiakxIdzdjQnRCZEwtajVaeUZEVERhNWZJREtaYl8xVA?oc=5",
+      "publishedAt": "2026-12-13T20:00:00.000Z",
+      "category": "日経新聞",
+      "fetchedAt": "2026-12-14T09:54:02.580Z",
+      "relevanceChecked": true,
+      "storyId": "nikkei:CBMibEFVX3lxTE9HUWJmSXAwUDRvVGd0S3Zid2JLdTc0V3hwazdSdTQtSjJXdFhyZE9lLWtsYnMyWXh1ZXB4U0FOeEhvbXZkU3dKdDY4V2hiakxIdzdjQnRCZEwtajVaeUZEVERhNWZJREtaYl8xVA",
+      "summary": "農業法人の労働実態、農水省が調査 家族ぐるみからの構造変化に対応(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-14T09:54:09.778Z",
+      "isGuideline": false
+    },
+    {
+      "id": "nikkei:CBMibEFVX3lxTE1BUVVZdGVFcWpnRzc3cUJXRXVzLVg0UWsyNjdBS2lfa1JEa3hhbUNvMm91R05sMl9NVnN5WHZ1aE01dnBVZXlBcDRUbnB2Uk5wVy1XRGJKVG1PTTlPVmstX0NkaUtRMXdYUXgxZQ",
+      "source": "nikkei_news",
+      "title": "トラック運転手から転職、長時間労働に不満3割 日経・民間調査",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1BUVVZdGVFcWpnRzc3cUJXRXVzLVg0UWsyNjdBS2lfa1JEa3hhbUNvMm91R05sMl9NVnN5WHZ1aE01dnBVZXlBcDRUbnB2Uk5wVy1XRGJKVG1PTTlPVmstX0NkaUtRMXdYUXgxZQ?oc=5",
+      "publishedAt": "2026-12-13T20:00:00.000Z",
+      "category": "日経新聞",
+      "fetchedAt": "2026-12-14T09:54:02.580Z",
+      "relevanceChecked": true,
+      "storyId": "nikkei:CBMibEFVX3lxTE1BUVVZdGVFcWpnRzc3cUJXRXVzLVg0UWsyNjdBS2lfa1JEa3hhbUNvMm91R05sMl9NVnN5WHZ1aE01dnBVZXlBcDRUbnB2Uk5wVy1XRGJKVG1PTTlPVmstX0NkaUtRMXdYUXgxZQ",
+      "summary": "トラック運転手から転職、長時間労働に不満3割 日経・民間調査(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-14T09:54:09.882Z",
+      "isGuideline": false
+    },
+    {
+      "id": "nikkei:CBMibEFVX3lxTE1QMDFNWTVERUtqMWN4V3hHNThSNU5XZzJoV0NrOVZUYm9ycm9OcVM4UUVHeHNXQ2hLeEJEaHhKNE11NGQ4VE5SUW5oa21wNF9wQ2dqMFkxby1scjJ3TmZxOEVPMTNVTWRiTXh0bw",
+      "source": "nikkei_news",
+      "title": "転職活動にSNSを活用、20代の7割超 知りたいのは「企業のリアル」",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1QMDFNWTVERUtqMWN4V3hHNThSNU5XZzJoV0NrOVZUYm9ycm9OcVM4UUVHeHNXQ2hLeEJEaHhKNE11NGQ4VE5SUW5oa21wNF9wQ2dqMFkxby1scjJ3TmZxOEVPMTNVTWRiTXh0bw?oc=5",
+      "publishedAt": "2026-12-13T15:01:00.000Z",
+      "category": "日経新聞",
+      "fetchedAt": "2026-12-14T09:54:02.580Z",
+      "relevanceChecked": true,
+      "storyId": "nikkei:CBMibEFVX3lxTE1QMDFNWTVERUtqMWN4V3hHNThSNU5XZzJoV0NrOVZUYm9ycm9OcVM4UUVHeHNXQ2hLeEJEaHhKNE11NGQ4VE5SUW5oa21wNF9wQ2dqMFkxby1scjJ3TmZxOEVPMTNVTWRiTXh0bw",
+      "summary": "転職活動にSNSを活用、20代の7割超 知りたいのは「企業のリアル」(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-14T09:54:10.822Z",
+      "isGuideline": false
+    },
+    {
+      "id": "nikkei:CBMibEFVX3lxTE9Hd1pFTEdSTm9DLXF1ZUlid29jdGpjdVM3WmdIa1lmTzhFTXBHeGdaYnJJSUFreWtwU1VSN3cyMkdGdllSU2JLVkNJVWRqa2NJWmMwNXVyam9CZTdnUHFuV1lsNGplTzJ0Q0FQMw",
+      "source": "nikkei_news",
+      "title": "発達障害のある人は障害者雇用でどう働く？就職までの歩みと企業の工夫を紹介",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9Hd1pFTEdSTm9DLXF1ZUlid29jdGpjdVM3WmdIa1lmTzhFTXBHeGdaYnJJSUFreWtwU1VSN3cyMkdGdllSU2JLVkNJVWRqa2NJWmMwNXVyam9CZTdnUHFuV1lsNGplTzJ0Q0FQMw?oc=5",
+      "publishedAt": "2026-12-13T15:00:00.000Z",
+      "category": "日経新聞",
+      "fetchedAt": "2026-12-14T09:54:02.580Z",
+      "relevanceChecked": true,
+      "storyId": "nikkei:CBMibEFVX3lxTE9Hd1pFTEdSTm9DLXF1ZUlid29jdGpjdVM3WmdIa1lmTzhFTXBHeGdaYnJJSUFreWtwU1VSN3cyMkdGdllSU2JLVkNJVWRqa2NJWmMwNXVyam9CZTdnUHFuV1lsNGplTzJ0Q0FQMw",
+      "summary": "発達障害のある人は障害者雇用でどう働く？就職までの歩みと企業の工夫を紹介(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-14T09:54:10.087Z",
+      "isGuideline": false
+    },
     {
       "id": "nikkei:CBMibEFVX3lxTE5RNzNhNVVPZWxSeUlGaUtDU1RTRW5haGMyT3V5bXNaS1VkWTk0SUlBSkF4Tk9vRjZYcDhsTkhZdUl3Zm1IWU9sOWpaczhMVXdpRFdPU0tQbTh3OG84MlAxWVNwVXFqZ2xuQUQ5Ug",
       "source": "nikkei_news",
@@ -212,6 +422,20 @@
       "isGuideline": false
     },
     {
+      "id": "nikkei:CBMimwFBVV95cUxPTU1ablBlbTRHYlZRSDc3RFdwZ1hIVWhidURHTXhQWjFGejlfZkRPNVM3OHBpYWxtUjNzX1U5TUdWLUxpQUU0LV9KSUp2bEhsYkdqSktoMWFDVzFhZUpRWmZvalNfU0JNN3RveW8tYUFyNjlyT1lBbmtrX21ScVY5QlRTQ0JMU2FHcVFZcHZ4aUFtWkQ0MFQyQTdROA",
+      "source": "nikkei_news",
+      "title": "生涯賃金差は数千万円以上 親の管理職経験は子の成長にも大いにプラス （2ページ目）",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTU1ablBlbTRHYlZRSDc3RFdwZ1hIVWhidURHTXhQWjFGejlfZkRPNVM3OHBpYWxtUjNzX1U5TUdWLUxpQUU0LV9KSUp2bEhsYkdqSktoMWFDVzFhZUpRWmZvalNfU0JNN3RveW8tYUFyNjlyT1lBbmtrX21ScVY5QlRTQ0JMU2FHcVFZcHZ4aUFtWkQ0MFQyQTdROA?oc=5",
+      "publishedAt": "2026-12-10T15:00:00.000Z",
+      "category": "日経新聞",
+      "fetchedAt": "2026-12-14T09:54:02.580Z",
+      "relevanceChecked": true,
+      "storyId": "nikkei:CBMimwFBVV95cUxPTU1ablBlbTRHYlZRSDc3RFdwZ1hIVWhidURHTXhQWjFGejlfZkRPNVM3OHBpYWxtUjNzX1U5TUdWLUxpQUU0LV9KSUp2bEhsYkdqSktoMWFDVzFhZUpRWmZvalNfU0JNN3RveW8tYUFyNjlyT1lBbmtrX21ScVY5QlRTQ0JMU2FHcVFZcHZ4aUFtWkQ0MFQyQTdROA",
+      "summary": "生涯賃金差は数千万円以上 親の管理職経験は子の成長にも大いにプラス （2ページ目）(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-14T09:54:10.295Z",
+      "isGuideline": false
+    },
+    {
       "id": "nikkei:CBMibEFVX3lxTFB0LThnTndhbi1tTXZieXNJQzN2TjFXWXVmS2pqZWViTjlQNVFzSFoxZ3k2VUpuMW9MX1EyaUFjN1ZDVWJSdkR0MG1KcktJRzFsNWI0T2JRUmZ3Q0NyWXNCYndGZ3VTYlJfVFBtYQ",
       "source": "nikkei_news",
       "title": "中国、雇用増へ「AI影響の監視強化」 27年経済運営方針",
@@ -419,6 +643,20 @@
       "storyId": "nikkei:CBMibEFVX3lxTE93VktjNWRZaU9lUVAyMGt6UFNkVm5neEZhaG80UjlyWmt0bWsySlFobkRrMkFMN2xvWU9UbkJ5VXdiTk1oSzQwTU03YnF4NThqNlFqRTJVU2lrZld6Zjdld0VzZU81aDUzWGRYZA",
       "summary": "「スギ薬局」課長の過労死認定 労基署、1カ月の時間外労働115時間(詳細は元記事を参照)",
       "summarizedAt": "2026-12-10T10:14:43.227Z",
+      "isGuideline": false
+    },
+    {
+      "id": "mhlw:https://www.mhlw.go.jp/stf/newpage_77965.html",
+      "source": "mhlw_news",
+      "title": "第108回労働政策審議会職業安定分科会雇用対策基本問題部会を開催します",
+      "url": "https://www.mhlw.go.jp/stf/newpage_77965.html",
+      "publishedAt": "2026-12-09T11:36:00.000Z",
+      "category": "厚労省 報道・新着情報",
+      "fetchedAt": "2026-12-14T09:54:03.152Z",
+      "storyId": "mhlw:https://www.mhlw.go.jp/stf/newpage_77965.html",
+      "summary": "第108回労働政策審議会職業安定分科会雇用対策基本問題部会を開催します(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-14T09:54:09.358Z",
+      "stage": "審議会検討",
       "isGuideline": false
     },
     {
@@ -761,6 +999,20 @@
       "storyId": "nikkei:CBMiZ0FVX3lxTE0xSmlaX3JHMzlkdklpN1NxdFRZdXRROS1QdklxSnJPWnpTa2l3SFI3M3VReTl5a3M4WHR4d0gwX0FXS2NrUDNpRV9jMHphZG1OUjNsZ1VibWtRUG93VGVsQzlnbk5XZkk",
       "summary": "インフロニア岐部社長「人手不足でもうかってよいのか」 デリダの哲学(詳細は元記事を参照)",
       "summarizedAt": "2026-12-08T07:27:37.534Z",
+      "isGuideline": false
+    },
+    {
+      "id": "mhlw:https://www.mhlw.go.jp/stf/newpage_77882.html",
+      "source": "mhlw_news",
+      "title": "第63回労働政策審議会人材開発分科会（オンライン併用）の開催について",
+      "url": "https://www.mhlw.go.jp/stf/newpage_77882.html",
+      "publishedAt": "2026-12-07T07:13:00.000Z",
+      "category": "厚労省 報道・新着情報",
+      "fetchedAt": "2026-12-14T09:54:03.152Z",
+      "storyId": "mhlw:https://www.mhlw.go.jp/stf/newpage_77882.html",
+      "summary": "第63回労働政策審議会人材開発分科会（オンライン併用）の開催について(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-14T09:54:09.466Z",
+      "stage": "審議会検討",
       "isGuideline": false
     },
     {
@@ -15324,6 +15576,20 @@
       "storyId": "nikkei:CBMiT0FVX3lxTE1Id1U3eENXb2tELTN5Q0xzQnlqSXFRZ1J6dEZVWEd1QXl6MWhHMUpXMHdLSXJlTExCWUVTZDRKcWFLN1NNR2xnemI2bk5fTTg",
       "summary": "【要約】\n人手不足とAI技術の進展により、日本の労働現場が大きな転換期を迎えています。人事・労務担当者は、AI活用による業務効率化と人材確保策の両面から、自社の労働環境の見直しが求められる局面にあると言えます。\n\n(119字)",
       "summarizedAt": "2026-11-24T05:47:19.910Z",
+      "isGuideline": false
+    },
+    {
+      "id": "rosei:CBMiVEFVX3lxTFBDZTFJbjFUT1l3N1hpeEVIRXFsV28tWk1BSk1fTWJ2YzZKNWd2MVNVSDBDTHlnSlNJY1VqaHRWTlFnaUFTQ2d3RWF5VEFnUkR1dnZhRw",
+      "source": "rosei_news",
+      "title": "９月実質賃金１・４％減 マイナス９カ月連続 物価高が上回る",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBDZTFJbjFUT1l3N1hpeEVIRXFsV28tWk1BSk1fTWJ2YzZKNWd2MVNVSDBDTHlnSlNJY1VqaHRWTlFnaUFTQ2d3RWF5VEFnUkR1dnZhRw?oc=5",
+      "publishedAt": "2025-11-05T08:00:00.000Z",
+      "category": "労政時報",
+      "fetchedAt": "2026-12-14T09:54:02.581Z",
+      "relevanceChecked": true,
+      "storyId": "rosei:CBMiVEFVX3lxTFBDZTFJbjFUT1l3N1hpeEVIRXFsV28tWk1BSk1fTWJ2YzZKNWd2MVNVSDBDTHlnSlNJY1VqaHRWTlFnaUFTQ2d3RWF5VEFnUkR1dnZhRw",
+      "summary": "９月実質賃金１・４％減 マイナス９カ月連続 物価高が上回る(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-14T09:54:11.021Z",
       "isGuideline": false
     },
     {
