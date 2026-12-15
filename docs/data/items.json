@@ -1,6 +1,46 @@
 {
-  "updatedAt": "2026-12-14T09:54:12.758Z",
+  "updatedAt": "2026-12-15T15:57:48.224Z",
   "items": [
+    {
+      "id": "mhlw:https://www.mhlw.go.jp/stf/newpage_78025.html",
+      "source": "mhlw_news",
+      "title": "「第39回 労働政策審議会勤労者生活分科会」を開催します（開催案内）",
+      "url": "https://www.mhlw.go.jp/stf/newpage_78025.html",
+      "publishedAt": "2026-12-15T05:00:00.000Z",
+      "category": "厚労省 報道・新着情報",
+      "fetchedAt": "2026-12-15T15:57:22.319Z",
+      "storyId": "mhlw:https://www.mhlw.go.jp/stf/newpage_78025.html",
+      "summary": "「第39回 労働政策審議会勤労者生活分科会」を開催します（開催案内）(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-15T15:57:48.036Z",
+      "stage": "審議会検討",
+      "isGuideline": false
+    },
+    {
+      "id": "mhlw:https://www.mhlw.go.jp/stf/newpage_76114.html",
+      "source": "mhlw_news",
+      "title": "第７回「労働基準法における「労働者」に関する研究会」を開催します",
+      "url": "https://www.mhlw.go.jp/stf/newpage_76114.html",
+      "publishedAt": "2026-12-15T05:00:00.000Z",
+      "category": "厚労省 報道・新着情報",
+      "fetchedAt": "2026-12-15T15:57:22.319Z",
+      "storyId": "mhlw:https://www.mhlw.go.jp/stf/newpage_76114.html",
+      "summary": "第７回「労働基準法における「労働者」に関する研究会」を開催します(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-15T15:57:48.127Z",
+      "isGuideline": false
+    },
+    {
+      "id": "mhlw:https://www.mhlw.go.jp/wp/yosan/kaiji/roudou01.html",
+      "source": "mhlw_news",
+      "title": "決算に関する情報（労働保険特別会計）",
+      "url": "https://www.mhlw.go.jp/wp/yosan/kaiji/roudou01.html",
+      "publishedAt": "2026-12-15T02:00:00.000Z",
+      "category": "厚労省 報道・新着情報",
+      "fetchedAt": "2026-12-15T15:57:22.319Z",
+      "storyId": "mhlw:https://www.mhlw.go.jp/wp/yosan/kaiji/roudou01.html",
+      "summary": "決算に関する情報（労働保険特別会計）(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-15T15:57:48.220Z",
+      "isGuideline": false
+    },
     {
       "id": "egov:347M50002000008:20261130",
       "source": "egov_law_update",
