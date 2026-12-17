@@ -1,6 +1,132 @@
 {
-  "updatedAt": "2026-12-16T09:43:41.194Z",
+  "updatedAt": "2026-12-17T02:06:38.657Z",
   "items": [
+    {
+      "id": "egov:344AC0000000085:20310401",
+      "source": "egov_law_update",
+      "title": "失業保険法及び労働者災害補償保険法の一部を改正する法律及び労働保険の保険料の徴収等に関する法律の施行に伴う関係法律の整備等に関する法律 — 労働者災害補償保険法等の一部を改正する法律(施行日: 20310401)",
+      "url": "https://elaws.e-gov.go.jp/document?lawid=344AC0000000085_20310401_508AC0000000060",
+      "publishedAt": "2026-12-17T02:06:31.875Z",
+      "category": "法令改正 (法律)",
+      "fetchedAt": "2026-12-17T02:06:30.650Z",
+      "storyId": "egov:344AC0000000085:20310401",
+      "summary": "失業保険法及び労働者災害補償保険法の一部を改正する法律及び労働保険の保険料の徴収等に関する法律の施行に伴う関係法律の整備等に関する法律 — 労働者災害補償保険法等の一部を改正する法律(施行日: 20310401)",
+      "summarizedAt": "2026-12-17T02:06:36.132Z",
+      "detail": {
+        "changes": "失業保険法及び労働者災害補償保険法の一部を改正する法律及び労働保険の保険料の徴収等に関する法律の施行に伴う関係法律の整備等に関する法律 — 労働者災害補償保険法等の一部を改正する法律(施行日: 20310401)。",
+        "actions": [
+          "改正後の条文を確認し、自社の就業規則・社内手続・届出書式への影響を確認する"
+        ],
+        "basis": "limited"
+      },
+      "stage": "施行",
+      "isGuideline": false
+    },
+    {
+      "id": "egov:322AC0000000050:20310401",
+      "source": "egov_law_update",
+      "title": "労働者災害補償保険法 — 労働者災害補償保険法等の一部を改正する法律(施行日: 20310401)",
+      "url": "https://elaws.e-gov.go.jp/document?lawid=322AC0000000050_20310401_508AC0000000060",
+      "publishedAt": "2026-12-17T02:06:31.875Z",
+      "category": "法令改正 (法律)",
+      "fetchedAt": "2026-12-17T02:06:30.650Z",
+      "storyId": "egov:322AC0000000050:20310401",
+      "summary": "労働者災害補償保険法 — 労働者災害補償保険法等の一部を改正する法律(施行日: 20310401)",
+      "summarizedAt": "2026-12-17T02:06:36.237Z",
+      "detail": {
+        "changes": "労働者災害補償保険法 — 労働者災害補償保険法等の一部を改正する法律(施行日: 20310401)。",
+        "actions": [
+          "改正後の条文を確認し、自社の就業規則・社内手続・届出書式への影響を確認する"
+        ],
+        "basis": "limited"
+      },
+      "stage": "施行",
+      "isGuideline": false
+    },
+    {
+      "id": "nikkei:CBMibEFVX3lxTE5oV05VYmNrbGJlWHRuSnR6d2NUYnRTODRMSkxsZDBvRENxRWJ2M1dET25YaDNhd2ZidHNvbmZtMTZETVNTbkQzbGJhYXhTeDk4M3dKOHEwalBpWUwySTl6aWdWaXlrdloyODh1NA",
+      "source": "nikkei_news",
+      "title": "25年度の石綿労災1330事業所公表 厚労省、集計開始後で最多",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5oV05VYmNrbGJlWHRuSnR6d2NUYnRTODRMSkxsZDBvRENxRWJ2M1dET25YaDNhd2ZidHNvbmZtMTZETVNTbkQzbGJhYXhTeDk4M3dKOHEwalBpWUwySTl6aWdWaXlrdloyODh1NA?oc=5",
+      "publishedAt": "2026-12-17T00:33:01.000Z",
+      "category": "日経新聞",
+      "fetchedAt": "2026-12-17T02:06:30.652Z",
+      "relevanceChecked": true,
+      "storyId": "nikkei:CBMibEFVX3lxTE5oV05VYmNrbGJlWHRuSnR6d2NUYnRTODRMSkxsZDBvRENxRWJ2M1dET25YaDNhd2ZidHNvbmZtMTZETVNTbkQzbGJhYXhTeDk4M3dKOHEwalBpWUwySTl6aWdWaXlrdloyODh1NA",
+      "summary": "25年度の石綿労災1330事業所公表 厚労省、集計開始後で最多(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-17T02:06:36.434Z",
+      "isGuideline": false
+    },
+    {
+      "id": "nikkei:CBMiZ0FVX3lxTE4tczM2QUdncUs2WWhNY1lIVkFycEhXQlVDd2VlYXpRRDFmRjlfbW1Ib2pRWS1nbURnZzRkelhmbDh1WjNzU093OWJuc3NXa2Y5aVZERHpNVHoyOTJyM1F3NTZwTGU0eFk",
+      "source": "nikkei_news",
+      "title": "事務職437万人余剰、AI人材339万人不足 人手不足より深刻な人材ミスマッチ",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4tczM2QUdncUs2WWhNY1lIVkFycEhXQlVDd2VlYXpRRDFmRjlfbW1Ib2pRWS1nbURnZzRkelhmbDh1WjNzU093OWJuc3NXa2Y5aVZERHpNVHoyOTJyM1F3NTZwTGU0eFk?oc=5",
+      "publishedAt": "2026-12-16T20:00:00.000Z",
+      "category": "日経新聞",
+      "fetchedAt": "2026-12-17T02:06:30.652Z",
+      "relevanceChecked": true,
+      "storyId": "nikkei:CBMiZ0FVX3lxTE4tczM2QUdncUs2WWhNY1lIVkFycEhXQlVDd2VlYXpRRDFmRjlfbW1Ib2pRWS1nbURnZzRkelhmbDh1WjNzU093OWJuc3NXa2Y5aVZERHpNVHoyOTJyM1F3NTZwTGU0eFk",
+      "summary": "事務職437万人余剰、AI人材339万人不足 人手不足より深刻な人材ミスマッチ(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-17T02:06:36.336Z",
+      "isGuideline": false
+    },
+    {
+      "id": "nikkei:CBMibEFVX3lxTFBLRlFXZXpJaFRNeVNYZkUtbXJ4LVc0VmR4aktCdHB4UnF1dzVaMmRBTDFwMWRybzEwRW1Fc09EUTZFQ3ZDX2QxX2dOX1lSM3lFeXpQc0tGYkFhb2JNZmxpSzJ2blY1R2pseWdCNA",
+      "source": "nikkei_news",
+      "title": "カスハラやセクハラ…2026年は対応急増 労務トップ弁護士2氏に聞く",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBLRlFXZXpJaFRNeVNYZkUtbXJ4LVc0VmR4aktCdHB4UnF1dzVaMmRBTDFwMWRybzEwRW1Fc09EUTZFQ3ZDX2QxX2dOX1lSM3lFeXpQc0tGYkFhb2JNZmxpSzJ2blY1R2pseWdCNA?oc=5",
+      "publishedAt": "2026-12-16T20:00:00.000Z",
+      "category": "日経新聞",
+      "fetchedAt": "2026-12-17T02:06:30.652Z",
+      "relevanceChecked": true,
+      "storyId": "nikkei:CBMibEFVX3lxTFBLRlFXZXpJaFRNeVNYZkUtbXJ4LVc0VmR4aktCdHB4UnF1dzVaMmRBTDFwMWRybzEwRW1Fc09EUTZFQ3ZDX2QxX2dOX1lSM3lFeXpQc0tGYkFhb2JNZmxpSzJ2blY1R2pseWdCNA",
+      "summary": "カスハラやセクハラ…2026年は対応急増 労務トップ弁護士2氏に聞く(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-17T02:06:36.630Z",
+      "isGuideline": false
+    },
+    {
+      "id": "nikkei:CBMibEFVX3lxTE9RSU9Vemx4TjdJTnUzUnlBZEY5cTYyc0s4MW13MTJFNFlJX0JPV2kxN3BLM29lYWduTVl0cC1VdHE2WXRyX2h3ek1uUXR4bEpxdjVwVUoxLTJGRmw0eVhuUENMbVNRQ0dKUEpMdA",
+      "source": "nikkei_news",
+      "title": "家事から警備へロボットが「転職」 新興ugo、二足歩行より上半身重視",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9RSU9Vemx4TjdJTnUzUnlBZEY5cTYyc0s4MW13MTJFNFlJX0JPV2kxN3BLM29lYWduTVl0cC1VdHE2WXRyX2h3ek1uUXR4bEpxdjVwVUoxLTJGRmw0eVhuUENMbVNRQ0dKUEpMdA?oc=5",
+      "publishedAt": "2026-12-16T20:00:00.000Z",
+      "category": "日経新聞",
+      "fetchedAt": "2026-12-17T02:06:30.652Z",
+      "relevanceChecked": true,
+      "storyId": "nikkei:CBMibEFVX3lxTE9RSU9Vemx4TjdJTnUzUnlBZEY5cTYyc0s4MW13MTJFNFlJX0JPV2kxN3BLM29lYWduTVl0cC1VdHE2WXRyX2h3ek1uUXR4bEpxdjVwVUoxLTJGRmw0eVhuUENMbVNRQ0dKUEpMdA",
+      "summary": "家事から警備へロボットが「転職」 新興ugo、二足歩行より上半身重視(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-17T02:06:36.726Z",
+      "isGuideline": false
+    },
+    {
+      "id": "nikkei:CBMibEFVX3lxTE5RbFhITDBXaGVjVkNJdFlsRzl0UWdrdkVjRmxiV2ljR0FvMEF3UkRLdVZHb3JaM080MHhjclJwb0E1MmVKOERXQllRWXR0ZjNKaEw0UVB5bC1WaERSY2pmV3ZNVnVtaUVadV9TMw",
+      "source": "nikkei_news",
+      "title": "SOMPO系、医療機関向けに冷食サービス 人手不足に対応",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5RbFhITDBXaGVjVkNJdFlsRzl0UWdrdkVjRmxiV2ljR0FvMEF3UkRLdVZHb3JaM080MHhjclJwb0E1MmVKOERXQllRWXR0ZjNKaEw0UVB5bC1WaERSY2pmV3ZNVnVtaUVadV9TMw?oc=5",
+      "publishedAt": "2026-12-16T17:00:00.000Z",
+      "category": "日経新聞",
+      "fetchedAt": "2026-12-17T02:06:30.652Z",
+      "relevanceChecked": true,
+      "storyId": "nikkei:CBMibEFVX3lxTE5RbFhITDBXaGVjVkNJdFlsRzl0UWdrdkVjRmxiV2ljR0FvMEF3UkRLdVZHb3JaM080MHhjclJwb0E1MmVKOERXQllRWXR0ZjNKaEw0UVB5bC1WaERSY2pmV3ZNVnVtaUVadV9TMw",
+      "summary": "SOMPO系、医療機関向けに冷食サービス 人手不足に対応(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-17T02:06:36.530Z",
+      "isGuideline": false
+    },
+    {
+      "id": "nikkei:CBMiYkFVX3lxTE4xUjR2MDRvYlB6cU9SNVQ5SFdkYkE5Ykx0eV8xbVMySlEwWnVZZGdsSU9YWFczLWJ0STA2OTZiWmJtT2sweFg0dkIwR01Nb093UG1UV2hMZmVELXpXOUkybmtR",
+      "source": "nikkei_news",
+      "title": "【南浦和】未経験歓迎◎人材派遣営業◆年休120日～◇残業20h程度",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4xUjR2MDRvYlB6cU9SNVQ5SFdkYkE5Ykx0eV8xbVMySlEwWnVZZGdsSU9YWFczLWJ0STA2OTZiWmJtT2sweFg0dkIwR01Nb093UG1UV2hMZmVELXpXOUkybmtR?oc=5",
+      "publishedAt": "2026-12-16T10:31:51.000Z",
+      "category": "日経新聞",
+      "fetchedAt": "2026-12-17T02:06:30.652Z",
+      "relevanceChecked": true,
+      "storyId": "nikkei:CBMiYkFVX3lxTE4xUjR2MDRvYlB6cU9SNVQ5SFdkYkE5Ykx0eV8xbVMySlEwWnVZZGdsSU9YWFczLWJ0STA2OTZiWmJtT2sweFg0dkIwR01Nb093UG1UV2hMZmVELXpXOUkybmtR",
+      "summary": "【南浦和】未経験歓迎◎人材派遣営業◆年休120日～◇残業20h程度(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-17T02:06:36.934Z",
+      "isGuideline": false
+    },
     {
       "id": "nikkei:CBMibEFVX3lxTE5SelBBRVpmS0Y5a3Noem9YdlROd09aNHNNQkdCMFRqak9OblQzV19XemxFRHF2dGJoMkY5ek9OSGM1UVR2YXRCV3FSVDc2MWJkRmppeldXRjhnOVduSnNKNUZJWHBwTGZsbE91dA",
       "source": "nikkei_news",
@@ -595,6 +721,20 @@
       "storyId": "nikkei:CBMibEFVX3lxTE9UdjNXMkFOQW9FWDZMV1BNaVVoYkp1enJZTE5WN2syeHpzUzI5a1YtZGRTWi05YVFQTG85bnRRYUpsTElkbmx5UzdSYkY4a1NXOUlVb29aTGR5QzUyOHBjZWt2UXJ4ckxDVkp0dw",
       "summary": "NY市、アマゾン配送の外注モデルを規制 配送員の直接雇用を促す(詳細は元記事を参照)",
       "summarizedAt": "2026-12-12T11:44:55.114Z",
+      "isGuideline": false
+    },
+    {
+      "id": "nikkei:CBMibEFVX3lxTE5xWTRiN2pBSWQxX1dySUF5aEt2RzYtYVN6M1BzWllCY2dXMzBOX0R3YnI3d1lETW1jRG90dFc2Zm5IZFVlVFdJcWUyX2hnck1QSzJrQ0l3N3dnb2VkanVLZTk5Unpva1BlQmZocg",
+      "source": "nikkei_news",
+      "title": "令和なコトバ「静かなマネジメント」 もうパワハラと言わせない",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5xWTRiN2pBSWQxX1dySUF5aEt2RzYtYVN6M1BzWllCY2dXMzBOX0R3YnI3d1lETW1jRG90dFc2Zm5IZFVlVFdJcWUyX2hnck1QSzJrQ0l3N3dnb2VkanVLZTk5Unpva1BlQmZocg?oc=5",
+      "publishedAt": "2026-12-11T20:00:00.000Z",
+      "category": "日経新聞",
+      "fetchedAt": "2026-12-17T02:06:30.652Z",
+      "relevanceChecked": true,
+      "storyId": "nikkei:CBMibEFVX3lxTE5xWTRiN2pBSWQxX1dySUF5aEt2RzYtYVN6M1BzWllCY2dXMzBOX0R3YnI3d1lETW1jRG90dFc2Zm5IZFVlVFdJcWUyX2hnck1QSzJrQ0l3N3dnb2VkanVLZTk5Unpva1BlQmZocg",
+      "summary": "令和なコトバ「静かなマネジメント」 もうパワハラと言わせない(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-17T02:06:36.828Z",
       "isGuideline": false
     },
     {
