@@ -1,6 +1,118 @@
 {
-  "updatedAt": "2026-12-17T02:06:38.657Z",
+  "updatedAt": "2026-12-18T01:17:41.057Z",
   "items": [
+    {
+      "id": "egov:360AC0000000088:20261218",
+      "source": "egov_law_update",
+      "title": "労働者派遣事業の適正な運営の確保及び派遣労働者の保護等に関する法律 — 法人等の実質的支配者に係る情報の把握等に関する法律の施行に伴う関係法律の整備等に関する法律(施行日: 20261218)",
+      "url": "https://elaws.e-gov.go.jp/document?lawid=360AC0000000088_20261218_508AC0000000098",
+      "publishedAt": "2026-12-18T01:17:34.431Z",
+      "category": "法令改正 (法律)",
+      "fetchedAt": "2026-12-18T01:17:33.192Z",
+      "storyId": "egov:360AC0000000088:20261218",
+      "summary": "労働者派遣事業の適正な運営の確保及び派遣労働者の保護等に関する法律 — 法人等の実質的支配者に係る情報の把握等に関する法律の施行に伴う関係法律の整備等に関する法律(施行日: 20261218)",
+      "summarizedAt": "2026-12-18T01:17:39.004Z",
+      "detail": {
+        "changes": "労働者派遣事業の適正な運営の確保及び派遣労働者の保護等に関する法律 — 法人等の実質的支配者に係る情報の把握等に関する法律の施行に伴う関係法律の整備等に関する法律(施行日: 20261218)。",
+        "actions": [
+          "改正後の条文を確認し、自社の就業規則・社内手続・届出書式への影響を確認する"
+        ],
+        "basis": "limited"
+      },
+      "stage": "施行",
+      "isGuideline": false
+    },
+    {
+      "id": "egov:360AC0000000088:20270101",
+      "source": "egov_law_update",
+      "title": "労働者派遣事業の適正な運営の確保及び派遣労働者の保護等に関する法律 — 労働安全衛生法及び作業環境測定法の一部を改正する法律(施行日: 20270101)",
+      "url": "https://elaws.e-gov.go.jp/document?lawid=360AC0000000088_20270101_507AC0000000033",
+      "publishedAt": "2026-12-18T01:17:34.430Z",
+      "category": "法令改正 (法律)",
+      "fetchedAt": "2026-12-18T01:17:33.192Z",
+      "storyId": "egov:360AC0000000088:20270101",
+      "summary": "労働者派遣事業の適正な運営の確保及び派遣労働者の保護等に関する法律 — 労働安全衛生法及び作業環境測定法の一部を改正する法律(施行日: 20270101)",
+      "summarizedAt": "2026-12-18T01:17:38.913Z",
+      "detail": {
+        "changes": "労働者派遣事業の適正な運営の確保及び派遣労働者の保護等に関する法律 — 労働安全衛生法及び作業環境測定法の一部を改正する法律(施行日: 20270101)。",
+        "actions": [
+          "改正後の条文を確認し、自社の就業規則・社内手続・届出書式への影響を確認する"
+        ],
+        "basis": "limited"
+      },
+      "stage": "施行",
+      "isGuideline": false
+    },
+    {
+      "id": "nikkei:CBMibEFVX3lxTE03S3NXTnFEbkFRbjJvcHV1ZWN4cVhsaEhFQnM1azBXMTNwU1pDak5UV29yMHM0SUNnVHBKbmFLZDk4NDIyalJ6REJsOVJfcmNBNzFIUzdKeS1WVU9hYmNhNEt0azZaLUhpZXhhMA",
+      "source": "nikkei_news",
+      "title": "忘年会でセクハラ発言、処分されたのは同席社員 止める義務はあったか",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE03S3NXTnFEbkFRbjJvcHV1ZWN4cVhsaEhFQnM1azBXMTNwU1pDak5UV29yMHM0SUNnVHBKbmFLZDk4NDIyalJ6REJsOVJfcmNBNzFIUzdKeS1WVU9hYmNhNEt0azZaLUhpZXhhMA?oc=5",
+      "publishedAt": "2026-12-18T01:00:00.000Z",
+      "category": "日経新聞",
+      "fetchedAt": "2026-12-18T01:17:33.193Z",
+      "relevanceChecked": true,
+      "storyId": "nikkei:CBMibEFVX3lxTE03S3NXTnFEbkFRbjJvcHV1ZWN4cVhsaEhFQnM1azBXMTNwU1pDak5UV29yMHM0SUNnVHBKbmFLZDk4NDIyalJ6REJsOVJfcmNBNzFIUzdKeS1WVU9hYmNhNEt0azZaLUhpZXhhMA",
+      "summary": "忘年会でセクハラ発言、処分されたのは同席社員 止める義務はあったか(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-18T01:17:39.386Z",
+      "isGuideline": false
+    },
+    {
+      "id": "nikkei:CBMibEFVX3lxTFBrUGdBYzRUVk1IMGdSazBjOEtMNWxTTDFNMWhjX2UtVUJMZFN4bElxU3J0NUJSUmtNb2p4R0V3NlRpSlVRSmJKeDVNMnByejQ2S3RKTnhVY0o3MENYVGlSQmM0SndHT2UxZ2RTZQ",
+      "source": "nikkei_news",
+      "title": "東京海洋大学の逆転敗訴確定、非常勤講師は「労働者」 最高裁決定",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBrUGdBYzRUVk1IMGdSazBjOEtMNWxTTDFNMWhjX2UtVUJMZFN4bElxU3J0NUJSUmtNb2p4R0V3NlRpSlVRSmJKeDVNMnByejQ2S3RKTnhVY0o3MENYVGlSQmM0SndHT2UxZ2RTZQ?oc=5",
+      "publishedAt": "2026-12-17T10:54:24.000Z",
+      "category": "日経新聞",
+      "fetchedAt": "2026-12-18T01:17:33.193Z",
+      "relevanceChecked": true,
+      "storyId": "nikkei:CBMibEFVX3lxTFBrUGdBYzRUVk1IMGdSazBjOEtMNWxTTDFNMWhjX2UtVUJMZFN4bElxU3J0NUJSUmtNb2p4R0V3NlRpSlVRSmJKeDVNMnByejQ2S3RKTnhVY0o3MENYVGlSQmM0SndHT2UxZ2RTZQ",
+      "summary": "東京海洋大学の逆転敗訴確定、非常勤講師は「労働者」 最高裁決定(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-18T01:17:39.103Z",
+      "isGuideline": false
+    },
+    {
+      "id": "nikkei:CBMiZ0FVX3lxTFBsd2diNUY2ZVFreHlwTzRsT1hLRFlJNUpfalBIanNVZklaUTN1R3ZHaV9wbTNHQ3BobUVaQ2ZoSkFzTU9KTU04bWZWblVJSDRjWm1yVGlLMF96VXVzNkVhSUs2bkpXVlE",
+      "source": "nikkei_news",
+      "title": "3次会のセクハラで労災認定 求められる「飲み会の場もまた職場」意識",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBsd2diNUY2ZVFreHlwTzRsT1hLRFlJNUpfalBIanNVZklaUTN1R3ZHaV9wbTNHQ3BobUVaQ2ZoSkFzTU9KTU04bWZWblVJSDRjWm1yVGlLMF96VXVzNkVhSUs2bkpXVlE?oc=5",
+      "publishedAt": "2026-12-17T08:00:00.000Z",
+      "category": "日経新聞",
+      "fetchedAt": "2026-12-18T01:17:33.193Z",
+      "relevanceChecked": true,
+      "storyId": "nikkei:CBMiZ0FVX3lxTFBsd2diNUY2ZVFreHlwTzRsT1hLRFlJNUpfalBIanNVZklaUTN1R3ZHaV9wbTNHQ3BobUVaQ2ZoSkFzTU9KTU04bWZWblVJSDRjWm1yVGlLMF96VXVzNkVhSUs2bkpXVlE",
+      "summary": "3次会のセクハラで労災認定 求められる「飲み会の場もまた職場」意識(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-18T01:17:39.295Z",
+      "isGuideline": false
+    },
+    {
+      "id": "mhlw:https://www.mhlw.go.jp/stf/newpage_77974.html",
+      "source": "mhlw_news",
+      "title": "第401回労働政策審議会職業安定分科会労働力需給制度部会（開催案内）",
+      "url": "https://www.mhlw.go.jp/stf/newpage_77974.html",
+      "publishedAt": "2026-12-17T05:00:00.000Z",
+      "category": "厚労省 報道・新着情報",
+      "fetchedAt": "2026-12-18T01:17:33.774Z",
+      "storyId": "mhlw:https://www.mhlw.go.jp/stf/newpage_77974.html",
+      "summary": "第401回労働政策審議会職業安定分科会労働力需給制度部会（開催案内）(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-18T01:17:38.502Z",
+      "stage": "審議会検討",
+      "isGuideline": false
+    },
+    {
+      "id": "mhlw:https://www.mhlw.go.jp/stf/newpage_77638.html",
+      "source": "mhlw_news",
+      "title": "第80回労働政策審議会人材開発分科会監理団体審査部会 開催案内",
+      "url": "https://www.mhlw.go.jp/stf/newpage_77638.html",
+      "publishedAt": "2026-12-17T05:00:00.000Z",
+      "category": "厚労省 報道・新着情報",
+      "fetchedAt": "2026-12-18T01:17:33.774Z",
+      "storyId": "mhlw:https://www.mhlw.go.jp/stf/newpage_77638.html",
+      "summary": "第80回労働政策審議会人材開発分科会監理団体審査部会 開催案内(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-18T01:17:38.596Z",
+      "stage": "審議会検討",
+      "isGuideline": false
+    },
     {
       "id": "egov:344AC0000000085:20310401",
       "source": "egov_law_update",
@@ -55,6 +167,20 @@
       "storyId": "nikkei:CBMibEFVX3lxTE5oV05VYmNrbGJlWHRuSnR6d2NUYnRTODRMSkxsZDBvRENxRWJ2M1dET25YaDNhd2ZidHNvbmZtMTZETVNTbkQzbGJhYXhTeDk4M3dKOHEwalBpWUwySTl6aWdWaXlrdloyODh1NA",
       "summary": "25年度の石綿労災1330事業所公表 厚労省、集計開始後で最多(詳細は元記事を参照)",
       "summarizedAt": "2026-12-17T02:06:36.434Z",
+      "isGuideline": false
+    },
+    {
+      "id": "nikkei:CBMiiwFBVV95cUxNSjAtdE9yd056b2pPb1VLbmJLWHpoOGRVUmU4YnN5cDV4NHBGSl9JR3cwQ2hEZkF6bW1FSUxaT3o2RlpUclZrSnZOZWkxZm0tM0F6SE9aamhHa3A5d1o0QkVmUzVmcFFzRlQ5XzBpcWJnbzJYYmh0Y0tUaGlZNEhEUjB6WGd3cW5GbVlJ",
+      "source": "nikkei_news",
+      "title": "「そんな給料では来るわけがない」 賛否を巻き起こした阪大の研究者招致，旗振り役の医学部長の本音",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSjAtdE9yd056b2pPb1VLbmJLWHpoOGRVUmU4YnN5cDV4NHBGSl9JR3cwQ2hEZkF6bW1FSUxaT3o2RlpUclZrSnZOZWkxZm0tM0F6SE9aamhHa3A5d1o0QkVmUzVmcFFzRlQ5XzBpcWJnbzJYYmh0Y0tUaGlZNEhEUjB6WGd3cW5GbVlJ?oc=5",
+      "publishedAt": "2026-12-16T22:00:00.000Z",
+      "category": "日経新聞",
+      "fetchedAt": "2026-12-18T01:17:33.193Z",
+      "relevanceChecked": true,
+      "storyId": "nikkei:CBMiiwFBVV95cUxNSjAtdE9yd056b2pPb1VLbmJLWHpoOGRVUmU4YnN5cDV4NHBGSl9JR3cwQ2hEZkF6bW1FSUxaT3o2RlpUclZrSnZOZWkxZm0tM0F6SE9aamhHa3A5d1o0QkVmUzVmcFFzRlQ5XzBpcWJnbzJYYmh0Y0tUaGlZNEhEUjB6WGd3cW5GbVlJ",
+      "summary": "「そんな給料では来るわけがない」 賛否を巻き起こした阪大の研究者招致，旗振り役の医学部長の本音(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-18T01:17:39.205Z",
       "isGuideline": false
     },
     {
