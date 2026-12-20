@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-19T01:04:08.253Z",
+  "updatedAt": "2026-12-20T00:35:22.577Z",
   "items": [
+    {
+      "id": "nikkei:CBMiYkFVX3lxTE5fcnNiQlFtc0RRelI3c2dBR2RCRnRmRTVOalU5ZzIzUzVVMHdPRlU4QlRMVERwR3h0RmVEc1VCd0k1M1dFNTNoYlEwSG9SSTRGZFBOWWphdXM1RS1xWDBaQy13",
+      "source": "nikkei_news",
+      "title": "【東京】アプリエンジニア（ServiceNow導入支援・大手企業DX案件）◎副業可能◎学歴不問",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5fcnNiQlFtc0RRelI3c2dBR2RCRnRmRTVOalU5ZzIzUzVVMHdPRlU4QlRMVERwR3h0RmVEc1VCd0k1M1dFNTNoYlEwSG9SSTRGZFBOWWphdXM1RS1xWDBaQy13?oc=5",
+      "publishedAt": "2026-12-19T05:42:23.000Z",
+      "category": "日経新聞",
+      "fetchedAt": "2026-12-20T00:35:12.695Z",
+      "relevanceChecked": true,
+      "storyId": "nikkei:CBMiYkFVX3lxTE5fcnNiQlFtc0RRelI3c2dBR2RCRnRmRTVOalU5ZzIzUzVVMHdPRlU4QlRMVERwR3h0RmVEc1VCd0k1M1dFNTNoYlEwSG9SSTRGZFBOWWphdXM1RS1xWDBaQy13",
+      "summary": "【東京】アプリエンジニア（ServiceNow導入支援・大手企業DX案件）◎副業可能◎学歴不問(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-20T00:35:18.184Z",
+      "isGuideline": false
+    },
     {
       "id": "egov:360AC0000000088:20270401",
       "source": "egov_law_update",
@@ -199,6 +213,20 @@
       "isGuideline": false
     },
     {
+      "id": "nikkei:CBMiTkFVX3lxTE5LQlhwRllwUFdVWFJXOXlaUnRWdTNTLTdKQ2dZZlQtRHZNa0hJMmJtQnBBWXBaNEVsb3Q0elZfU2N4aUdLY2tLUWpqOHRnUQ",
+      "source": "nikkei_news",
+      "title": "日経オンラインセミナー 人手不足時代の現場マネジメント改革～おそうじロボットから始める生産性向上と現場DX～...",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5LQlhwRllwUFdVWFJXOXlaUnRWdTNTLTdKQ2dZZlQtRHZNa0hJMmJtQnBBWXBaNEVsb3Q0elZfU2N4aUdLY2tLUWpqOHRnUQ?oc=5",
+      "publishedAt": "2026-12-18T01:50:28.000Z",
+      "category": "日経新聞",
+      "fetchedAt": "2026-12-20T00:35:12.695Z",
+      "relevanceChecked": true,
+      "storyId": "nikkei:CBMiTkFVX3lxTE5LQlhwRllwUFdVWFJXOXlaUnRWdTNTLTdKQ2dZZlQtRHZNa0hJMmJtQnBBWXBaNEVsb3Q0elZfU2N4aUdLY2tLUWpqOHRnUQ",
+      "summary": "日経オンラインセミナー 人手不足時代の現場マネジメント改革～おそうじロボットから始める生産性向上と現場DX～...(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-20T00:35:18.275Z",
+      "isGuideline": false
+    },
+    {
       "id": "rosei:CBMiVEFVX3lxTFBZdjZSTzl5RTR4NEE3VWJ2WVk2SnI1VC0yQ1labGttX0xxb3JkTk5lQkpqUWVXVHM3RjNjZ2VHMXRxMTZObzVRWFJvSHBGMl9Bd3ZHMw",
       "source": "rosei_news",
       "title": "60歳以上で退任する取締役に対して、高年齢者雇用安定法上の雇用確保義務は生じるか",
@@ -350,6 +378,20 @@
       "summary": "第80回労働政策審議会人材開発分科会監理団体審査部会 開催案内(詳細は元記事を参照)",
       "summarizedAt": "2026-12-18T01:17:38.596Z",
       "stage": "審議会検討",
+      "isGuideline": false
+    },
+    {
+      "id": "nikkei:CBMibEFVX3lxTFAwQnpoS05vQ3E0dGdvQWhVc0FZdUh5NjVVTnptcXc4YXVPTkF1SG5wMkl4ZFdMUExXWkowOEdWZWJGMXJ0MUwzOHFMNGZQNGplem9uTXE3NTBBZG9WMnl0cHRfVTFhcm1qWGFwVw",
+      "source": "nikkei_news",
+      "title": "MMD研究所、「2026年就職・転職とAIの利用実態調査」の結果を発表",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAwQnpoS05vQ3E0dGdvQWhVc0FZdUh5NjVVTnptcXc4YXVPTkF1SG5wMkl4ZFdMUExXWkowOEdWZWJGMXJ0MUwzOHFMNGZQNGplem9uTXE3NTBBZG9WMnl0cHRfVTFhcm1qWGFwVw?oc=5",
+      "publishedAt": "2026-12-17T02:33:31.000Z",
+      "category": "日経新聞",
+      "fetchedAt": "2026-12-20T00:35:12.695Z",
+      "relevanceChecked": true,
+      "storyId": "nikkei:CBMibEFVX3lxTFAwQnpoS05vQ3E0dGdvQWhVc0FZdUh5NjVVTnptcXc4YXVPTkF1SG5wMkl4ZFdMUExXWkowOEdWZWJGMXJ0MUwzOHFMNGZQNGplem9uTXE3NTBBZG9WMnl0cHRfVTFhcm1qWGFwVw",
+      "summary": "MMD研究所、「2026年就職・転職とAIの利用実態調査」の結果を発表(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-20T00:35:18.087Z",
       "isGuideline": false
     },
     {
@@ -15461,6 +15503,20 @@
       "isGuideline": false
     },
     {
+      "id": "rosei:CBMiVEFVX3lxTE1pMGVvQUZrMHpUeGg5Ynl3NVR3OUhGYWJfbldha2s3RUNlOXBrOWlNbkdRaFBidXU5MzY4VkdzRXhpd2FiaG93bTNPRmFTUmRDUHYxcw",
+      "source": "rosei_news",
+      "title": "雇用助成特例、原則１年に 自然災害時、厚労省方針",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1pMGVvQUZrMHpUeGg5Ynl3NVR3OUhGYWJfbldha2s3RUNlOXBrOWlNbkdRaFBidXU5MzY4VkdzRXhpd2FiaG93bTNPRmFTUmRDUHYxcw?oc=5",
+      "publishedAt": "2026-02-26T08:00:00.000Z",
+      "category": "労政時報",
+      "fetchedAt": "2026-12-20T00:35:12.696Z",
+      "relevanceChecked": true,
+      "storyId": "rosei:CBMiVEFVX3lxTE1pMGVvQUZrMHpUeGg5Ynl3NVR3OUhGYWJfbldha2s3RUNlOXBrOWlNbkdRaFBidXU5MzY4VkdzRXhpd2FiaG93bTNPRmFTUmRDUHYxcw",
+      "summary": "雇用助成特例、原則１年に 自然災害時、厚労省方針(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-20T00:35:18.358Z",
+      "isGuideline": false
+    },
+    {
       "id": "nikkei:CBMibEFVX3lxTE0tajFlUXVxa3Ewb21peGpmWDFpUXA0LV8wU2lWclpfTGN6eWxHd3JBZXd3VnBMSlVVYnJPUU1uNEJBbUF4V284SThDaURSYWVRaklCNVNPZWhucmQySXZsNTNEcm1aZVgyd1J3Sg",
       "source": "nikkei_news",
       "title": "佐賀銀行が6%賃上げ、3年連続実施 中堅層に手厚く配分",
@@ -17706,6 +17762,20 @@
       "relevanceChecked": true
     },
     {
+      "id": "rosei:CBMiVEFVX3lxTE1VSzhkSHBsRDRJRHlfZUxJVFlGYVVEOS1VWmx1eF90djZDRnFmTmRwLWRfNFJRbXY0ZjZLcTdpaDBMYVRSaFRkVEhyWVY0VTRtQW0wUg",
+      "source": "rosei_news",
+      "title": "就活、会社説明会が解禁 人手不足で学生優位 初任給や福利厚生注力",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1VSzhkSHBsRDRJRHlfZUxJVFlGYVVEOS1VWmx1eF90djZDRnFmTmRwLWRfNFJRbXY0ZjZLcTdpaDBMYVRSaFRkVEhyWVY0VTRtQW0wUg?oc=5",
+      "publishedAt": "2025-03-01T08:00:00.000Z",
+      "category": "労政時報",
+      "fetchedAt": "2026-12-20T00:35:12.696Z",
+      "relevanceChecked": true,
+      "storyId": "rosei:CBMiVEFVX3lxTE1VSzhkSHBsRDRJRHlfZUxJVFlGYVVEOS1VWmx1eF90djZDRnFmTmRwLWRfNFJRbXY0ZjZLcTdpaDBMYVRSaFRkVEhyWVY0VTRtQW0wUg",
+      "summary": "就活、会社説明会が解禁 人手不足で学生優位 初任給や福利厚生注力(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-20T00:35:18.545Z",
+      "isGuideline": false
+    },
+    {
       "id": "rosei:CBMiVEFVX3lxTE9CUnkySk43NGxwVFNpUUZvdEtBak9sZnBFLTFTc2JpbExuNGNVbEEycTRaZ2VRS25neEc2aWYtWGhwN20tS0ZYcG1wcTAwdGxvY0V0dg",
       "source": "rosei_news",
       "title": "元部下に過度に干渉する定年後再雇用者に対し、個室での業務を命じることはハラスメントに当たるか",
@@ -18193,6 +18263,20 @@
       "summary": "2024年度における企業の賃金水準の実態を把握するための調査結果であり、人事担当者は自社の賃金テーブルや年収水準が市場相場と比較して適正かを検証し、賃金制度の見直しや採用時の処遇設定の参考資料として活用すべきです。",
       "summarizedAt": "2026-09-08T22:14:56.386Z",
       "storyId": "rosei:CBMia0FVX3lxTFBRUlFvOERpa2I0VzRDNmcwTU96dlEtS1A4SUdCbURQNEh2LWRnd1JQS0djcXNPUGhfaWV6RDBuSW1GZWc4bnI4Rjl2Tmd5N3hiRnNOUlR4Ty1kX3JpbDloUVozc1UzZUFNc2lj",
+      "isGuideline": false
+    },
+    {
+      "id": "rosei:CBMiW0FVX3lxTE1jVzBOYmFBWWZtTG9jTlpIdzV1LUhPQXBvMHVEZmVEcE1sWTIwN1hNOVhPYXBLSHRaTjJ6dmFjRGVJRTBZcmRiZ3NmNE1LYjZJUUxNdlhWUlhoLXM",
+      "source": "rosei_news",
+      "title": "『労働基準法の基礎知識』",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1jVzBOYmFBWWZtTG9jTlpIdzV1LUhPQXBvMHVEZmVEcE1sWTIwN1hNOVhPYXBLSHRaTjJ6dmFjRGVJRTBZcmRiZ3NmNE1LYjZJUUxNdlhWUlhoLXM?oc=5",
+      "publishedAt": "2024-11-07T16:16:16.000Z",
+      "category": "労政時報",
+      "fetchedAt": "2026-12-20T00:35:12.696Z",
+      "relevanceChecked": true,
+      "storyId": "rosei:CBMiW0FVX3lxTE1jVzBOYmFBWWZtTG9jTlpIdzV1LUhPQXBvMHVEZmVEcE1sWTIwN1hNOVhPYXBLSHRaTjJ6dmFjRGVJRTBZcmRiZ3NmNE1LYjZJUUxNdlhWUlhoLXM",
+      "summary": "『労働基準法の基礎知識』(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-20T00:35:18.447Z",
       "isGuideline": false
     },
     {
