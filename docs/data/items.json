@@ -1,6 +1,48 @@
 {
-  "updatedAt": "2026-12-20T00:35:22.577Z",
+  "updatedAt": "2026-12-21T00:58:54.869Z",
   "items": [
+    {
+      "id": "nikkei:CBMibkFVX3lxTFBwaWhiTGx4ZlE5emxEbUk0VlljVzJRU2FIV25ZM2FtWC1raE9zelQycXM5SkdYeTczb3loYmpvV3FFRlFEY1hBNzA3a0QtcWZtYTlfUEI1WUVLZkNBM0R2by1BVWNwZFFhRy1yd2Z3",
+      "source": "nikkei_news",
+      "title": "女性技能者の坑内労働、27年解禁へ",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBwaWhiTGx4ZlE5emxEbUk0VlljVzJRU2FIV25ZM2FtWC1raE9zelQycXM5SkdYeTczb3loYmpvV3FFRlFEY1hBNzA3a0QtcWZtYTlfUEI1WUVLZkNBM0R2by1BVWNwZFFhRy1yd2Z3?oc=5",
+      "publishedAt": "2026-12-20T17:04:00.000Z",
+      "category": "日経新聞",
+      "fetchedAt": "2026-12-21T00:58:43.841Z",
+      "relevanceChecked": true,
+      "storyId": "nikkei:CBMibkFVX3lxTFBwaWhiTGx4ZlE5emxEbUk0VlljVzJRU2FIV25ZM2FtWC1raE9zelQycXM5SkdYeTczb3loYmpvV3FFRlFEY1hBNzA3a0QtcWZtYTlfUEI1WUVLZkNBM0R2by1BVWNwZFFhRy1yd2Z3",
+      "summary": "女性技能者の坑内労働、27年解禁へ(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-21T00:58:49.250Z",
+      "isGuideline": false
+    },
+    {
+      "id": "nikkei:CBMibkFVX3lxTFBVZkRXRUh6OTlZNTlwazFRNkdCcklfMjNkUkxtcHdzTUlhTDczeFFidXRDT3FNZ2F6WHpSdnJaMWJ3T1g0SlZLdkJrMXlkSDFwbWdhYWgwb3RYNHNPWnhUajdVTTNVTEh0cGxDSnFn",
+      "source": "nikkei_news",
+      "title": "元請けも労災隠しに関与すれば送検、報告義務を知らなかった会社が2割",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBVZkRXRUh6OTlZNTlwazFRNkdCcklfMjNkUkxtcHdzTUlhTDczeFFidXRDT3FNZ2F6WHpSdnJaMWJ3T1g0SlZLdkJrMXlkSDFwbWdhYWgwb3RYNHNPWnhUajdVTTNVTEh0cGxDSnFn?oc=5",
+      "publishedAt": "2026-12-20T17:02:00.000Z",
+      "category": "日経新聞",
+      "fetchedAt": "2026-12-21T00:58:43.841Z",
+      "relevanceChecked": true,
+      "storyId": "nikkei:CBMibkFVX3lxTFBVZkRXRUh6OTlZNTlwazFRNkdCcklfMjNkUkxtcHdzTUlhTDczeFFidXRDT3FNZ2F6WHpSdnJaMWJ3T1g0SlZLdkJrMXlkSDFwbWdhYWgwb3RYNHNPWnhUajdVTTNVTEh0cGxDSnFn",
+      "summary": "元請けも労災隠しに関与すれば送検、報告義務を知らなかった会社が2割(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-21T00:58:49.430Z",
+      "isGuideline": false
+    },
+    {
+      "id": "nikkei:CBMiYEFVX3lxTE93WXdFaGhqckhjNm5MOGhIVldQRGhBNTltWWtRczY3eW96NmZRR2FhN19yNV9qVU5OTHUzMWozWS1zOGlKdUQxLVNPLVgwejVMaVZFaWlhTDNOTEpMUURUcQ",
+      "source": "nikkei_news",
+      "title": "違反事例から学ぶ建設法令、労働安全衛生法",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE93WXdFaGhqckhjNm5MOGhIVldQRGhBNTltWWtRczY3eW96NmZRR2FhN19yNV9qVU5OTHUzMWozWS1zOGlKdUQxLVNPLVgwejVMaVZFaWlhTDNOTEpMUURUcQ?oc=5",
+      "publishedAt": "2026-12-20T00:26:45.000Z",
+      "category": "日経新聞",
+      "fetchedAt": "2026-12-21T00:58:43.841Z",
+      "relevanceChecked": true,
+      "storyId": "nikkei:CBMiYEFVX3lxTE93WXdFaGhqckhjNm5MOGhIVldQRGhBNTltWWtRczY3eW96NmZRR2FhN19yNV9qVU5OTHUzMWozWS1zOGlKdUQxLVNPLVgwejVMaVZFaWlhTDNOTEpMUURUcQ",
+      "summary": "違反事例から学ぶ建設法令、労働安全衛生法(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-21T00:58:49.338Z",
+      "isGuideline": false
+    },
     {
       "id": "nikkei:CBMiYkFVX3lxTE5fcnNiQlFtc0RRelI3c2dBR2RCRnRmRTVOalU5ZzIzUzVVMHdPRlU4QlRMVERwR3h0RmVEc1VCd0k1M1dFNTNoYlEwSG9SSTRGZFBOWWphdXM1RS1xWDBaQy13",
       "source": "nikkei_news",
@@ -129,6 +171,34 @@
       "summary": "広がる医療カルテの自動化 医師の働き方改革に(詳細は元記事を参照)",
       "summarizedAt": "2026-12-19T01:04:02.851Z",
       "isGuideline": false
+    },
+    {
+      "id": "rosei:CBMiVEFVX3lxTE1oRElEVlJMa29LR2tyeHJOaTRnbEVBTm1Xam0yeDNjbnpzVV9rVE5ET1hTcmNnd25BSlJTc215UEpubXUtcVV3VVg1R1FpbE9BZThGTw",
+      "source": "rosei_news",
+      "title": "企業で働く障害者７２万人 最多更新、雇用率達成４７％",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1oRElEVlJMa29LR2tyeHJOaTRnbEVBTm1Xam0yeDNjbnpzVV9rVE5ET1hTcmNnd25BSlJTc215UEpubXUtcVV3VVg1R1FpbE9BZThGTw?oc=5",
+      "publishedAt": "2026-12-18T08:00:00.000Z",
+      "category": "労政時報",
+      "fetchedAt": "2026-12-21T00:58:43.842Z",
+      "relevanceChecked": true,
+      "storyId": "rosei:CBMiVEFVX3lxTE1oRElEVlJMa29LR2tyeHJOaTRnbEVBTm1Xam0yeDNjbnpzVV9rVE5ET1hTcmNnd25BSlJTc215UEpubXUtcVV3VVg1R1FpbE9BZThGTw",
+      "summary": "企業で働く障害者７２万人 最多更新、雇用率達成４７％(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-21T00:58:49.814Z",
+      "isGuideline": false
+    },
+    {
+      "id": "rosei:CBMiVEFVX3lxTE1STUFhNzhRSE5OX3ZULXhqaklOUG1xeWpEbllVSU5GUXhlZFMxSWZJZG9uaHVBbkdLd1ltTl9GazFKYi1Tc29oTHNYdlJteHB5b3hETA",
+      "source": "rosei_news",
+      "title": "７０歳まで働ける企業３６％ 人手不足、制度周知で増",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1STUFhNzhRSE5OX3ZULXhqaklOUG1xeWpEbllVSU5GUXhlZFMxSWZJZG9uaHVBbkdLd1ltTl9GazFKYi1Tc29oTHNYdlJteHB5b3hETA?oc=5",
+      "publishedAt": "2026-12-18T08:00:00.000Z",
+      "category": "労政時報",
+      "fetchedAt": "2026-12-21T00:58:43.842Z",
+      "relevanceChecked": true,
+      "storyId": "rosei:CBMiVEFVX3lxTE1STUFhNzhRSE5OX3ZULXhqaklOUG1xeWpEbllVSU5GUXhlZFMxSWZJZG9uaHVBbkdLd1ltTl9GazFKYi1Tc29oTHNYdlJteHB5b3hETA",
+      "summary": "７０歳まで働ける企業３６％ 人手不足、制度周知で増(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-21T00:58:49.903Z",
+      "isGuideline": true
     },
     {
       "id": "nikkei:CBMibEFVX3lxTE5TeDI5TU5LNzVmaFQtWW5rNkM1UmhRa3lHUkZ3TzBISERrSFNoWHpOdlZ2LS1HNHQtOElSRm4xYWFEZEdYOTV2UUVTenNsVG1CYXVXV21ibW01OWhMNWoxajFkS21MbGVfcFZoYQ",
@@ -1072,6 +1142,20 @@
       "storyId": "nikkei:CBMihwJBVV95cUxON0pXeDZHMkExVFNGX3FVZExuTVFWUUFfQk40RVAtSThpaW53NnBMU3p1TlVvSUFjM2t0NWwxa3hBQXVtX3lPcG1QQVdKN1Z6TlBhTFFKcGszeWZsZmdxSy13ZVQ3d3dhWFdNVE1yWlI1Y2dmYVBLUHdCVGRkaFlsSTA3Y2gxUEw4dXhtcXdjZm00d3p4eHl3RmdhRnoyMXdKYWJacTdCQ3U0ZUNXTGlQdkpid29nUzJ5TEhRQW83OGx1bnp3Rjl5U216cTFKckNKcWM5Ym9PT3pBZFREU1NBX2pWMUI1QlJXa3pRTTYzd3ZPSUhsUWNGcWFkQnplQ21kR3djSks3VQ",
       "summary": "外国人労働者の在留資格を新設(詳細は元記事を参照)",
       "summarizedAt": "2026-12-16T09:43:40.802Z",
+      "isGuideline": false
+    },
+    {
+      "id": "nikkei:CBMimgFBVV95cUxPY1Y0WTZoSEI0V19ubms3d2dUbzdiQVBHblFIeGdoYmxHZWEyN250M0hUbmQ5T3FyQnJjM2Z4SHl1b2xYNDY2TTMwS3ZnVnRRdGtxbktZcmNMbHJZREctUDVLVXdRbjdJbVZGNnNuUDYta1JNdjZwTTlzTXlmSThFZHgydkNFaDM2TVU5SXVkQ05tdGk0c3JuUmZ3",
+      "source": "nikkei_news",
+      "title": "外国人労働者の在留資格を新設",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPY1Y0WTZoSEI0V19ubms3d2dUbzdiQVBHblFIeGdoYmxHZWEyN250M0hUbmQ5T3FyQnJjM2Z4SHl1b2xYNDY2TTMwS3ZnVnRRdGtxbktZcmNMbHJZREctUDVLVXdRbjdJbVZGNnNuUDYta1JNdjZwTTlzTXlmSThFZHgydkNFaDM2TVU5SXVkQ05tdGk0c3JuUmZ3?oc=5",
+      "publishedAt": "2026-12-13T17:08:22.000Z",
+      "category": "日経新聞",
+      "fetchedAt": "2026-12-21T00:58:43.841Z",
+      "relevanceChecked": true,
+      "storyId": "nikkei:CBMimgFBVV95cUxPY1Y0WTZoSEI0V19ubms3d2dUbzdiQVBHblFIeGdoYmxHZWEyN250M0hUbmQ5T3FyQnJjM2Z4SHl1b2xYNDY2TTMwS3ZnVnRRdGtxbktZcmNMbHJZREctUDVLVXdRbjdJbVZGNnNuUDYta1JNdjZwTTlzTXlmSThFZHgydkNFaDM2TVU5SXVkQ05tdGk0c3JuUmZ3",
+      "summary": "外国人労働者の在留資格を新設(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-21T00:58:49.720Z",
       "isGuideline": false
     },
     {
@@ -23073,6 +23157,20 @@
       "isGuideline": false
     },
     {
+      "id": "nikkei:CBMibEFVX3lxTE1RbGpRS01Ja19WY2ZpSjh0Sk05QlFadXJvamtjcURwSXVVclotWmltNHA4R1ViN0hCby1DMU5xRE1QSkhpa1pva3Z5c0ZoZXUxaUN0R2NnTXU2aURZRzhTSFQwam9Bb2dnaEh4eg",
+      "source": "nikkei_news",
+      "title": "職場のハラスメント、労働局の窓口一つに",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1RbGpRS01Ja19WY2ZpSjh0Sk05QlFadXJvamtjcURwSXVVclotWmltNHA4R1ViN0hCby1DMU5xRE1QSkhpa1pva3Z5c0ZoZXUxaUN0R2NnTXU2aURZRzhTSFQwam9Bb2dnaEh4eg?oc=5",
+      "publishedAt": "2016-02-29T08:00:00.000Z",
+      "category": "日経新聞",
+      "fetchedAt": "2026-12-21T00:58:43.841Z",
+      "relevanceChecked": true,
+      "storyId": "nikkei:CBMibEFVX3lxTE1RbGpRS01Ja19WY2ZpSjh0Sk05QlFadXJvamtjcURwSXVVclotWmltNHA4R1ViN0hCby1DMU5xRE1QSkhpa1pva3Z5c0ZoZXUxaUN0R2NnTXU2aURZRzhTSFQwam9Bb2dnaEh4eg",
+      "summary": "職場のハラスメント、労働局の窓口一つに(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-21T00:58:49.534Z",
+      "isGuideline": false
+    },
+    {
       "id": "rosei:CBMiVEFVX3lxTE1WSEZZdjFrV240Q1pmLU9Yd2JLWURZMHJvRFdfVXB4V3AwcG42NXJuNnl0OXNFQmVFZ1g2bXRta3d4eDg4aWhSXzRXZ19HWGswMlZVVA",
       "source": "rosei_news",
       "title": "第3回 同一労働同一賃金法成立と、人事部が考える視点",
@@ -23211,6 +23309,20 @@
       "storyId": "nikkei:CBMidEFVX3lxTE1uMldGWHQ4aFFqT0VOUkR4N2tXNzZkUGNmM250cm8zSXc3Zml1eTFaQkdrdkxtcndlSGtCbERta2J1SnItLWZYc242eVVsV3MwbFFaT090azFtaTZsblVISFJraUVNVmROS1p1c0JXVWhFSmRw",
       "summary": "# 要約\n\n労働組合による職人派遣事業が注目を集めています。人事・労務担当者は、専門技能を持つ人材の確保手段として、労働組合が運営する派遣事業の活用可能性を検討する価値があります。\n\n(80字)",
       "summarizedAt": "2026-09-22T00:39:39.511Z",
+      "isGuideline": false
+    },
+    {
+      "id": "nikkei:CBMiWkFVX3lxTE1UbXBBRU5pRUtlRXgzWUZiV0VMU2lISThUT3A0NHprUFlPUHlZM2JWT0VwbzNXOHRZMERlNTYtU0hTUnU3TlY1MUFIMUYweHhJaDhLTmxLUU9Zdw",
+      "source": "nikkei_news",
+      "title": "旭化成 男性の育休を上司が促し４割取得",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1UbXBBRU5pRUtlRXgzWUZiV0VMU2lISThUT3A0NHprUFlPUHlZM2JWT0VwbzNXOHRZMERlNTYtU0hTUnU3TlY1MUFIMUYweHhJaDhLTmxLUU9Zdw?oc=5",
+      "publishedAt": "2014-06-16T07:00:00.000Z",
+      "category": "日経新聞",
+      "fetchedAt": "2026-12-21T00:58:43.841Z",
+      "relevanceChecked": true,
+      "storyId": "nikkei:CBMiWkFVX3lxTE1UbXBBRU5pRUtlRXgzWUZiV0VMU2lISThUT3A0NHprUFlPUHlZM2JWT0VwbzNXOHRZMERlNTYtU0hTUnU3TlY1MUFIMUYweHhJaDhLTmxLUU9Zdw",
+      "summary": "旭化成 男性の育休を上司が促し４割取得(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-21T00:58:49.631Z",
       "isGuideline": false
     },
     {
