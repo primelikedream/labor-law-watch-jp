@@ -1,6 +1,151 @@
 {
-  "updatedAt": "2026-12-25T02:15:53.864Z",
+  "updatedAt": "2026-12-26T02:05:50.498Z",
   "items": [
+    {
+      "id": "egov:347CO0000000047:20310401",
+      "source": "egov_law_update",
+      "title": "失業保険法及び労働者災害補償保険法の一部を改正する法律及び労働保険の保険料の徴収等に関する法律の施行に伴う関係政令の整備等に関する政令 — 労働者災害補償保険法等の一部を改正する法律の一部の施行に伴う関係政令の整理に関する政令(施行日: 20310401)",
+      "url": "https://elaws.e-gov.go.jp/document?lawid=347CO0000000047_20310401_508CO0000000380",
+      "publishedAt": "2026-12-26T02:05:40.282Z",
+      "category": "法令改正 (政令)",
+      "fetchedAt": "2026-12-26T02:05:39.300Z",
+      "storyId": "egov:347CO0000000047:20310401",
+      "summary": "失業保険法及び労働者災害補償保険法の一部を改正する法律及び労働保険の保険料の徴収等に関する法律の施行に伴う関係政令の整備等に関する政令 — 労働者災害補償保険法等の一部を改正する法律の一部の施行に伴う関係政令の整理に関する政令(施行日: 20310401)",
+      "summarizedAt": "2026-12-26T02:05:45.033Z",
+      "detail": {
+        "changes": "失業保険法及び労働者災害補償保険法の一部を改正する法律及び労働保険の保険料の徴収等に関する法律の施行に伴う関係政令の整備等に関する政令 — 労働者災害補償保険法等の一部を改正する法律の一部の施行に伴う関係政令の整理に関する政令(施行日: 20310401)。",
+        "actions": [
+          "改正後の条文を確認し、自社の就業規則・社内手続・届出書式への影響を確認する"
+        ],
+        "basis": "limited"
+      },
+      "stage": "施行",
+      "isGuideline": false
+    },
+    {
+      "id": "nikkei:CBMibEFVX3lxTE9EeGotWmFpeDhtLU1jTm90SUdQb1AtTE9zNk5Gc0M2OXpjcnBOaFU1b1dxOGtlZXRjdWM3cWJ4WlNDcVMtZUIyUWVHYWx6NUUyX3VVZXM2UjMzNVRhZlJqTHVFU19aUmo4aGo2QQ",
+      "source": "nikkei_news",
+      "title": "賃金・物価据え置きノルムの転換",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9EeGotWmFpeDhtLU1jTm90SUdQb1AtTE9zNk5Gc0M2OXpjcnBOaFU1b1dxOGtlZXRjdWM3cWJ4WlNDcVMtZUIyUWVHYWx6NUUyX3VVZXM2UjMzNVRhZlJqTHVFU19aUmo4aGo2QQ?oc=5",
+      "publishedAt": "2026-12-25T17:00:00.000Z",
+      "category": "日経新聞",
+      "fetchedAt": "2026-12-26T02:05:39.301Z",
+      "relevanceChecked": true,
+      "storyId": "nikkei:CBMibEFVX3lxTE9EeGotWmFpeDhtLU1jTm90SUdQb1AtTE9zNk5Gc0M2OXpjcnBOaFU1b1dxOGtlZXRjdWM3cWJ4WlNDcVMtZUIyUWVHYWx6NUUyX3VVZXM2UjMzNVRhZlJqTHVFU19aUmo4aGo2QQ",
+      "summary": "賃金・物価据え置きノルムの転換(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-26T02:05:45.216Z",
+      "isGuideline": false
+    },
+    {
+      "id": "nikkei:CBMibEFVX3lxTE5EZExaU1lfY1YwaWQwMFhqWVh2R21oLUJVUlkzMVFVb1dKd2JISm5kZTlvWjAzakhZdjRTY25JZDhkYXZWemp3aDZLeFFCYkJBdmhpUUJoQW5kTDd3Z2RqOEsxNlpBVTk1MU5vYQ",
+      "source": "nikkei_news",
+      "title": "介護と他職種の賃金差、最大月7500円縮小 報酬改定で厚労省",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5EZExaU1lfY1YwaWQwMFhqWVh2R21oLUJVUlkzMVFVb1dKd2JISm5kZTlvWjAzakhZdjRTY25JZDhkYXZWemp3aDZLeFFCYkJBdmhpUUJoQW5kTDd3Z2RqOEsxNlpBVTk1MU5vYQ?oc=5",
+      "publishedAt": "2026-12-25T09:04:29.000Z",
+      "category": "日経新聞",
+      "fetchedAt": "2026-12-26T02:05:39.301Z",
+      "relevanceChecked": true,
+      "storyId": "nikkei:CBMibEFVX3lxTE5EZExaU1lfY1YwaWQwMFhqWVh2R21oLUJVUlkzMVFVb1dKd2JISm5kZTlvWjAzakhZdjRTY25JZDhkYXZWemp3aDZLeFFCYkJBdmhpUUJoQW5kTDd3Z2RqOEsxNlpBVTk1MU5vYQ",
+      "summary": "介護と他職種の賃金差、最大月7500円縮小 報酬改定で厚労省(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-26T02:05:45.130Z",
+      "isGuideline": false
+    },
+    {
+      "id": "mhlw:https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/koyou/newpage_68032.html",
+      "source": "mhlw_news",
+      "title": "職業紹介事業における職種別手数料、離職状況について",
+      "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/koyou/newpage_68032.html",
+      "publishedAt": "2026-12-25T09:00:00.000Z",
+      "category": "厚労省 報道・新着情報",
+      "fetchedAt": "2026-12-26T02:05:40.076Z",
+      "storyId": "mhlw:https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/koyou/newpage_68032.html",
+      "summary": "職業紹介事業における職種別手数料、離職状況について(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-26T02:05:44.686Z",
+      "isGuideline": false
+    },
+    {
+      "id": "nikkei:CBMibEFVX3lxTE9DbHRBaUJIQWs1R1BsT2RiWHN3Y05XN2ItWUVxMU1GeXhCTlI2QThtRlJKSEpUeGRoYzZ6SDkyVVZvanZNTmFqTm1XSFhxR0FVNHlscHlrcnU5QkpOYkc2dGo4M3BoSVBrUkxZaw",
+      "source": "nikkei_news",
+      "title": "連合栃木、26年度の「特定最低賃金」改定を報告 5業種で最大63円上げ",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9DbHRBaUJIQWs1R1BsT2RiWHN3Y05XN2ItWUVxMU1GeXhCTlI2QThtRlJKSEpUeGRoYzZ6SDkyVVZvanZNTmFqTm1XSFhxR0FVNHlscHlrcnU5QkpOYkc2dGo4M3BoSVBrUkxZaw?oc=5",
+      "publishedAt": "2026-12-25T09:00:00.000Z",
+      "category": "日経新聞",
+      "fetchedAt": "2026-12-26T02:05:39.301Z",
+      "relevanceChecked": true,
+      "storyId": "nikkei:CBMibEFVX3lxTE9DbHRBaUJIQWs1R1BsT2RiWHN3Y05XN2ItWUVxMU1GeXhCTlI2QThtRlJKSEpUeGRoYzZ6SDkyVVZvanZNTmFqTm1XSFhxR0FVNHlscHlrcnU5QkpOYkc2dGo4M3BoSVBrUkxZaw",
+      "summary": "連合栃木、26年度の「特定最低賃金」改定を報告 5業種で最大63円上げ(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-26T02:05:45.306Z",
+      "isGuideline": false
+    },
+    {
+      "id": "nikkei:CBMibEFVX3lxTE5FOWd2LTN6X09TcThBcFBaTGc0UnIzek11eVpSRm1SQmY1YkxQWWQwdUlUeU9MRllzTnI5VkFKMU9tMm5VUjRZMzBwZFlBYnZ4YmtrcmduMzZNNElpVWd5MnFCMWtEcUEwenVFVQ",
+      "source": "nikkei_news",
+      "title": "京都の企業、70歳まで就業確保措置の実施が3割超え 京都労働局調べ",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5FOWd2LTN6X09TcThBcFBaTGc0UnIzek11eVpSRm1SQmY1YkxQWWQwdUlUeU9MRllzTnI5VkFKMU9tMm5VUjRZMzBwZFlBYnZ4YmtrcmduMzZNNElpVWd5MnFCMWtEcUEwenVFVQ?oc=5",
+      "publishedAt": "2026-12-25T06:35:21.000Z",
+      "category": "日経新聞",
+      "fetchedAt": "2026-12-26T02:05:39.301Z",
+      "relevanceChecked": true,
+      "storyId": "nikkei:CBMibEFVX3lxTE5FOWd2LTN6X09TcThBcFBaTGc0UnIzek11eVpSRm1SQmY1YkxQWWQwdUlUeU9MRllzTnI5VkFKMU9tMm5VUjRZMzBwZFlBYnZ4YmtrcmduMzZNNElpVWd5MnFCMWtEcUEwenVFVQ",
+      "summary": "京都の企業、70歳まで就業確保措置の実施が3割超え 京都労働局調べ(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-26T02:05:45.392Z",
+      "isGuideline": false
+    },
+    {
+      "id": "mhlw:https://www.mhlw.go.jp/stf/newpage_78262.html",
+      "source": "mhlw_news",
+      "title": "第45回労働政策審議会労働政策基本部会を開催します",
+      "url": "https://www.mhlw.go.jp/stf/newpage_78262.html",
+      "publishedAt": "2026-12-25T05:00:00.000Z",
+      "category": "厚労省 報道・新着情報",
+      "fetchedAt": "2026-12-26T02:05:40.076Z",
+      "storyId": "mhlw:https://www.mhlw.go.jp/stf/newpage_78262.html",
+      "summary": "第45回労働政策審議会労働政策基本部会を開催します(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-26T02:05:44.776Z",
+      "stage": "審議会検討",
+      "isGuideline": false
+    },
+    {
+      "id": "mhlw:https://www.mhlw.go.jp/stf/newpage_78244.html",
+      "source": "mhlw_news",
+      "title": "「キャリアコンサルタント講習の見直しに関する報告書」を公表します",
+      "url": "https://www.mhlw.go.jp/stf/newpage_78244.html",
+      "publishedAt": "2026-12-25T05:00:00.000Z",
+      "category": "厚労省 報道・新着情報",
+      "fetchedAt": "2026-12-26T02:05:40.076Z",
+      "storyId": "mhlw:https://www.mhlw.go.jp/stf/newpage_78244.html",
+      "summary": "「キャリアコンサルタント講習の見直しに関する報告書」を公表します(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-26T02:05:44.860Z",
+      "stage": "審議会検討",
+      "isGuideline": false
+    },
+    {
+      "id": "mhlw:https://www.mhlw.go.jp/stf/newpage_78157.html",
+      "source": "mhlw_news",
+      "title": "建設業の人材確保・育成に向けた取組を進めていきます～厚生労働省・国土交通省の令和９年度予算案の概要～",
+      "url": "https://www.mhlw.go.jp/stf/newpage_78157.html",
+      "publishedAt": "2026-12-25T05:00:00.000Z",
+      "category": "厚労省 報道・新着情報",
+      "fetchedAt": "2026-12-26T02:05:40.076Z",
+      "storyId": "mhlw:https://www.mhlw.go.jp/stf/newpage_78157.html",
+      "summary": "建設業の人材確保・育成に向けた取組を進めていきます～厚生労働省・国土交通省の令和９年度予算案の概要～(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-26T02:05:44.944Z",
+      "isGuideline": false
+    },
+    {
+      "id": "nikkei:CBMibEFVX3lxTE45Tld6YUdhRmJrUEMwYmFWb3RVVktVcmVJcnFaSE1WeVJUZXZXQ1dGWm5sUFYyb3Nib09nampZVFlkVjRBQ2NsNVdmb2loVnQxckJacl9xYXhJT0hDTUVDckZOQU1WejFNczMwUw",
+      "source": "nikkei_news",
+      "title": "27年度税制改正、2400億円の増収に 賃上げ税制縮小で3380億円増",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE45Tld6YUdhRmJrUEMwYmFWb3RVVktVcmVJcnFaSE1WeVJUZXZXQ1dGWm5sUFYyb3Nib09nampZVFlkVjRBQ2NsNVdmb2loVnQxckJacl9xYXhJT0hDTUVDckZOQU1WejFNczMwUw?oc=5",
+      "publishedAt": "2026-12-25T04:05:48.000Z",
+      "category": "日経新聞",
+      "fetchedAt": "2026-12-26T02:05:39.301Z",
+      "relevanceChecked": true,
+      "storyId": "nikkei:CBMibEFVX3lxTE45Tld6YUdhRmJrUEMwYmFWb3RVVktVcmVJcnFaSE1WeVJUZXZXQ1dGWm5sUFYyb3Nib09nampZVFlkVjRBQ2NsNVdmb2loVnQxckJacl9xYXhJT0hDTUVDckZOQU1WejFNczMwUw",
+      "summary": "27年度税制改正、2400億円の増収に 賃上げ税制縮小で3380億円増(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-26T02:05:45.665Z",
+      "isGuideline": false
+    },
     {
       "id": "mhlw:https://www.mhlw.go.jp/stf/newpage_78177.html",
       "source": "mhlw_news",
@@ -54,6 +199,20 @@
       "storyId": "nikkei:CBMibEFVX3lxTE1KVjVOQnJXUmRzUERUcjM3RHF0VmNLWm9zS0syazFuUm1xaHlCMEZ2S2FrcEVyTTZ3YnVaN1JJVmV0V2ZTNkJNN2xBU2w5WFZZU0cyYkhHOFp0M2E3ZFpJYjR4MjROaTdscjJjcw",
       "summary": "転職者は「経験ある新入社員」、新たな職場への適応支援を 中原淳氏(詳細は元記事を参照)",
       "summarizedAt": "2026-12-25T02:15:49.646Z",
+      "isGuideline": false
+    },
+    {
+      "id": "nikkei:CBMibEFVX3lxTE1mckVKZHhnOG5rWjdnZlc1Y0UwazhPSVRxSmZ2eHhoR0Z6UGFPYkd5TUZzWkU1eU1zNzlnUlR4TnBaQnY3bDVGWEM2TF9aVVV4UmJpd1poTXBsMXBBbzRqRlNLcmwzXzYtU3k0bw",
+      "source": "nikkei_news",
+      "title": "第一ライフ、専門職の初任給45万円に デジタル人材確保へ3割増",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1mckVKZHhnOG5rWjdnZlc1Y0UwazhPSVRxSmZ2eHhoR0Z6UGFPYkd5TUZzWkU1eU1zNzlnUlR4TnBaQnY3bDVGWEM2TF9aVVV4UmJpd1poTXBsMXBBbzRqRlNLcmwzXzYtU3k0bw?oc=5",
+      "publishedAt": "2026-12-24T09:05:00.000Z",
+      "category": "日経新聞",
+      "fetchedAt": "2026-12-26T02:05:39.301Z",
+      "relevanceChecked": true,
+      "storyId": "nikkei:CBMibEFVX3lxTE1mckVKZHhnOG5rWjdnZlc1Y0UwazhPSVRxSmZ2eHhoR0Z6UGFPYkd5TUZzWkU1eU1zNzlnUlR4TnBaQnY3bDVGWEM2TF9aVVV4UmJpd1poTXBsMXBBbzRqRlNLcmwzXzYtU3k0bw",
+      "summary": "第一ライフ、専門職の初任給45万円に デジタル人材確保へ3割増(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-26T02:05:45.485Z",
       "isGuideline": false
     },
     {
@@ -191,6 +350,20 @@
       "storyId": "nikkei:CBMibEFVX3lxTE1JMHVDT3Q5MHAtSk9sUDhnWlFXOE9SWmJLeFpxTWd0OERFUjhfYkd0emRPWWlLSjJoNTJXWTNUam83di05bW9ma2NHZGwydW95Y1dtTEl0X05Ramk3dW5YWl9VTmRMaVcyUWw3Zg",
       "summary": "成長産業への労働移動進まず、分野超えた転職促進が必要 照山博司氏(詳細は元記事を参照)",
       "summarizedAt": "2026-12-24T02:18:30.760Z",
+      "isGuideline": false
+    },
+    {
+      "id": "nikkei:CBMiYkFVX3lxTE9HZGV3RjJqeEItdjI1bXRzdFF4dzFpVzFKbEpDUkVmWTFPdkIyQmkzQUtjQ29UOF9FZU45Z21RcC0zT01LaUp3ZGNLUkJma1BSODZKdjB5WE00TzlqRHNVVmFB",
+      "source": "nikkei_news",
+      "title": "【インフラエンジニア】幅広い案件/平均残業時間8.3h／リモート中心／副業OK/スキルUP支援豊富 の求人情報",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9HZGV3RjJqeEItdjI1bXRzdFF4dzFpVzFKbEpDUkVmWTFPdkIyQmkzQUtjQ29UOF9FZU45Z21RcC0zT01LaUp3ZGNLUkJma1BSODZKdjB5WE00TzlqRHNVVmFB?oc=5",
+      "publishedAt": "2026-12-23T15:20:05.000Z",
+      "category": "日経新聞",
+      "fetchedAt": "2026-12-26T02:05:39.301Z",
+      "relevanceChecked": true,
+      "storyId": "nikkei:CBMiYkFVX3lxTE9HZGV3RjJqeEItdjI1bXRzdFF4dzFpVzFKbEpDUkVmWTFPdkIyQmkzQUtjQ29UOF9FZU45Z21RcC0zT01LaUp3ZGNLUkJma1BSODZKdjB5WE00TzlqRHNVVmFB",
+      "summary": "【インフラエンジニア】幅広い案件/平均残業時間8.3h／リモート中心／副業OK/スキルUP支援豊富 の求人情報(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-26T02:05:45.758Z",
       "isGuideline": false
     },
     {
@@ -15226,6 +15399,20 @@
       "storyId": "nikkei:CBMibEFVX3lxTE02TGRzLW5BNXVldjZCejZUVzVJZ04xbmlmVnB0QWZfSHZJemVnVmM1ci1kdzVrOFdQVnpZaXBBOXhBZENPcTBwb0phUTlxLXZGZEZRcEZxYndlNmxVaWo5eUJXcGJpa0xMWjQ0WQ",
       "summary": "日本商工会議所の調査によると、中小企業の賃上げ率が4.29%となり前年を0.26ポイント上回りました。中小企業でも賃上げの動きが継続しており、人事担当者は自社の賃金水準の見直しや優秀な人材確保に向けた対応が求められます。",
       "summarizedAt": "2026-09-19T22:14:28.481Z",
+      "isGuideline": false
+    },
+    {
+      "id": "nikkei:CBMibEFVX3lxTE1vRUpzLUVnNDE1a1czbG1NZHZlZ1YzbDZqTWFjMVJXV1BYZmJydDF2alVHdC04d1p2Q1FEZVAzbEFlZy13cDJJMmFSaE45RWZsRGowMkhRSGNiX0g4WS11TUhLX1NSTHFzNEE1TA",
+      "source": "nikkei_news",
+      "title": "ハラスメントに時効は 過去の被害申告、不対応はリスク",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1vRUpzLUVnNDE1a1czbG1NZHZlZ1YzbDZqTWFjMVJXV1BYZmJydDF2alVHdC04d1p2Q1FEZVAzbEFlZy13cDJJMmFSaE45RWZsRGowMkhRSGNiX0g4WS11TUhLX1NSTHFzNEE1TA?oc=5",
+      "publishedAt": "2026-06-08T07:00:00.000Z",
+      "category": "日経新聞",
+      "fetchedAt": "2026-12-26T02:05:39.301Z",
+      "relevanceChecked": true,
+      "storyId": "nikkei:CBMibEFVX3lxTE1vRUpzLUVnNDE1a1czbG1NZHZlZ1YzbDZqTWFjMVJXV1BYZmJydDF2alVHdC04d1p2Q1FEZVAzbEFlZy13cDJJMmFSaE45RWZsRGowMkhRSGNiX0g4WS11TUhLX1NSTHFzNEE1TA",
+      "summary": "ハラスメントに時効は 過去の被害申告、不対応はリスク(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-26T02:05:45.575Z",
       "isGuideline": false
     },
     {
