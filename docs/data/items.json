@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T01:16:52.467Z",
+  "updatedAt": "2026-12-28T01:58:34.579Z",
   "items": [
     {
       "id": "nikkei:CBMibEFVX3lxTFAzREJTRGd0a3piUGVJYzN1VGw5MnY1WFIzcllTaE52YUs5N2x2S2JiUFplTEdDNlg5MEc0Skw3SkZ6LVZqRFlCcHhZcFpFU3dCaGM3T3pETnFPRjRfNzg1d1h4Z0VldGYtbVJFaQ",
@@ -19916,6 +19916,20 @@
       "relevanceChecked": true
     },
     {
+      "id": "rosei:CBMiW0FVX3lxTE5NUnc0U3FJWnNlYVFxdlZIcWEySmg3ampGR1FiNGxGZXlGVFF5cEdzS0UyWGhnT2h6eHRBSzBGdWNIMU9IMkVfNWs3UGIxdGdPdHR4VlB4QmdEams",
+      "source": "rosei_news",
+      "title": "『事例を通じたハラスメントの理解と予防策・事後対応の留意点』【半日】",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5NUnc0U3FJWnNlYVFxdlZIcWEySmg3ampGR1FiNGxGZXlGVFF5cEdzS0UyWGhnT2h6eHRBSzBGdWNIMU9IMkVfNWs3UGIxdGdPdHR4VlB4QmdEams?oc=5",
+      "publishedAt": "2024-07-01T16:23:47.000Z",
+      "category": "労政時報",
+      "fetchedAt": "2026-12-28T01:58:25.808Z",
+      "relevanceChecked": true,
+      "storyId": "rosei:CBMiW0FVX3lxTE5NUnc0U3FJWnNlYVFxdlZIcWEySmg3ampGR1FiNGxGZXlGVFF5cEdzS0UyWGhnT2h6eHRBSzBGdWNIMU9IMkVfNWs3UGIxdGdPdHR4VlB4QmdEams",
+      "summary": "『事例を通じたハラスメントの理解と予防策・事後対応の留意点』【半日】(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-28T01:58:30.908Z",
+      "isGuideline": false
+    },
+    {
       "id": "rosei:CBMiW0FVX3lxTFA5ZzI2cVZFQk1fa3dyTlRrSi1kY2M2eTlhbVZYZkdzS0t2LURlY3JIQU9VcUNxX2wtc1lOc2pnOER2dnBaVXIzb1JJTlFTS1hMNDVVU25JeXBVd0U",
       "source": "rosei_news",
       "title": "【大阪開催】『労働基準法の基礎知識』",
@@ -21753,6 +21767,20 @@
       "isGuideline": false
     },
     {
+      "id": "rosei:CBMia0FVX3lxTFB3SURETUk0dlV2Z0xZVUszRUNjblhKcjlaaDlyVGlFeEFnQkg2MWlnOGJnNU0xaG1XdEhRdFVmS2pEaXlZVFlYY01RbGg5clRRX3NSZ0ZKcy1WS0pHNFE3YkJnNjJJcnZ5Wk8w",
+      "source": "rosei_news",
+      "title": "令和2年 改正労働基準法の 概要と実務における留意点",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB3SURETUk0dlV2Z0xZVUszRUNjblhKcjlaaDlyVGlFeEFnQkg2MWlnOGJnNU0xaG1XdEhRdFVmS2pEaXlZVFlYY01RbGg5clRRX3NSZ0ZKcy1WS0pHNFE3YkJnNjJJcnZ5Wk8w?oc=5",
+      "publishedAt": "2022-10-25T21:36:12.000Z",
+      "category": "労政時報",
+      "fetchedAt": "2026-12-28T01:58:25.808Z",
+      "relevanceChecked": true,
+      "storyId": "rosei:CBMia0FVX3lxTFB3SURETUk0dlV2Z0xZVUszRUNjblhKcjlaaDlyVGlFeEFnQkg2MWlnOGJnNU0xaG1XdEhRdFVmS2pEaXlZVFlYY01RbGg5clRRX3NSZ0ZKcy1WS0pHNFE3YkJnNjJJcnZ5Wk8w",
+      "summary": "令和2年 改正労働基準法の 概要と実務における留意点(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-28T01:58:30.660Z",
+      "isGuideline": false
+    },
+    {
       "id": "rosei:CBMia0FVX3lxTE5xRmVTTElxTktRV09URWVKSjF1VklPQng1Y2h0SmJEWC00b0VWczRVemE1ZlZJenJUVjREZFJ4VlYyZEs2NFpPLXFiZ1pjcklONUg3R24yNEVvLThGTHIyT19BaEJDdmRtUS0w",
       "source": "rosei_news",
       "title": "雇用調整助成金における 新型コロナウイルス感染症の 特例措置",
@@ -22100,6 +22128,20 @@
       "storyId": "rosei:CBMiWkFVX3lxTFA3RXg3QnF3MV9SS3ZnTjlQOEJTUEhZRkhVVU9TdXZNWTE5LVJ2UkVldUlaNWhlX1dTSkFaNkV6RDdHOThXNVhyclN1eG4yTThOcnE5ZGpvRG8xdw",
       "summary": "パワハラ・セクハラ等のハラスメントについて、行為者本人に自覚がないケースを防止するため、チェックリスト等の具体的ツールを活用した予防策と対応実務の手法が紹介されています。人事担当者は自己点検可能なチェックリストの導入を検討すべきでしょう。",
       "summarizedAt": "2026-10-12T01:05:35.795Z",
+      "isGuideline": false
+    },
+    {
+      "id": "rosei:CBMirwFBVV95cUxOTzRFdEVkY0FqZWxVcVJrc2pRYXhwSjgzUVE3dFZITHhQUFBiX3VBRmN0Zm9weXA4UUc0alhlM0pkbEtzVVcwUW9xQTVuTUdqZExyckdOVTROT21UT0pOYVpJRVJ2UFdRYVF4LUZqclRUQTlja0NFMl9vbDZmM1AxQWo0MnpJUlljQ2xMTFlROWpRWnJrYjdsLTFOT3A3RVVEMURwQ0h1UVN0WUNkYkcw",
+      "source": "rosei_news",
+      "title": "育児休業等終了時報酬月額変更届",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTzRFdEVkY0FqZWxVcVJrc2pRYXhwSjgzUVE3dFZITHhQUFBiX3VBRmN0Zm9weXA4UUc0alhlM0pkbEtzVVcwUW9xQTVuTUdqZExyckdOVTROT21UT0pOYVpJRVJ2UFdRYVF4LUZqclRUQTlja0NFMl9vbDZmM1AxQWo0MnpJUlljQ2xMTFlROWpRWnJrYjdsLTFOT3A3RVVEMURwQ0h1UVN0WUNkYkcw?oc=5",
+      "publishedAt": "2022-06-01T04:06:46.000Z",
+      "category": "労政時報",
+      "fetchedAt": "2026-12-28T01:58:25.808Z",
+      "relevanceChecked": true,
+      "storyId": "rosei:CBMirwFBVV95cUxOTzRFdEVkY0FqZWxVcVJrc2pRYXhwSjgzUVE3dFZITHhQUFBiX3VBRmN0Zm9weXA4UUc0alhlM0pkbEtzVVcwUW9xQTVuTUdqZExyckdOVTROT21UT0pOYVpJRVJ2UFdRYVF4LUZqclRUQTlja0NFMl9vbDZmM1AxQWo0MnpJUlljQ2xMTFlROWpRWnJrYjdsLTFOT3A3RVVEMURwQ0h1UVN0WUNkYkcw",
+      "summary": "育児休業等終了時報酬月額変更届(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-28T01:58:30.774Z",
       "isGuideline": false
     },
     {
