@@ -1,6 +1,90 @@
 {
-  "updatedAt": "2026-12-28T01:58:34.579Z",
+  "updatedAt": "2026-12-29T04:09:21.038Z",
   "items": [
+    {
+      "id": "egov:331CO0000000248:20270401",
+      "source": "egov_law_update",
+      "title": "労働保険審査官及び労働保険審査会法施行令 — 労働者災害補償保険法等の一部を改正する法律の施行に伴う関係政令の整備に関する政令(施行日: 20270401)",
+      "url": "https://elaws.e-gov.go.jp/document?lawid=331CO0000000248_20270401_508CO0000000376",
+      "publishedAt": "2026-12-29T04:09:04.883Z",
+      "category": "法令改正 (政令)",
+      "fetchedAt": "2026-12-29T04:09:03.789Z",
+      "storyId": "egov:331CO0000000248:20270401",
+      "summary": "労働保険審査官及び労働保険審査会法施行令 — 労働者災害補償保険法等の一部を改正する法律の施行に伴う関係政令の整備に関する政令(施行日: 20270401)",
+      "summarizedAt": "2026-12-29T04:09:09.658Z",
+      "stage": "施行",
+      "isGuideline": false
+    },
+    {
+      "id": "egov:352CO0000000033:20270401",
+      "source": "egov_law_update",
+      "title": "労働者災害補償保険法施行令 — 労働者災害補償保険法等の一部を改正する法律の施行に伴う関係政令の整備に関する政令(施行日: 20270401)",
+      "url": "https://elaws.e-gov.go.jp/document?lawid=352CO0000000033_20270401_508CO0000000376",
+      "publishedAt": "2026-12-29T04:09:04.883Z",
+      "category": "法令改正 (政令)",
+      "fetchedAt": "2026-12-29T04:09:03.789Z",
+      "storyId": "egov:352CO0000000033:20270401",
+      "summary": "労働者災害補償保険法施行令 — 労働者災害補償保険法等の一部を改正する法律の施行に伴う関係政令の整備に関する政令(施行日: 20270401)",
+      "summarizedAt": "2026-12-29T04:09:09.747Z",
+      "stage": "施行",
+      "isGuideline": false
+    },
+    {
+      "id": "egov:406CO0000000005:20270401",
+      "source": "egov_law_update",
+      "title": "労働基準法施行令 — 労働者災害補償保険法等の一部を改正する法律の施行に伴う関係政令の整備に関する政令(施行日: 20270401)",
+      "url": "https://elaws.e-gov.go.jp/document?lawid=406CO0000000005_20270401_508CO0000000376",
+      "publishedAt": "2026-12-29T04:09:04.883Z",
+      "category": "法令改正 (政令)",
+      "fetchedAt": "2026-12-29T04:09:03.789Z",
+      "storyId": "egov:406CO0000000005:20270401",
+      "summary": "労働基準法施行令 — 労働者災害補償保険法等の一部を改正する法律の施行に伴う関係政令の整備に関する政令(施行日: 20270401)",
+      "summarizedAt": "2026-12-29T04:09:09.836Z",
+      "stage": "施行",
+      "isGuideline": false
+    },
+    {
+      "id": "egov:347CO0000000156:20310401",
+      "source": "egov_law_update",
+      "title": "沖縄の復帰に伴う労働省関係法令の適用の特別措置等に関する政令 — 労働者災害補償保険法等の一部を改正する法律の一部の施行に伴う関係政令の整理に関する政令(施行日: 20310401)",
+      "url": "https://elaws.e-gov.go.jp/document?lawid=347CO0000000156_20310401_508CO0000000380",
+      "publishedAt": "2026-12-29T04:09:04.883Z",
+      "category": "法令改正 (政令)",
+      "fetchedAt": "2026-12-29T04:09:03.789Z",
+      "storyId": "egov:347CO0000000156:20310401",
+      "summary": "沖縄の復帰に伴う労働省関係法令の適用の特別措置等に関する政令 — 労働者災害補償保険法等の一部を改正する法律の一部の施行に伴う関係政令の整理に関する政令(施行日: 20310401)",
+      "summarizedAt": "2026-12-29T04:09:09.935Z",
+      "stage": "施行",
+      "isGuideline": false
+    },
+    {
+      "id": "nikkei:CBMibEFVX3lxTE9pNWMzdlR0emRPMEFlbUVwZU9GU1FrdWFsY0JMNHpPSDlGUDNUc2pGZzRmZk5DTXZjanJvNkVnWkNNbmd3NW9qRmVlVU94dDhISzBKdmxWYVpnS3docTRFVVVPSHVmbHhRcW5sbQ",
+      "source": "nikkei_news",
+      "title": "外国人材、長く働ける環境整備 技能実習から定着へ支援",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9pNWMzdlR0emRPMEFlbUVwZU9GU1FrdWFsY0JMNHpPSDlGUDNUc2pGZzRmZk5DTXZjanJvNkVnWkNNbmd3NW9qRmVlVU94dDhISzBKdmxWYVpnS3docTRFVVVPSHVmbHhRcW5sbQ?oc=5",
+      "publishedAt": "2026-12-28T20:00:00.000Z",
+      "category": "日経新聞",
+      "fetchedAt": "2026-12-29T04:09:03.790Z",
+      "relevanceChecked": true,
+      "storyId": "nikkei:CBMibEFVX3lxTE9pNWMzdlR0emRPMEFlbUVwZU9GU1FrdWFsY0JMNHpPSDlGUDNUc2pGZzRmZk5DTXZjanJvNkVnWkNNbmd3NW9qRmVlVU94dDhISzBKdmxWYVpnS3docTRFVVVPSHVmbHhRcW5sbQ",
+      "summary": "外国人材、長く働ける環境整備 技能実習から定着へ支援(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-29T04:09:10.210Z",
+      "isGuideline": false
+    },
+    {
+      "id": "nikkei:CBMibEFVX3lxTE1keHVGRkZWUVNHS2R4b215a0FfNTdUZm9RNzdfZVNqLVoyNlBYelV2Z0FDS0xtMDlhdS1MNU5HbVhrMElWUWl0VzB0MGNYVC1fS3RMOVprNFBjYXRpaUFLMkVHMG45bGp4RVlraA",
+      "source": "nikkei_news",
+      "title": "中国配車サービス株に規制の波 揺らぐ雇用の安全弁、経済の矛盾映す",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1keHVGRkZWUVNHS2R4b215a0FfNTdUZm9RNzdfZVNqLVoyNlBYelV2Z0FDS0xtMDlhdS1MNU5HbVhrMElWUWl0VzB0MGNYVC1fS3RMOVprNFBjYXRpaUFLMkVHMG45bGp4RVlraA?oc=5",
+      "publishedAt": "2026-12-28T19:30:00.000Z",
+      "category": "日経新聞",
+      "fetchedAt": "2026-12-29T04:09:03.790Z",
+      "relevanceChecked": true,
+      "storyId": "nikkei:CBMibEFVX3lxTE1keHVGRkZWUVNHS2R4b215a0FfNTdUZm9RNzdfZVNqLVoyNlBYelV2Z0FDS0xtMDlhdS1MNU5HbVhrMElWUWl0VzB0MGNYVC1fS3RMOVprNFBjYXRpaUFLMkVHMG45bGp4RVlraA",
+      "summary": "中国配車サービス株に規制の波 揺らぐ雇用の安全弁、経済の矛盾映す(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-29T04:09:10.021Z",
+      "isGuideline": false
+    },
     {
       "id": "nikkei:CBMibEFVX3lxTFAzREJTRGd0a3piUGVJYzN1VGw5MnY1WFIzcllTaE52YUs5N2x2S2JiUFplTEdDNlg5MEc0Skw3SkZ6LVZqRFlCcHhZcFpFU3dCaGM3T3pETnFPRjRfNzg1d1h4Z0VldGYtbVJFaQ",
       "source": "nikkei_news",
@@ -18220,6 +18304,20 @@
       "relevanceChecked": true
     },
     {
+      "id": "rosei:CBMiVEFVX3lxTE5ETmJiTGdFLXB4VmhlZ2RNekRmaFlEN0JQU1V0Zk9wMmFaLXI5SzFlWDZRRThhQS11b09kcHRxTDVBX2RtamhBaUhIb2hFQXo5V0tNRQ",
+      "source": "rosei_news",
+      "title": "賃上げ実質１％で経済成長 財政健全化目標は後退 政府の骨太方針案",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5ETmJiTGdFLXB4VmhlZ2RNekRmaFlEN0JQU1V0Zk9wMmFaLXI5SzFlWDZRRThhQS11b09kcHRxTDVBX2RtamhBaUhIb2hFQXo5V0tNRQ?oc=5",
+      "publishedAt": "2025-06-06T07:00:00.000Z",
+      "category": "労政時報",
+      "fetchedAt": "2026-12-29T04:09:03.791Z",
+      "relevanceChecked": true,
+      "storyId": "rosei:CBMiVEFVX3lxTE5ETmJiTGdFLXB4VmhlZ2RNekRmaFlEN0JQU1V0Zk9wMmFaLXI5SzFlWDZRRThhQS11b09kcHRxTDVBX2RtamhBaUhIb2hFQXo5V0tNRQ",
+      "summary": "賃上げ実質１％で経済成長 財政健全化目標は後退 政府の骨太方針案(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-29T04:09:10.854Z",
+      "isGuideline": false
+    },
+    {
       "id": "rosei:CBMiVEFVX3lxTE1VTTE3N2R2TV9jWmhDN0pMbXRaRm82bE9YUUY2MlNYeUpkdk9ZM2tnWFRkT2FfZktjdHNYN0JfZkhCZEpyb1Y5dUVFenc2cWN3T0RoQw",
       "source": "rosei_news",
       "title": "４月実質賃金１・８％減 マイナス４カ月連続 春闘反映、給与はアップ",
@@ -19045,6 +19143,20 @@
       "storyId": "rosei:CBMiVEFVX3lxTE42d2NXWG1ScEp0Vm1mUG85dEZkemp0bzFONHhxNWdOcm9iVWpkMjN3VldjNGRLaG1qQmNZdVNuR3doWVhWXzFQbXFLNm1YUG45elVjOQ",
       "summary": "2024年度における部長・課長・係長・一般社員のホワイトカラー職種別の賃金実態調査結果が公表されました。自社の賃金水準を役職別・職種別に見直す際のベンチマーク資料として活用できます。",
       "summarizedAt": "2026-09-30T01:10:36.753Z",
+      "isGuideline": false
+    },
+    {
+      "id": "nikkei:CBMibEFVX3lxTE5zYWNVZnQwR3lWd1VycWFHekN6OGpqX0djN21kNXlGOE1CV3lORU9PeE1iRFZiTmJ5NDU0aV9QdXFVSVE3M0tnaGNFNG1Sbm01a3h5QklJXzRUWHRKdTM1OVUtMEJSOWVDdV9JMQ",
+      "source": "nikkei_news",
+      "title": "木工CNCで「セルフ住宅再建」、デジタルで人手不足に対抗",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5zYWNVZnQwR3lWd1VycWFHekN6OGpqX0djN21kNXlGOE1CV3lORU9PeE1iRFZiTmJ5NDU0aV9QdXFVSVE3M0tnaGNFNG1Sbm01a3h5QklJXzRUWHRKdTM1OVUtMEJSOWVDdV9JMQ?oc=5",
+      "publishedAt": "2025-01-09T08:00:00.000Z",
+      "category": "日経新聞",
+      "fetchedAt": "2026-12-29T04:09:03.790Z",
+      "relevanceChecked": true,
+      "storyId": "nikkei:CBMibEFVX3lxTE5zYWNVZnQwR3lWd1VycWFHekN6OGpqX0djN21kNXlGOE1CV3lORU9PeE1iRFZiTmJ5NDU0aV9QdXFVSVE3M0tnaGNFNG1Sbm01a3h5QklJXzRUWHRKdTM1OVUtMEJSOWVDdV9JMQ",
+      "summary": "木工CNCで「セルフ住宅再建」、デジタルで人手不足に対抗(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-29T04:09:10.672Z",
       "isGuideline": false
     },
     {
@@ -20927,6 +21039,20 @@
       "isGuideline": false
     },
     {
+      "id": "nikkei:CBMijwFBVV95cUxNUV84VTJPLWF6Z0VWdW9BZHZrN3BGRU5wWHZuSDhVOEdoajVIckdjVnE4bGVqWHlHMmdUT0hDNW4ya3NFdkVySHNFaGJtZklhejV2SHkzNGl0eDNUeDMydXNFWlU5SlNMR3JmWWZHRTMtU1hZV2ZObG5maC1Ja0JHeG5LSTFpMjlpT1B5UDU3MA",
+      "source": "nikkei_news",
+      "title": "再雇用者のモチベーション、「高まらない」が65％超（3ページ目）",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUV84VTJPLWF6Z0VWdW9BZHZrN3BGRU5wWHZuSDhVOEdoajVIckdjVnE4bGVqWHlHMmdUT0hDNW4ya3NFdkVySHNFaGJtZklhejV2SHkzNGl0eDNUeDMydXNFWlU5SlNMR3JmWWZHRTMtU1hZV2ZObG5maC1Ja0JHeG5LSTFpMjlpT1B5UDU3MA?oc=5",
+      "publishedAt": "2023-11-07T08:00:00.000Z",
+      "category": "日経新聞",
+      "fetchedAt": "2026-12-29T04:09:03.790Z",
+      "relevanceChecked": true,
+      "storyId": "nikkei:CBMijwFBVV95cUxNUV84VTJPLWF6Z0VWdW9BZHZrN3BGRU5wWHZuSDhVOEdoajVIckdjVnE4bGVqWHlHMmdUT0hDNW4ya3NFdkVySHNFaGJtZklhejV2SHkzNGl0eDNUeDMydXNFWlU5SlNMR3JmWWZHRTMtU1hZV2ZObG5maC1Ja0JHeG5LSTFpMjlpT1B5UDU3MA",
+      "summary": "再雇用者のモチベーション、「高まらない」が65％超（3ページ目）(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-29T04:09:10.117Z",
+      "isGuideline": false
+    },
+    {
       "id": "nikkei:CBMiWkFVX3lxTE5Eb1NvUnNNV0JxTmpBS0doV3U0dGxDRDJrUmNBdWxMQ0RXdC1BWGJtaEhic2c2VFc1YlVYbWRUOWdFVlVRaE1Ha1lZN2RWMjB4QnhRMHpGLU01UQ",
       "source": "nikkei_news",
       "title": "賃上げ・春闘2026 企業や業界の最新動向",
@@ -21317,6 +21443,20 @@
       "isGuideline": false,
       "storyId": "rosei:CBMiVEFVX3lxTE5SSjZFNVVvYXk2NUU0SUo1MmVaMlgwR2hOeGV6dnJVQzRFXzRGY0tUWjFiTkdJS29aRlcyVUhpLTRKZE9ORFprQnJBZkV2NEVLT3VBOQ",
       "relevanceChecked": true
+    },
+    {
+      "id": "nikkei:CBMibEFVX3lxTE9YX1R6OTZNc0RFdE54SjNlTVhHdDBpdXpsd240aEpzWjRpSXo0SGRYMlFoV0JONEJhTzRIRUdvcVhNQ3pKQ29zMndvNHc3czFvV3dDUVRaVkdTamJfV0MtNnhFUEZWY2YwSFA4Zw",
+      "source": "nikkei_news",
+      "title": "「ぼる塾に私は不要？」育休中に自分で自分を苦しめた",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9YX1R6OTZNc0RFdE54SjNlTVhHdDBpdXpsd240aEpzWjRpSXo0SGRYMlFoV0JONEJhTzRIRUdvcVhNQ3pKQ29zMndvNHc3czFvV3dDUVRaVkdTamJfV0MtNnhFUEZWY2YwSFA4Zw?oc=5",
+      "publishedAt": "2023-05-19T07:00:00.000Z",
+      "category": "日経新聞",
+      "fetchedAt": "2026-12-29T04:09:03.790Z",
+      "relevanceChecked": true,
+      "storyId": "nikkei:CBMibEFVX3lxTE9YX1R6OTZNc0RFdE54SjNlTVhHdDBpdXpsd240aEpzWjRpSXo0SGRYMlFoV0JONEJhTzRIRUdvcVhNQ3pKQ29zMndvNHc3czFvV3dDUVRaVkdTamJfV0MtNnhFUEZWY2YwSFA4Zw",
+      "summary": "「ぼる塾に私は不要？」育休中に自分で自分を苦しめた(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-29T04:09:10.583Z",
+      "isGuideline": false
     },
     {
       "id": "nikkei:CBMiaEFVX3lxTE1qeEFad1otcHdqYXVBWkdLZy1LN2o1UEhQNFhEUkllQzI5WVBPdmhoUTUxV3ZuY0htbzNEbU03SDEtd2ZWMXpNdWhWVHBRbTdqRUpFY2FLaVBwVFAtNzB6V19iWjRidk5k",
@@ -23533,6 +23673,20 @@
       "isGuideline": false
     },
     {
+      "id": "nikkei:CBMibEFVX3lxTE9vVnNsUWJqckcwSms5Q19CQU85bmJZby1aN0ltSklfZ3I5MUozWmtOLWhtSWlkQmRZODR5M2h2djl2NzAteFBnSTJZNV9zNTR2UFczZnA1QW0tU29rWWZQalctT2JzQ3p3ckRjXw",
+      "source": "nikkei_news",
+      "title": "IT企業への「発注ハラスメント」が炎上案件を生む（2ページ目）",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9vVnNsUWJqckcwSms5Q19CQU85bmJZby1aN0ltSklfZ3I5MUozWmtOLWhtSWlkQmRZODR5M2h2djl2NzAteFBnSTJZNV9zNTR2UFczZnA1QW0tU29rWWZQalctT2JzQ3p3ckRjXw?oc=5",
+      "publishedAt": "2019-10-01T07:00:00.000Z",
+      "category": "日経新聞",
+      "fetchedAt": "2026-12-29T04:09:03.790Z",
+      "relevanceChecked": true,
+      "storyId": "nikkei:CBMibEFVX3lxTE9vVnNsUWJqckcwSms5Q19CQU85bmJZby1aN0ltSklfZ3I5MUozWmtOLWhtSWlkQmRZODR5M2h2djl2NzAteFBnSTJZNV9zNTR2UFczZnA1QW0tU29rWWZQalctT2JzQ3p3ckRjXw",
+      "summary": "IT企業への「発注ハラスメント」が炎上案件を生む（2ページ目）(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-29T04:09:10.394Z",
+      "isGuideline": false
+    },
+    {
       "id": "nikkei:CBMiZkFVX3lxTE00RVdoZUlIdlctU3k1ZGV5OUZvV252NUl3SlQ3MTJubmVLemZDRlpCcGdCSVN3Y18tNl9XOHItVzZxXzVYaks4WVhzQmpWYy1JRUFlLUR5b0s2YnFpODBpWFlUMXA0UQ",
       "source": "nikkei_news",
       "title": "「2000人退職」人手不足でもトヨタが大増産した謎の6年間",
@@ -23939,6 +24093,20 @@
       "relevanceChecked": true
     },
     {
+      "id": "nikkei:CBMicEFVX3lxTE43RzRTLXItYU9JdTkzT0xHdUhzVksyaVBKNXBqbGJ0bDlvSzhGeGJYb3UtZjBYRnBiNlNlU2l5bml4ZFZzWS1kWjZDRFQydllyX0VwblJqcnFaTTd5UUhHNncyTk1QQVlPLTVteHh1cS0",
+      "source": "nikkei_news",
+      "title": "「AIによる省力化」でも補えない人手不足を解決する方法",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE43RzRTLXItYU9JdTkzT0xHdUhzVksyaVBKNXBqbGJ0bDlvSzhGeGJYb3UtZjBYRnBiNlNlU2l5bml4ZFZzWS1kWjZDRFQydllyX0VwblJqcnFaTTd5UUhHNncyTk1QQVlPLTVteHh1cS0?oc=5",
+      "publishedAt": "2018-08-02T07:00:00.000Z",
+      "category": "日経新聞",
+      "fetchedAt": "2026-12-29T04:09:03.790Z",
+      "relevanceChecked": true,
+      "storyId": "nikkei:CBMicEFVX3lxTE43RzRTLXItYU9JdTkzT0xHdUhzVksyaVBKNXBqbGJ0bDlvSzhGeGJYb3UtZjBYRnBiNlNlU2l5bml4ZFZzWS1kWjZDRFQydllyX0VwblJqcnFaTTd5UUhHNncyTk1QQVlPLTVteHh1cS0",
+      "summary": "「AIによる省力化」でも補えない人手不足を解決する方法(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-29T04:09:10.763Z",
+      "isGuideline": false
+    },
+    {
       "id": "nikkei:CBMibEFVX3lxTE84NUt5NnNyM1FNYzlGS2VpYS1TbktCVVl1SDkzOGUxZHdGeDdUM2pQWWxRcnVEbTJVQlRaSDBNMk1zajVWZnlUaGozT3lfZnlhVm9Ldzlsa1pNbmE0SmItN0ZIRHpsSlRTN05DaQ",
       "source": "nikkei_news",
       "title": "育休復帰初日のマタハラ被害、上司の策略にはまり退職へ",
@@ -23964,6 +24132,20 @@
       "summary": "職場でハラスメントが発生する原因とその対処方法について解説した記事です。人事労務担当者は、ハラスメントの発生メカニズムを理解し、適切な予防策と対応手順を確認することが求められます。",
       "summarizedAt": "2026-09-04T22:15:14.240Z",
       "storyId": "rosei:CBMiVEFVX3lxTFA1OU01bmQ3c3V3ay11ZHZiSkxlcm9RLTZUUldLaGhkdkNqalo5bUxXbEpyZWxmcVB0ckpfT0tNSjlTU3ZvNEFUbVplbkM0Zk1NTHlJSg",
+      "isGuideline": false
+    },
+    {
+      "id": "nikkei:CBMickFVX3lxTE9WWUgtcWdDRnhBMktrREJNU3VJRjhZTzBqbTVIMFE5TUduc3c3RDhCcW80NmZKdklySDBqaHVjSXZwYjk2WWdLejlTemUtVHdJak1WelBJLUtDMjd6c2ZxdGhsMEtMci1oVWdwX2xGRUhBdw",
+      "source": "nikkei_news",
+      "title": "筋肉を搭載した力自慢ロボ、建設現場の人手不足解消へ",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9WWUgtcWdDRnhBMktrREJNU3VJRjhZTzBqbTVIMFE5TUduc3c3RDhCcW80NmZKdklySDBqaHVjSXZwYjk2WWdLejlTemUtVHdJak1WelBJLUtDMjd6c2ZxdGhsMEtMci1oVWdwX2xGRUhBdw?oc=5",
+      "publishedAt": "2018-07-04T07:00:00.000Z",
+      "category": "日経新聞",
+      "fetchedAt": "2026-12-29T04:09:03.790Z",
+      "relevanceChecked": true,
+      "storyId": "nikkei:CBMickFVX3lxTE9WWUgtcWdDRnhBMktrREJNU3VJRjhZTzBqbTVIMFE5TUduc3c3RDhCcW80NmZKdklySDBqaHVjSXZwYjk2WWdLejlTemUtVHdJak1WelBJLUtDMjd6c2ZxdGhsMEtMci1oVWdwX2xGRUhBdw",
+      "summary": "筋肉を搭載した力自慢ロボ、建設現場の人手不足解消へ(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-29T04:09:10.303Z",
       "isGuideline": false
     },
     {
@@ -24090,6 +24272,20 @@
       "storyId": "nikkei:CBMibEFVX3lxTE1ETU5sdXYwNFN2b3ktemwyWktZZUVQU1NFNm00V3FZVERUbWpmLWtUWWdPbDRwRHMtSWFZZ1V3VmNoUE1GWVNMcUZpck05LU9BNU9kMHhJMDI4Tk80SUkzT2VuMjZVNUxFTTJIRQ",
       "summary": "【要約】\n働き方改革において残業時間の上限規制のみでは不十分との指摘があり、人事労務担当者は上限規制の遵守に加えて、業務効率化や労働環境の総合的な改善など、より包括的な施策の検討が求められる。\n\n(99字)",
       "summarizedAt": "2026-09-23T00:09:31.481Z",
+      "isGuideline": false
+    },
+    {
+      "id": "nikkei:CBMibkFVX3lxTE82U0g3ZE9kbGd5SklKYjM1QzNMZjM5UWR5WFBoaVNWa0wwM2t2S1o3NHNjeEQ0QTBlbEh5SHpOaVNsTEhMVW9INkd2bnBXeXhTWTRUVDRVSmloZTJTei1XMVYtYjAzelVrZjhva1ZR",
+      "source": "nikkei_news",
+      "title": "有休取得妨げる「アリバイ労働」と「戦後特例」",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE82U0g3ZE9kbGd5SklKYjM1QzNMZjM5UWR5WFBoaVNWa0wwM2t2S1o3NHNjeEQ0QTBlbEh5SHpOaVNsTEhMVW9INkd2bnBXeXhTWTRUVDRVSmloZTJTei1XMVYtYjAzelVrZjhva1ZR?oc=5",
+      "publishedAt": "2017-02-07T08:00:00.000Z",
+      "category": "日経新聞",
+      "fetchedAt": "2026-12-29T04:09:03.790Z",
+      "relevanceChecked": true,
+      "storyId": "nikkei:CBMibkFVX3lxTE82U0g3ZE9kbGd5SklKYjM1QzNMZjM5UWR5WFBoaVNWa0wwM2t2S1o3NHNjeEQ0QTBlbEh5SHpOaVNsTEhMVW9INkd2bnBXeXhTWTRUVDRVSmloZTJTei1XMVYtYjAzelVrZjhva1ZR",
+      "summary": "有休取得妨げる「アリバイ労働」と「戦後特例」(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-29T04:09:10.488Z",
       "isGuideline": false
     },
     {
