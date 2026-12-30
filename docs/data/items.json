@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T04:09:21.038Z",
+  "updatedAt": "2026-12-30T02:31:42.537Z",
   "items": [
     {
       "id": "egov:331CO0000000248:20270401",
@@ -5875,6 +5875,20 @@
       "storyId": "rosei:CBMiTkFVX3lxTE9BZ1YzTUJoc0VfTllUNlI2Nkk3dmtSLUNUQ0R5RGhKV2tSWlBrSzZuZ3cyOGdJbWxKWk9PcHRGYW90MXRvSDFpLVFmX2tiQQ",
       "summary": "2027年版 賃金決定のための物価と生計費資料(詳細は元記事を参照)",
       "summarizedAt": "2026-12-01T10:29:16.349Z",
+      "isGuideline": false
+    },
+    {
+      "id": "rosei:CBMiW0FVX3lxTFBhNEgwcDBCT2E5d1BkYXNoTFZrdXlEVFZLUllyd0xMaE0yQmRGX3o2bFVxOFpIM0VtWk5KcjZxejEtVW83U0pEb19uYkI1QlBkM0U0RlNNakZkdzQ",
+      "source": "rosei_news",
+      "title": "『カスタマーハラスメント対策と企業対応』【半日】",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBhNEgwcDBCT2E5d1BkYXNoTFZrdXlEVFZLUllyd0xMaE0yQmRGX3o2bFVxOFpIM0VtWk5KcjZxejEtVW83U0pEb19uYkI1QlBkM0U0RlNNakZkdzQ?oc=5",
+      "publishedAt": "2026-11-02T07:07:11.000Z",
+      "category": "労政時報",
+      "fetchedAt": "2026-12-30T02:31:27.780Z",
+      "relevanceChecked": true,
+      "storyId": "rosei:CBMiW0FVX3lxTFBhNEgwcDBCT2E5d1BkYXNoTFZrdXlEVFZLUllyd0xMaE0yQmRGX3o2bFVxOFpIM0VtWk5KcjZxejEtVW83U0pEb19uYkI1QlBkM0U0RlNNakZkdzQ",
+      "summary": "『カスタマーハラスメント対策と企業対応』【半日】(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-30T02:31:33.401Z",
       "isGuideline": false
     },
     {
@@ -18233,6 +18247,20 @@
       "relevanceChecked": true
     },
     {
+      "id": "rosei:CBMiW0FVX3lxTE1hSzc4VVZLUWJzY3h2MDBHV1ZDbDMtREEyMkdCNDJOUzdnRjl2N3pHTi12SDI5QlF6RVY4MzZrWmpxTExXVERiODNHMnExNV92d3dfMHRURUIzMTQ",
+      "source": "rosei_news",
+      "title": "『ハラスメントにならない指導法』",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1hSzc4VVZLUWJzY3h2MDBHV1ZDbDMtREEyMkdCNDJOUzdnRjl2N3pHTi12SDI5QlF6RVY4MzZrWmpxTExXVERiODNHMnExNV92d3dfMHRURUIzMTQ?oc=5",
+      "publishedAt": "2025-07-11T06:56:53.000Z",
+      "category": "労政時報",
+      "fetchedAt": "2026-12-30T02:31:27.780Z",
+      "relevanceChecked": true,
+      "storyId": "rosei:CBMiW0FVX3lxTE1hSzc4VVZLUWJzY3h2MDBHV1ZDbDMtREEyMkdCNDJOUzdnRjl2N3pHTi12SDI5QlF6RVY4MzZrWmpxTExXVERiODNHMnExNV92d3dfMHRURUIzMTQ",
+      "summary": "『ハラスメントにならない指導法』(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-30T02:31:33.493Z",
+      "isGuideline": false
+    },
+    {
       "id": "nikkei:CBMib0FVX3lxTE1iVHpQQTZhOHdDM19Zank2Rm1lQnRwWmtWZHl6NExEbVNMQXlVcy0xbmFvYk9YUE5nUUR2dUducEpuaUVZODBnc0xwWF9rb1NmTHJpOHFzWnE3dUszNlVGTXhnR2hLXzNtZFE2TlZUZw",
       "source": "nikkei_news",
       "title": "ゲーム活用のeスポーツ研修 重要性増す障害者雇用の理解深める",
@@ -19073,6 +19101,20 @@
       "storyId": "rosei:CBMiVEFVX3lxTE9Eb2FocVB5bjdRVUF1Ul9MY2xMQVlQRTJRUTN1aGRhQ2VzVjhQOVZ3NU5oa290OEo2ZHJnNnVsbDBMTkx4WFlVUFFZVVplWE42RElrYQ",
       "summary": "2023年度の賃上げ促進税制において、減税規模が前年度比4割増の7千億円超と過去最大となりました。企業は税制優遇を活用した賃上げ実施が期待される一方、今後は実際の賃上げ効果の検証が重要課題となります。",
       "summarizedAt": "2026-10-29T01:39:41.450Z",
+      "isGuideline": false
+    },
+    {
+      "id": "rosei:CBMiW0FVX3lxTFBxc3gtTkZYbTN2a2pRekd2SnlIbVRVcXY4UEUwMVhRN1c2bHZZajNDNjBGeUh4R3U3aWN2S3JyMW5zeXNEYnROQ1RFcFFjQXRwSWJPbXN3dV90cms",
+      "source": "rosei_news",
+      "title": "『企業のハラスメント防止と相談・調査対応の実務ポイント』",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBxc3gtTkZYbTN2a2pRekd2SnlIbVRVcXY4UEUwMVhRN1c2bHZZajNDNjBGeUh4R3U3aWN2S3JyMW5zeXNEYnROQ1RFcFFjQXRwSWJPbXN3dV90cms?oc=5",
+      "publishedAt": "2025-01-24T11:59:40.000Z",
+      "category": "労政時報",
+      "fetchedAt": "2026-12-30T02:31:27.780Z",
+      "relevanceChecked": true,
+      "storyId": "rosei:CBMiW0FVX3lxTFBxc3gtTkZYbTN2a2pRekd2SnlIbVRVcXY4UEUwMVhRN1c2bHZZajNDNjBGeUh4R3U3aWN2S3JyMW5zeXNEYnROQ1RFcFFjQXRwSWJPbXN3dV90cms",
+      "summary": "『企業のハラスメント防止と相談・調査対応の実務ポイント』(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-30T02:31:33.303Z",
       "isGuideline": false
     },
     {
