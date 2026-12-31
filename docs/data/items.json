@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-30T02:31:42.537Z",
+  "updatedAt": "2026-12-31T02:18:42.266Z",
   "items": [
+    {
+      "id": "nikkei:CBMiYkFVX3lxTE1YSVF1WkRzNkVNYlhIODJrMHJIcTBSVXMwOG1zcjhQRk8wV2dqMk9STVo5Um5uSjdnS2RlZ1pWZkFEdUF4WFlZWmxZN3hiX3c4Nk9zM1RWeGFOR0ZPMnBfVzB3",
+      "source": "nikkei_news",
+      "title": "【東京】マーケティング営業/動画軸の広告／プロジェクト推進/年収450万～/働き方◎フレックス有！",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1YSVF1WkRzNkVNYlhIODJrMHJIcTBSVXMwOG1zcjhQRk8wV2dqMk9STVo5Um5uSjdnS2RlZ1pWZkFEdUF4WFlZWmxZN3hiX3c4Nk9zM1RWeGFOR0ZPMnBfVzB3?oc=5",
+      "publishedAt": "2026-12-31T02:03:42.000Z",
+      "category": "日経新聞",
+      "fetchedAt": "2026-12-31T02:18:28.244Z",
+      "relevanceChecked": true,
+      "storyId": "nikkei:CBMiYkFVX3lxTE1YSVF1WkRzNkVNYlhIODJrMHJIcTBSVXMwOG1zcjhQRk8wV2dqMk9STVo5Um5uSjdnS2RlZ1pWZkFEdUF4WFlZWmxZN3hiX3c4Nk9zM1RWeGFOR0ZPMnBfVzB3",
+      "summary": "【東京】マーケティング営業/動画軸の広告／プロジェクト推進/年収450万～/働き方◎フレックス有！(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-31T02:18:33.631Z",
+      "isGuideline": false
+    },
     {
       "id": "egov:331CO0000000248:20270401",
       "source": "egov_law_update",
@@ -97,6 +111,20 @@
       "storyId": "nikkei:CBMibEFVX3lxTFAzREJTRGd0a3piUGVJYzN1VGw5MnY1WFIzcllTaE52YUs5N2x2S2JiUFplTEdDNlg5MEc0Skw3SkZ6LVZqRFlCcHhZcFpFU3dCaGM3T3pETnFPRjRfNzg1d1h4Z0VldGYtbVJFaQ",
       "summary": "半導体は63種類もある！工場労働は汗だく！ 駆け出し記者の取材記(詳細は元記事を参照)",
       "summarizedAt": "2026-12-27T01:16:48.230Z",
+      "isGuideline": false
+    },
+    {
+      "id": "nikkei:CBMi2AFBVV95cUxPMjVWNzRNYURfQ0cyMVA3OUx5cEgzb3FkQXNZVmlIVlQxRFp6MTZXNmlzVVBrM3l5RmFfM0hubm40aFdicm5iVDVXYUtaZDl3djRvekxqNGxXdUE2Wjg3aFQ5dlN0LWNuOWk2TEFkQWwtMy13bkplZVlYR0I0Nmh1eDBjOW5qalVTRWxwRTI3aDNWaHg3aHdISXB5LUUzbURjWGI0UDZmT2xBWnhtNlNCdncyQjhkRXJ0WFNEbWtlX2d5Y2FYUFhWZUNvTXBoWUk4RDRVVFhFS0c",
+      "source": "nikkei_news",
+      "title": "官製賃上げ、建設業の実情",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPMjVWNzRNYURfQ0cyMVA3OUx5cEgzb3FkQXNZVmlIVlQxRFp6MTZXNmlzVVBrM3l5RmFfM0hubm40aFdicm5iVDVXYUtaZDl3djRvekxqNGxXdUE2Wjg3aFQ5dlN0LWNuOWk2TEFkQWwtMy13bkplZVlYR0I0Nmh1eDBjOW5qalVTRWxwRTI3aDNWaHg3aHdISXB5LUUzbURjWGI0UDZmT2xBWnhtNlNCdncyQjhkRXJ0WFNEbWtlX2d5Y2FYUFhWZUNvTXBoWUk4RDRVVFhFS0c?oc=5",
+      "publishedAt": "2026-12-26T08:53:16.000Z",
+      "category": "日経新聞",
+      "fetchedAt": "2026-12-31T02:18:28.244Z",
+      "relevanceChecked": true,
+      "storyId": "nikkei:CBMi2AFBVV95cUxPMjVWNzRNYURfQ0cyMVA3OUx5cEgzb3FkQXNZVmlIVlQxRFp6MTZXNmlzVVBrM3l5RmFfM0hubm40aFdicm5iVDVXYUtaZDl3djRvekxqNGxXdUE2Wjg3aFQ5dlN0LWNuOWk2TEFkQWwtMy13bkplZVlYR0I0Nmh1eDBjOW5qalVTRWxwRTI3aDNWaHg3aHdISXB5LUUzbURjWGI0UDZmT2xBWnhtNlNCdncyQjhkRXJ0WFNEbWtlX2d5Y2FYUFhWZUNvTXBoWUk4RDRVVFhFS0c",
+      "summary": "官製賃上げ、建設業の実情(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-31T02:18:33.713Z",
       "isGuideline": false
     },
     {
@@ -18332,6 +18360,20 @@
       "relevanceChecked": true
     },
     {
+      "id": "rosei:CBMiVEFVX3lxTFBzS2cwRFBPSjF3alNLRWtSWGVYX3RBTzlZcXFfRzV2aGVWRDBPWWZZdlYxMEw4c0NDdWtsQVhZcmcxU0tvUWJ1VVhob3FCbTM5TVlQNQ",
+      "source": "rosei_news",
+      "title": "特定（産業別）最低賃金（2024年度）",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBzS2cwRFBPSjF3alNLRWtSWGVYX3RBTzlZcXFfRzV2aGVWRDBPWWZZdlYxMEw4c0NDdWtsQVhZcmcxU0tvUWJ1VVhob3FCbTM5TVlQNQ?oc=5",
+      "publishedAt": "2025-06-13T07:00:00.000Z",
+      "category": "労政時報",
+      "fetchedAt": "2026-12-31T02:18:28.246Z",
+      "relevanceChecked": true,
+      "storyId": "rosei:CBMiVEFVX3lxTFBzS2cwRFBPSjF3alNLRWtSWGVYX3RBTzlZcXFfRzV2aGVWRDBPWWZZdlYxMEw4c0NDdWtsQVhZcmcxU0tvUWJ1VVhob3FCbTM5TVlQNQ",
+      "summary": "特定（産業別）最低賃金（2024年度）(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-31T02:18:33.759Z",
+      "isGuideline": false
+    },
+    {
       "id": "rosei:CBMiVEFVX3lxTE5ETmJiTGdFLXB4VmhlZ2RNekRmaFlEN0JQU1V0Zk9wMmFaLXI5SzFlWDZRRThhQS11b09kcHRxTDVBX2RtamhBaUhIb2hFQXo5V0tNRQ",
       "source": "rosei_news",
       "title": "賃上げ実質１％で経済成長 財政健全化目標は後退 政府の骨太方針案",
@@ -21037,6 +21079,20 @@
       "isGuideline": false,
       "storyId": "rosei:CBMiTkFVX3lxTE95TWEtV1ZTTlMwY3AyNXAxYnVlRjZlOGJseFhDTThGZUktSWRGcnZxVVBjOWVqaGQ2NEhnYlZoM0ZRdDktaXA1YzJIbFRRQQ",
       "relevanceChecked": true
+    },
+    {
+      "id": "nikkei:CBMidEFVX3lxTE13bVZYNGx6bndoSVFHckZ0dzI3VGNoX0Y5R1JnZkFIeXc2RkV3cUx5ZkR2QnJmSW95SmJPT2Z3RUpRbkFULTFVQ3JseWNyZ2h6ZzVfd25NSXJfOWtSZTF2a3gyUndhOHpXdXVxUmsyRlVOQ2Z4",
+      "source": "nikkei_news",
+      "title": "［調査マンは見た！］人手不足倒産増加 苦境を好機に変えるには",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE13bVZYNGx6bndoSVFHckZ0dzI3VGNoX0Y5R1JnZkFIeXc2RkV3cUx5ZkR2QnJmSW95SmJPT2Z3RUpRbkFULTFVQ3JseWNyZ2h6ZzVfd25NSXJfOWtSZTF2a3gyUndhOHpXdXVxUmsyRlVOQ2Z4?oc=5",
+      "publishedAt": "2023-11-27T08:00:00.000Z",
+      "category": "日経新聞",
+      "fetchedAt": "2026-12-31T02:18:28.244Z",
+      "relevanceChecked": true,
+      "storyId": "nikkei:CBMidEFVX3lxTE13bVZYNGx6bndoSVFHckZ0dzI3VGNoX0Y5R1JnZkFIeXc2RkV3cUx5ZkR2QnJmSW95SmJPT2Z3RUpRbkFULTFVQ3JseWNyZ2h6ZzVfd25NSXJfOWtSZTF2a3gyUndhOHpXdXVxUmsyRlVOQ2Z4",
+      "summary": "［調査マンは見た！］人手不足倒産増加 苦境を好機に変えるには(詳細は元記事を参照)",
+      "summarizedAt": "2026-12-31T02:18:33.670Z",
+      "isGuideline": false
     },
     {
       "id": "nikkei:CBMilAFBVV95cUxPOFFIdzlBNWVtUmdPN1dJQXVVcS1KN1BZdHlERzJXNy1Xbi12ZFptR2t5bmg4azlmRnVuOHVGSFllSnZPYVRBQVNBaTFPTUIyQkVHVndOVmNmMkVWbnZBLTF4OS1oSkZMcXpCYVRFSWtfOGdPUTlNcERwVWhBOXJWUVpFckNkMVFqVTZRUllXcGVJYWdU",
