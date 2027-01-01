@@ -1,6 +1,76 @@
 {
-  "updatedAt": "2026-12-31T02:18:42.266Z",
+  "updatedAt": "2027-01-01T02:31:48.162Z",
   "items": [
+    {
+      "id": "egov:347AC0000000057:20270101",
+      "source": "egov_law_update",
+      "title": "労働安全衛生法 — 労働安全衛生法及び作業環境測定法の一部を改正する法律(施行日: 20270101)",
+      "url": "https://elaws.e-gov.go.jp/document?lawid=347AC0000000057_20270101_507AC0000000033",
+      "publishedAt": "2027-01-01T02:31:28.581Z",
+      "category": "法令改正 (法律)",
+      "fetchedAt": "2027-01-01T02:31:27.240Z",
+      "storyId": "egov:347AC0000000057:20270101",
+      "summary": "労働安全衛生法 — 労働安全衛生法及び作業環境測定法の一部を改正する法律(施行日: 20270101)",
+      "summarizedAt": "2027-01-01T02:31:32.702Z",
+      "stage": "施行",
+      "isGuideline": false
+    },
+    {
+      "id": "egov:347M50002000032:20270101",
+      "source": "egov_law_update",
+      "title": "労働安全衛生規則 — 労働安全衛生規則及び労働者派遣事業の適正な運営の確保及び派遣労働者の保護等に関する法律施行規則の一部を改正する省令(施行日: 20270101)",
+      "url": "https://elaws.e-gov.go.jp/document?lawid=347M50002000032_20270101_507M60000100120",
+      "publishedAt": "2027-01-01T02:31:28.581Z",
+      "category": "法令改正 (府省令)",
+      "fetchedAt": "2027-01-01T02:31:27.240Z",
+      "storyId": "egov:347M50002000032:20270101",
+      "summary": "労働安全衛生規則 — 労働安全衛生規則及び労働者派遣事業の適正な運営の確保及び派遣労働者の保護等に関する法律施行規則の一部を改正する省令(施行日: 20270101)",
+      "summarizedAt": "2027-01-01T02:31:32.799Z",
+      "stage": "施行",
+      "isGuideline": false
+    },
+    {
+      "id": "egov:361M50002000020:20270101",
+      "source": "egov_law_update",
+      "title": "労働者派遣事業の適正な運営の確保及び派遣労働者の保護等に関する法律施行規則 — 労働安全衛生規則及び労働者派遣事業の適正な運営の確保及び派遣労働者の保護等に関する法律施行規則の一部を改正する省令(施行日: 20270101)",
+      "url": "https://elaws.e-gov.go.jp/document?lawid=361M50002000020_20270101_507M60000100120",
+      "publishedAt": "2027-01-01T02:31:28.581Z",
+      "category": "法令改正 (府省令)",
+      "fetchedAt": "2027-01-01T02:31:27.240Z",
+      "storyId": "egov:361M50002000020:20270101",
+      "summary": "労働者派遣事業の適正な運営の確保及び派遣労働者の保護等に関する法律施行規則 — 労働安全衛生規則及び労働者派遣事業の適正な運営の確保及び派遣労働者の保護等に関する法律施行規則の一部を改正する省令(施行日: 20270101)",
+      "summarizedAt": "2027-01-01T02:31:32.903Z",
+      "stage": "施行",
+      "isGuideline": false
+    },
+    {
+      "id": "nikkei:CBMibEFVX3lxTE9qTVdGYnJ5ODVKaDNrejV1SDZwYWdia294LUh2dXdpcmJ3LVowelhyNEdTSGJtaGpnWU5vSlN6aXVweHFhTVNFd0lzb2hUOHpjT19VMzJUeDB6cjhoamRWemx1ZlFqQWhuNFJoSg",
+      "source": "nikkei_news",
+      "title": "決算:日経平均、経営者の65%が「最高値更新」予想 AI投資や賃上げに期待",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9qTVdGYnJ5ODVKaDNrejV1SDZwYWdia294LUh2dXdpcmJ3LVowelhyNEdTSGJtaGpnWU5vSlN6aXVweHFhTVNFd0lzb2hUOHpjT19VMzJUeDB6cjhoamRWemx1ZlFqQWhuNFJoSg?oc=5",
+      "publishedAt": "2026-12-31T17:00:00.000Z",
+      "category": "日経新聞",
+      "fetchedAt": "2027-01-01T02:31:27.241Z",
+      "relevanceChecked": true,
+      "storyId": "nikkei:CBMibEFVX3lxTE9qTVdGYnJ5ODVKaDNrejV1SDZwYWdia294LUh2dXdpcmJ3LVowelhyNEdTSGJtaGpnWU5vSlN6aXVweHFhTVNFd0lzb2hUOHpjT19VMzJUeDB6cjhoamRWemx1ZlFqQWhuNFJoSg",
+      "summary": "決算:日経平均、経営者の65%が「最高値更新」予想 AI投資や賃上げに期待(詳細は元記事を参照)",
+      "summarizedAt": "2027-01-01T02:31:33.197Z",
+      "isGuideline": false
+    },
+    {
+      "id": "nikkei:CBMibEFVX3lxTE9saDNESmRCTHczVFJuVDZJd2UtLVRoM2JWNHRqVFpIbjBkRTNhaDJYcTRfbDJVM3dFYnRRdlRKZ0NnQ01ENkhsZFhleHRQcVNrUDZialRBalN1c25LcFRTa3ozeklmQ1VIeXFYYw",
+      "source": "nikkei_news",
+      "title": "中国の12月景況感、3カ月連続50割れ 利益見通せず雇用増に慎重",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9saDNESmRCTHczVFJuVDZJd2UtLVRoM2JWNHRqVFpIbjBkRTNhaDJYcTRfbDJVM3dFYnRRdlRKZ0NnQ01ENkhsZFhleHRQcVNrUDZialRBalN1c25LcFRTa3ozeklmQ1VIeXFYYw?oc=5",
+      "publishedAt": "2026-12-31T08:18:38.000Z",
+      "category": "日経新聞",
+      "fetchedAt": "2027-01-01T02:31:27.241Z",
+      "relevanceChecked": true,
+      "storyId": "nikkei:CBMibEFVX3lxTE9saDNESmRCTHczVFJuVDZJd2UtLVRoM2JWNHRqVFpIbjBkRTNhaDJYcTRfbDJVM3dFYnRRdlRKZ0NnQ01ENkhsZFhleHRQcVNrUDZialRBalN1c25LcFRTa3ozeklmQ1VIeXFYYw",
+      "summary": "中国の12月景況感、3カ月連続50割れ 利益見通せず雇用増に慎重(詳細は元記事を参照)",
+      "summarizedAt": "2027-01-01T02:31:32.999Z",
+      "isGuideline": false
+    },
     {
       "id": "nikkei:CBMiYkFVX3lxTE1YSVF1WkRzNkVNYlhIODJrMHJIcTBSVXMwOG1zcjhQRk8wV2dqMk9STVo5Um5uSjdnS2RlZ1pWZkFEdUF4WFlZWmxZN3hiX3c4Nk9zM1RWeGFOR0ZPMnBfVzB3",
       "source": "nikkei_news",
@@ -16131,6 +16201,20 @@
       "isGuideline": false
     },
     {
+      "id": "nikkei:CBMibEFVX3lxTE5zb0EwYVBtR2lENmY2dGVPY2JiTDhUZFlMbm9jRTZRR3FnNms5emtIYzJjWkU3V1ZsQVBuU19rOUJ3QnVMbjFhNnZnMXNhZGZwVzAwdHNhX0lxcTdYZzlaYjBDbl9aU3VMT1ZkUw",
+      "source": "nikkei_news",
+      "title": "ヒューマノイドが建設現場にやってくる、フィジカルAIは人手不足を救うか",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5zb0EwYVBtR2lENmY2dGVPY2JiTDhUZFlMbm9jRTZRR3FnNms5emtIYzJjWkU3V1ZsQVBuU19rOUJ3QnVMbjFhNnZnMXNhZGZwVzAwdHNhX0lxcTdYZzlaYjBDbl9aU3VMT1ZkUw?oc=5",
+      "publishedAt": "2026-04-13T07:00:00.000Z",
+      "category": "日経新聞",
+      "fetchedAt": "2027-01-01T02:31:27.241Z",
+      "relevanceChecked": true,
+      "storyId": "nikkei:CBMibEFVX3lxTE5zb0EwYVBtR2lENmY2dGVPY2JiTDhUZFlMbm9jRTZRR3FnNms5emtIYzJjWkU3V1ZsQVBuU19rOUJ3QnVMbjFhNnZnMXNhZGZwVzAwdHNhX0lxcTdYZzlaYjBDbl9aU3VMT1ZkUw",
+      "summary": "ヒューマノイドが建設現場にやってくる、フィジカルAIは人手不足を救うか(詳細は元記事を参照)",
+      "summarizedAt": "2027-01-01T02:31:34.507Z",
+      "isGuideline": false
+    },
+    {
       "id": "rosei:CBMiVEFVX3lxTE1KNGNhNWt2QkVSLXRpZ21iZHhwSGhmZGxyaC01ZUhKc1Z4R1ZtNDc0aW1sTHI5Q1N1UWpWbGtqU3plYUNyTEd3S3pMZUpHckRLQ1lHLQ",
       "source": "rosei_news",
       "title": "残業削減、運用見直しへ 労基署指導巡り自民提言 長時間労働助長に懸念も",
@@ -16888,6 +16972,34 @@
       "isGuideline": false
     },
     {
+      "id": "nikkei:CBMiZ0FVX3lxTE14SllkSGswYmRwWWEzakl4cWQzX090SlVmX2gxTGNwTWQzUkJIUkVCR3RHRDQxb2NBZzRGVFBLQTBMR3hIay1MSG5yNjlhdDNpOFh5aE9ua3dvRjJHUVhZYUNMQmE0eFU",
+      "source": "nikkei_news",
+      "title": "［新連載・現場の復讐］名鉄社長の涙、名古屋駅の再開発が頓挫 異次元の人手不足",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE14SllkSGswYmRwWWEzakl4cWQzX090SlVmX2gxTGNwTWQzUkJIUkVCR3RHRDQxb2NBZzRGVFBLQTBMR3hIay1MSG5yNjlhdDNpOFh5aE9ua3dvRjJHUVhZYUNMQmE0eFU?oc=5",
+      "publishedAt": "2026-02-06T08:00:00.000Z",
+      "category": "日経新聞",
+      "fetchedAt": "2027-01-01T02:31:27.241Z",
+      "relevanceChecked": true,
+      "storyId": "nikkei:CBMiZ0FVX3lxTE14SllkSGswYmRwWWEzakl4cWQzX090SlVmX2gxTGNwTWQzUkJIUkVCR3RHRDQxb2NBZzRGVFBLQTBMR3hIay1MSG5yNjlhdDNpOFh5aE9ua3dvRjJHUVhZYUNMQmE0eFU",
+      "summary": "［新連載・現場の復讐］名鉄社長の涙、名古屋駅の再開発が頓挫 異次元の人手不足(詳細は元記事を参照)",
+      "summarizedAt": "2027-01-01T02:31:33.715Z",
+      "isGuideline": false
+    },
+    {
+      "id": "nikkei:CBMiZEFVX3lxTE4xVUFSUHFUVDhSUkZVaC1JOC0xNEhjenZHYUF1ZHllU0JiN0k5YUd2SEdZWC1DOGtLR1ZhMnZYX0tXSjBYbGpocGdKV2lNUGFMRUUwdDRwcXkzdzUtNzQ0aW54UTU",
+      "source": "nikkei_news",
+      "title": "人手不足で急速に進む待遇改善 稼げる技能職の実像 年収2000万円超も",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4xVUFSUHFUVDhSUkZVaC1JOC0xNEhjenZHYUF1ZHllU0JiN0k5YUd2SEdZWC1DOGtLR1ZhMnZYX0tXSjBYbGpocGdKV2lNUGFMRUUwdDRwcXkzdzUtNzQ0aW54UTU?oc=5",
+      "publishedAt": "2026-02-06T08:00:00.000Z",
+      "category": "日経新聞",
+      "fetchedAt": "2027-01-01T02:31:27.241Z",
+      "relevanceChecked": true,
+      "storyId": "nikkei:CBMiZEFVX3lxTE4xVUFSUHFUVDhSUkZVaC1JOC0xNEhjenZHYUF1ZHllU0JiN0k5YUd2SEdZWC1DOGtLR1ZhMnZYX0tXSjBYbGpocGdKV2lNUGFMRUUwdDRwcXkzdzUtNzQ0aW54UTU",
+      "summary": "人手不足で急速に進む待遇改善 稼げる技能職の実像 年収2000万円超も(詳細は元記事を参照)",
+      "summarizedAt": "2027-01-01T02:31:34.013Z",
+      "isGuideline": false
+    },
+    {
       "id": "rosei:CBMiXEFVX3lxTE9CaXFLU0g1N3JxWVNTYjZuV3MwMG56WVJzRFZHUlU2bFMwOXozTC1vV19FZ2J5RFpwZU9pcjBDanJleHNiU0VaZ3JWYzBZc2pNTEVKSkk4dVVYTno5",
       "source": "rosei_news",
       "title": "『オンライン会議・SNS・チャットでのハラスメント防止』",
@@ -17123,6 +17235,20 @@
       "storyId": "nikkei:CBMibEFVX3lxTE1ZU05tUzg1dFlVUXVwaUVySTllWjZ0dGNiSnhmTjN2c2luTVNGNjI5clhoYmFYNkJfX0M1SFFRUEZIMk5VRm40VUxxLXoxWXB1aE1nRjNUME1UN1F0cWFMMV82QUJPMjZqWGx0VQ",
       "summary": "経団連が2026年の春闘指針で、物価上昇率を上回る賃上げを「社会的要請」と位置づけました。人事担当者は、インフレ率を超える賃上げ率の設定を前提とした賃金改定計画の策定が求められます。",
       "summarizedAt": "2026-10-28T01:04:11.113Z",
+      "isGuideline": false
+    },
+    {
+      "id": "nikkei:CBMifkFVX3lxTE8zelJZQnhCTDVuSkN5Q29jdjJfdnlCM0Njem0wTFJVSUVrVE5nSzZtQjJfb3ZmSm9zQ3VjXzd2ak9lTC05WXJOT0NRRndtd2VVWWZsM1R6dU15bUJJSEVxdy1URzl3RVkxWkNJQ2t4SkZPRFpOT2lHakY1RnkzUQ",
+      "source": "nikkei_news",
+      "title": "相次ぐハラスメント辞任「社長も知事も一発アウト」など3本をお届けします",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE8zelJZQnhCTDVuSkN5Q29jdjJfdnlCM0Njem0wTFJVSUVrVE5nSzZtQjJfb3ZmSm9zQ3VjXzd2ak9lTC05WXJOT0NRRndtd2VVWWZsM1R6dU15bUJJSEVxdy1URzl3RVkxWkNJQ2t4SkZPRFpOT2lHakY1RnkzUQ?oc=5",
+      "publishedAt": "2026-01-16T08:00:00.000Z",
+      "category": "日経新聞",
+      "fetchedAt": "2027-01-01T02:31:27.241Z",
+      "relevanceChecked": true,
+      "storyId": "nikkei:CBMifkFVX3lxTE8zelJZQnhCTDVuSkN5Q29jdjJfdnlCM0Njem0wTFJVSUVrVE5nSzZtQjJfb3ZmSm9zQ3VjXzd2ak9lTC05WXJOT0NRRndtd2VVWWZsM1R6dU15bUJJSEVxdy1URzl3RVkxWkNJQ2t4SkZPRFpOT2lHakY1RnkzUQ",
+      "summary": "相次ぐハラスメント辞任「社長も知事も一発アウト」など3本をお届けします(詳細は元記事を参照)",
+      "summarizedAt": "2027-01-01T02:31:34.120Z",
       "isGuideline": false
     },
     {
@@ -17770,6 +17896,20 @@
       "isGuideline": false
     },
     {
+      "id": "nikkei:CBMiZkFVX3lxTE0tQUpSb182SEZ6ZUEwLTBHQVBjX2dONFdwc1Y2ZEJJQjJYZW5ERjExcGY5ZExvVXk2dGc1MFdzTHUxT1lQR182Z2FDVjNaV2pqdVpBb3JVMHdyZkFnQkNodmJCWmlOZw",
+      "source": "nikkei_news",
+      "title": "人手不足で起きるチェックミス 「無能」由来をどう防ぐ？",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0tQUpSb182SEZ6ZUEwLTBHQVBjX2dONFdwc1Y2ZEJJQjJYZW5ERjExcGY5ZExvVXk2dGc1MFdzTHUxT1lQR182Z2FDVjNaV2pqdVpBb3JVMHdyZkFnQkNodmJCWmlOZw?oc=5",
+      "publishedAt": "2025-10-17T07:00:00.000Z",
+      "category": "日経新聞",
+      "fetchedAt": "2027-01-01T02:31:27.241Z",
+      "relevanceChecked": true,
+      "storyId": "nikkei:CBMiZkFVX3lxTE0tQUpSb182SEZ6ZUEwLTBHQVBjX2dONFdwc1Y2ZEJJQjJYZW5ERjExcGY5ZExvVXk2dGc1MFdzTHUxT1lQR182Z2FDVjNaV2pqdVpBb3JVMHdyZkFnQkNodmJCWmlOZw",
+      "summary": "人手不足で起きるチェックミス 「無能」由来をどう防ぐ？(詳細は元記事を参照)",
+      "summarizedAt": "2027-01-01T02:31:34.600Z",
+      "isGuideline": false
+    },
+    {
       "id": "rosei:CBMiVEFVX3lxTE9xZWtKV2RPSWk3TzdUeFR4ZGRhZGc0NjdaZjFWRGNCVHFLaFRJc3U3LUszSG1zYU52ZHVSb0VqaWJwclBxRG1ZaHN4T3M5a0pCQWxjYQ",
       "source": "rosei_news",
       "title": "ゴールドマン側の解雇無効 未払い賃金支払い命令",
@@ -18289,6 +18429,20 @@
       "isGuideline": false
     },
     {
+      "id": "nikkei:CBMibEFVX3lxTE5vaS1jU1VIUExWRjZMSGttaTJHbHZTOXRZbTk0NDRpLXRUVlM1cEhZZnNDdE10VzUxTTVpc1ZobVZsU1hJMTNLTWdHZFo5TmxTN1pGWFl1LTQyN2FuWlk4am82V1ZOd1d2aVNzcg",
+      "source": "nikkei_news",
+      "title": "人手不足にはロボット導入必須「人との協調待ったなし」、大同大学の吹田氏",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5vaS1jU1VIUExWRjZMSGttaTJHbHZTOXRZbTk0NDRpLXRUVlM1cEhZZnNDdE10VzUxTTVpc1ZobVZsU1hJMTNLTWdHZFo5TmxTN1pGWFl1LTQyN2FuWlk4am82V1ZOd1d2aVNzcg?oc=5",
+      "publishedAt": "2025-07-10T07:00:00.000Z",
+      "category": "日経新聞",
+      "fetchedAt": "2027-01-01T02:31:27.241Z",
+      "relevanceChecked": true,
+      "storyId": "nikkei:CBMibEFVX3lxTE5vaS1jU1VIUExWRjZMSGttaTJHbHZTOXRZbTk0NDRpLXRUVlM1cEhZZnNDdE10VzUxTTVpc1ZobVZsU1hJMTNLTWdHZFo5TmxTN1pGWFl1LTQyN2FuWlk4am82V1ZOd1d2aVNzcg",
+      "summary": "人手不足にはロボット導入必須「人との協調待ったなし」、大同大学の吹田氏(詳細は元記事を参照)",
+      "summarizedAt": "2027-01-01T02:31:34.691Z",
+      "isGuideline": false
+    },
+    {
       "id": "nikkei:CBMib0FVX3lxTE1iVHpQQTZhOHdDM19Zank2Rm1lQnRwWmtWZHl6NExEbVNMQXlVcy0xbmFvYk9YUE5nUUR2dUducEpuaUVZODBnc0xwWF9rb1NmTHJpOHFzWnE3dUszNlVGTXhnR2hLXzNtZFE2TlZUZw",
       "source": "nikkei_news",
       "title": "ゲーム活用のeスポーツ研修 重要性増す障害者雇用の理解深める",
@@ -18329,6 +18483,20 @@
       "storyId": "rosei:CBMiVEFVX3lxTFAyR3FsU1RaYlZWMTAzUlhzOUJHeTJVZ3pEOVhVU0djTzEwSDFGejJyWldGNkVaR0p0Y2ZhSUs1SkRZT3JyQlVWV3I3WVpreUJ4RnZnUQ",
       "isGuideline": false,
       "relevanceChecked": true
+    },
+    {
+      "id": "nikkei:CBMiX0FVX3lxTE1PczRERG81UzNoU2k3d09acmlncWh6UzN4Vi1oMDNZWGgzZC1TaFk3dmpDRlZKZXk1UFNBTHcyanFEMVc2MEozMUoyeGtwNGd4NXpfT2ItR0VtcmFiRE5R",
+      "source": "nikkei_news",
+      "title": "人手不足時代 製造業で活躍する外国人就労者",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1PczRERG81UzNoU2k3d09acmlncWh6UzN4Vi1oMDNZWGgzZC1TaFk3dmpDRlZKZXk1UFNBTHcyanFEMVc2MEozMUoyeGtwNGd4NXpfT2ItR0VtcmFiRE5R?oc=5",
+      "publishedAt": "2025-07-01T07:00:00.000Z",
+      "category": "日経新聞",
+      "fetchedAt": "2027-01-01T02:31:27.241Z",
+      "relevanceChecked": true,
+      "storyId": "nikkei:CBMiX0FVX3lxTE1PczRERG81UzNoU2k3d09acmlncWh6UzN4Vi1oMDNZWGgzZC1TaFk3dmpDRlZKZXk1UFNBTHcyanFEMVc2MEozMUoyeGtwNGd4NXpfT2ItR0VtcmFiRE5R",
+      "summary": "人手不足時代 製造業で活躍する外国人就労者(詳細は元記事を参照)",
+      "summarizedAt": "2027-01-01T02:31:34.412Z",
+      "isGuideline": false
     },
     {
       "id": "nikkei:CBMibEFVX3lxTFB2WVNtV1djczhlcWJIVUNwcjZfTy15eFlDMVFRRzFUSTBneWRReVVoN05qVTVOdlJhV3lyVHBXS1BPNzdqSDR4Q21KV2lnWVFRRDY1UnE5Sm9taHBsSXZsSmtqYi1VaDh0ck1ZRQ",
@@ -19132,6 +19300,20 @@
       "isGuideline": false
     },
     {
+      "id": "nikkei:CBMiZ0FVX3lxTE9waXhZeWtpXzNYZ1pvSzMxNG5iaVNwb3VpYlVIV3J1RUg1dXNyVUdwWmw1a0NwdEx2M1ZrczRwWUtYWFFJakYwXzVicG1iZ05yOEFQN184dXRtMFljREM1MWEzUG5HcjQ",
+      "source": "nikkei_news",
+      "title": "男性育休を邪魔する「パタハラ」企業にならない方法 25年4月に法改正",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9waXhZeWtpXzNYZ1pvSzMxNG5iaVNwb3VpYlVIV3J1RUg1dXNyVUdwWmw1a0NwdEx2M1ZrczRwWUtYWFFJakYwXzVicG1iZ05yOEFQN184dXRtMFljREM1MWEzUG5HcjQ?oc=5",
+      "publishedAt": "2025-01-30T08:00:00.000Z",
+      "category": "日経新聞",
+      "fetchedAt": "2027-01-01T02:31:27.241Z",
+      "relevanceChecked": true,
+      "storyId": "nikkei:CBMiZ0FVX3lxTE9waXhZeWtpXzNYZ1pvSzMxNG5iaVNwb3VpYlVIV3J1RUg1dXNyVUdwWmw1a0NwdEx2M1ZrczRwWUtYWFFJakYwXzVicG1iZ05yOEFQN184dXRtMFljREM1MWEzUG5HcjQ",
+      "summary": "男性育休を邪魔する「パタハラ」企業にならない方法 25年4月に法改正(詳細は元記事を参照)",
+      "summarizedAt": "2027-01-01T02:31:33.620Z",
+      "isGuideline": false
+    },
+    {
       "id": "rosei:CBMiVEFVX3lxTE9Eb2FocVB5bjdRVUF1Ul9MY2xMQVlQRTJRUTN1aGRhQ2VzVjhQOVZ3NU5oa290OEo2ZHJnNnVsbDBMTkx4WFlVUFFZVVplWE42RElrYQ",
       "source": "rosei_news",
       "title": "賃上げ支援、減税額最大に ４割増の７千億円超 ２３年度、効果検証が課題",
@@ -19340,6 +19522,20 @@
       "isGuideline": false,
       "storyId": "rosei:CBMiVEFVX3lxTFBkTGV2eVZyQXVrc2hWeENOaHhqaklMTWI4WDk5RVE4aUx3SXJKNHdIZ2MyUndtNGdtYUxiY05RcjhxUVU5UnVNd1lOb3Z4eHYwZlNYRQ",
       "relevanceChecked": true
+    },
+    {
+      "id": "rosei:CBMiVEFVX3lxTE5XOHJRdGx3VmozQ3ZRaHFjLVpGR1pURWVsckVUZGF1UW0zMVl6NER6cTY0STc3akRWdXZPYTF5dVU1WW42YkJWOFpIeXJrOEdDbW1QdQ",
+      "source": "rosei_news",
+      "title": "会社が社員に出産を促すことはハラスメントになるか",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5XOHJRdGx3VmozQ3ZRaHFjLVpGR1pURWVsckVUZGF1UW0zMVl6NER6cTY0STc3akRWdXZPYTF5dVU1WW42YkJWOFpIeXJrOEdDbW1QdQ?oc=5",
+      "publishedAt": "2024-12-13T08:00:00.000Z",
+      "category": "労政時報",
+      "fetchedAt": "2027-01-01T02:31:27.242Z",
+      "relevanceChecked": true,
+      "storyId": "rosei:CBMiVEFVX3lxTE5XOHJRdGx3VmozQ3ZRaHFjLVpGR1pURWVsckVUZGF1UW0zMVl6NER6cTY0STc3akRWdXZPYTF5dVU1WW42YkJWOFpIeXJrOEdDbW1QdQ",
+      "summary": "会社が社員に出産を促すことはハラスメントになるか(詳細は元記事を参照)",
+      "summarizedAt": "2027-01-01T02:31:34.874Z",
+      "isGuideline": false
     },
     {
       "id": "rosei:CBMiVEFVX3lxTFBXSzVfWjc1YS11cDlyak51bktIS0VadmhOWTdIbTZDd2RkVkFYS3JLeThqYV9wNzJxZEZkZWZmOWxwVC0xWEY1amlLdXBlTTFjdk1CNw",
@@ -20618,6 +20814,20 @@
       "isGuideline": false
     },
     {
+      "id": "nikkei:CBMibEFVX3lxTFB3aDRyTlA3RUdpSGltSUVSTGhSMFU5UWo1U005b0k2N2h3VGdiLVZZX1k1VXdPRFBOeEFzMWE0Zl9GMFVJNEVHTTNzWG1mNXEyN2owVENiOXAxZmhrTDUtRm93cTNoUkpSN2Jxdw",
+      "source": "nikkei_news",
+      "title": "セクハラ、カスハラなどハラスメントは不適切 見て見ぬふりをしない9選",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB3aDRyTlA3RUdpSGltSUVSTGhSMFU5UWo1U005b0k2N2h3VGdiLVZZX1k1VXdPRFBOeEFzMWE0Zl9GMFVJNEVHTTNzWG1mNXEyN2owVENiOXAxZmhrTDUtRm93cTNoUkpSN2Jxdw?oc=5",
+      "publishedAt": "2024-03-04T08:00:00.000Z",
+      "category": "日経新聞",
+      "fetchedAt": "2027-01-01T02:31:27.241Z",
+      "relevanceChecked": true,
+      "storyId": "nikkei:CBMibEFVX3lxTFB3aDRyTlA3RUdpSGltSUVSTGhSMFU5UWo1U005b0k2N2h3VGdiLVZZX1k1VXdPRFBOeEFzMWE0Zl9GMFVJNEVHTTNzWG1mNXEyN2owVENiOXAxZmhrTDUtRm93cTNoUkpSN2Jxdw",
+      "summary": "セクハラ、カスハラなどハラスメントは不適切 見て見ぬふりをしない9選(詳細は元記事を参照)",
+      "summarizedAt": "2027-01-01T02:31:34.787Z",
+      "isGuideline": false
+    },
+    {
       "id": "rosei:CBMiW0FVX3lxTE5JaXBUT1pNclRIQ3JESHhSSUM4aGllVTR6dm1ES2loSE93bjhseU51WUdPeEV6XzhsTHc1cktBaURvMlh5U0l3Qjl4d1N3c1YxTm5BQ3hwQUhkaFU",
       "source": "rosei_news",
       "title": "『労働基準法の基礎知識』",
@@ -21008,6 +21218,20 @@
       "storyId": "rosei:CBMiVEFVX3lxTE5sRUlDMmlMWmRPd21YTThGUkVXZVpfR2lpbXo3NXY3MXBHcUlHWWU4Uk8wbnBMZEVzb3ZvME9yS1RpeXNkcUpiY00xQ0p3TWxsR3NTQg",
       "summary": "厚生労働省が来春闘に向けて地方版の政労使会議開催を通達しました。地域レベルでの賃上げ機運を高める狙いがあり、各地域での労使交渉や賃金改定の動向に影響を与える可能性があります。",
       "summarizedAt": "2026-09-12T22:13:21.847Z",
+      "isGuideline": false
+    },
+    {
+      "id": "nikkei:CBMiWkFVX3lxTE84UlJFdmJIOWRtUEpTQXlqUXJwLXFKd0t5a3hqT2FiNnNTYTBSa09EVmIyNm90ZTBkS1RuUUx6dXB1NGwtZHdBeWxFM2JZY3I5REIyYjF6NXp1QQ",
+      "source": "nikkei_news",
+      "title": "徹底予測2024 人手不足が日本を潰す",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE84UlJFdmJIOWRtUEpTQXlqUXJwLXFKd0t5a3hqT2FiNnNTYTBSa09EVmIyNm90ZTBkS1RuUUx6dXB1NGwtZHdBeWxFM2JZY3I5REIyYjF6NXp1QQ?oc=5",
+      "publishedAt": "2023-12-18T08:00:00.000Z",
+      "category": "日経新聞",
+      "fetchedAt": "2027-01-01T02:31:27.241Z",
+      "relevanceChecked": true,
+      "storyId": "nikkei:CBMiWkFVX3lxTE84UlJFdmJIOWRtUEpTQXlqUXJwLXFKd0t5a3hqT2FiNnNTYTBSa09EVmIyNm90ZTBkS1RuUUx6dXB1NGwtZHdBeWxFM2JZY3I5REIyYjF6NXp1QQ",
+      "summary": "徹底予測2024 人手不足が日本を潰す(詳細は元記事を参照)",
+      "summarizedAt": "2027-01-01T02:31:33.817Z",
       "isGuideline": false
     },
     {
@@ -21793,6 +22017,20 @@
       "isGuideline": false,
       "storyId": "rosei:CBMiVEFVX3lxTE81OWdJTi01MU5TM0FuVm9EZXJBYk05LVFVNEJ6Qy11NU1PUkxNMVB3eFN4a29FSGowVGltdUNlN0l4M3BXMVhqOXFhX2ZMVUoyRF9yZg",
       "relevanceChecked": true
+    },
+    {
+      "id": "nikkei:CBMiW0FVX3lxTFBBdnpXTmV3RlFsNnNJeTVoMkRpN1BhNUtFZmtscnh3WGM4WVJVOE9CS2ROZmJtc2tUalVaRmIzWGJYd1pKbE5fRU0zNWhUS3BZS2h4SVluWS1TUDA",
+      "source": "nikkei_news",
+      "title": "米国企業「大卒資格は不要」 人手不足で採用風景に異変",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBBdnpXTmV3RlFsNnNJeTVoMkRpN1BhNUtFZmtscnh3WGM4WVJVOE9CS2ROZmJtc2tUalVaRmIzWGJYd1pKbE5fRU0zNWhUS3BZS2h4SVluWS1TUDA?oc=5",
+      "publishedAt": "2023-01-27T08:00:00.000Z",
+      "category": "日経新聞",
+      "fetchedAt": "2027-01-01T02:31:27.241Z",
+      "relevanceChecked": true,
+      "storyId": "nikkei:CBMiW0FVX3lxTFBBdnpXTmV3RlFsNnNJeTVoMkRpN1BhNUtFZmtscnh3WGM4WVJVOE9CS2ROZmJtc2tUalVaRmIzWGJYd1pKbE5fRU0zNWhUS3BZS2h4SVluWS1TUDA",
+      "summary": "米国企業「大卒資格は不要」 人手不足で採用風景に異変(詳細は元記事を参照)",
+      "summarizedAt": "2027-01-01T02:31:33.427Z",
+      "isGuideline": false
     },
     {
       "id": "rosei:CBMiWkFVX3lxTE5lT2NhdncxTUw1eGQ2T014RFR3VzRMdk5sejU3YlZ6c0tIV01NcUZMTlBSUG1pOF9wZ1BIdkRCbmFCYlpNX0VoN2JZZEExRzJWTnhreUVTWGVYdw",
@@ -23055,6 +23293,20 @@
       "isGuideline": false
     },
     {
+      "id": "nikkei:CBMidEFVX3lxTE50NTdXUjlVaDd6OG1YbUUyWjlKUF9EZTQ0ZEN0Yk9ZMndST0dFU0tZX1NPVjRHRU9nVDlzczBrY0FTemJJLXUwbXBlRjZqc2pZTE9GUVVrOUNTY2h3RHdJcmdVVXFGb0JOY3ZuRFpEeFZQb1dq",
+      "source": "nikkei_news",
+      "title": "人手不足が招く「土木危機」に立ち向かう秘策",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE50NTdXUjlVaDd6OG1YbUUyWjlKUF9EZTQ0ZEN0Yk9ZMndST0dFU0tZX1NPVjRHRU9nVDlzczBrY0FTemJJLXUwbXBlRjZqc2pZTE9GUVVrOUNTY2h3RHdJcmdVVXFGb0JOY3ZuRFpEeFZQb1dq?oc=5",
+      "publishedAt": "2021-12-07T08:00:00.000Z",
+      "category": "日経新聞",
+      "fetchedAt": "2027-01-01T02:31:27.241Z",
+      "relevanceChecked": true,
+      "storyId": "nikkei:CBMidEFVX3lxTE50NTdXUjlVaDd6OG1YbUUyWjlKUF9EZTQ0ZEN0Yk9ZMndST0dFU0tZX1NPVjRHRU9nVDlzczBrY0FTemJJLXUwbXBlRjZqc2pZTE9GUVVrOUNTY2h3RHdJcmdVVXFGb0JOY3ZuRFpEeFZQb1dq",
+      "summary": "人手不足が招く「土木危機」に立ち向かう秘策(詳細は元記事を参照)",
+      "summarizedAt": "2027-01-01T02:31:34.224Z",
+      "isGuideline": false
+    },
+    {
       "id": "rosei:CBMiVEFVX3lxTFBQMWlXRGJONUh1MW42azFXMkpYdGVBOEpKdHg3REF0Y0c2dDB1WlA3SGpGamdvdjNuVk9EWkNuUnNCeml6aFY0c2p5T05qbldmVVpIaw",
       "source": "rosei_news",
       "title": "経団連、賃上げ目標見送り 好業績企業にはベア促す ２２年春闘、経営側指針",
@@ -23290,6 +23542,20 @@
       "storyId": "nikkei:CBMipAFBVV95cUxNV19iVDRIRmpyLTZVSWlUeU5LZkJZd2l5NHVVbDN4WGowUEdVenVFck9BSzhEYW4zZi1ERDFpSXd0QmhTeHVOOVphb0lqcklRWkRyNzNaLTBITmExNzgzTDB2WFRsSnczcjFVUjNKV1pyYzRTOE9Ha2d5NGkyU25CS1RoamUybEMxd1hJcFcyMWJBVWszLW5EVHRMYlQ5SVBpXy1ucA",
       "summary": "【要約】\nコロナ禍で育児休業から復帰する社員に対し、テレワークなど新しい働き方への対応が求められています。先輩社員の経験や声を参考に、復職者が円滑に業務復帰できる環境整備を検討する必要があります。\n\n(99字)",
       "summarizedAt": "2026-10-11T00:44:37.103Z",
+      "isGuideline": false
+    },
+    {
+      "id": "nikkei:CBMimgFBVV95cUxQWG1naGtoM1FMV3NoVzlLMU5CYjh6Ri1jYW0zTnY3U1J2SzJDM1lGQzdjU0lfWkJJcGpKMUZUNzFxcWxvTEhZRnpiQTNkR09hR08wRFZkT2l6c0pXU1IzdEQ2LVV4OTVSeC1FWG9QZ0ljZTgzeVFRVVN0WTlGOFlJQXcxYi10ZVJRclQ0V3NPVlRnd1Y3ZF8ySTln",
+      "source": "nikkei_news",
+      "title": "どう変わる？ 新・男性育休制度の解体新書",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQWG1naGtoM1FMV3NoVzlLMU5CYjh6Ri1jYW0zTnY3U1J2SzJDM1lGQzdjU0lfWkJJcGpKMUZUNzFxcWxvTEhZRnpiQTNkR09hR08wRFZkT2l6c0pXU1IzdEQ2LVV4OTVSeC1FWG9QZ0ljZTgzeVFRVVN0WTlGOFlJQXcxYi10ZVJRclQ0V3NPVlRnd1Y3ZF8ySTln?oc=5",
+      "publishedAt": "2021-03-05T08:00:00.000Z",
+      "category": "日経新聞",
+      "fetchedAt": "2027-01-01T02:31:27.241Z",
+      "relevanceChecked": true,
+      "storyId": "nikkei:CBMimgFBVV95cUxQWG1naGtoM1FMV3NoVzlLMU5CYjh6Ri1jYW0zTnY3U1J2SzJDM1lGQzdjU0lfWkJJcGpKMUZUNzFxcWxvTEhZRnpiQTNkR09hR08wRFZkT2l6c0pXU1IzdEQ2LVV4OTVSeC1FWG9QZ0ljZTgzeVFRVVN0WTlGOFlJQXcxYi10ZVJRclQ0V3NPVlRnd1Y3ZF8ySTln",
+      "summary": "どう変わる？ 新・男性育休制度の解体新書(詳細は元記事を参照)",
+      "summarizedAt": "2027-01-01T02:31:33.313Z",
       "isGuideline": false
     },
     {
@@ -23659,6 +23925,20 @@
       "relevanceChecked": true
     },
     {
+      "id": "nikkei:CBMiZ0FVX3lxTFBoOHFLeExiVlVXSHhiNzlfbVI2SjZDRkpiRGFXUVI2MDh6NERMNTNqV2t2NmtrRWtHQ0dDY21SOVZQbzVseHcwRUhQb3Bqc0ZQcFd6UExLdmFJRVRKQlBSa0lJVlRiTjA",
+      "source": "nikkei_news",
+      "title": "うつ病で長期休職中に「有給休暇を取って生活費に充てたい」、認められる？",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBoOHFLeExiVlVXSHhiNzlfbVI2SjZDRkpiRGFXUVI2MDh6NERMNTNqV2t2NmtrRWtHQ0dDY21SOVZQbzVseHcwRUhQb3Bqc0ZQcFd6UExLdmFJRVRKQlBSa0lJVlRiTjA?oc=5",
+      "publishedAt": "2020-03-25T07:00:00.000Z",
+      "category": "日経新聞",
+      "fetchedAt": "2027-01-01T02:31:27.241Z",
+      "relevanceChecked": true,
+      "storyId": "nikkei:CBMiZ0FVX3lxTFBoOHFLeExiVlVXSHhiNzlfbVI2SjZDRkpiRGFXUVI2MDh6NERMNTNqV2t2NmtrRWtHQ0dDY21SOVZQbzVseHcwRUhQb3Bqc0ZQcFd6UExLdmFJRVRKQlBSa0lJVlRiTjA",
+      "summary": "うつ病で長期休職中に「有給休暇を取って生活費に充てたい」、認められる？(詳細は元記事を参照)",
+      "summarizedAt": "2027-01-01T02:31:33.522Z",
+      "isGuideline": false
+    },
+    {
       "id": "nikkei:CBMiZ0FVX3lxTE1GMFhpTzNsRHhsRnhhNHd5QVRNVUFKRHZQbHRIT0NOOWFOU0FIMDJKMlRGVGd6YXpmaHBWNEt0Y0JzcElYamtVcC1tTmtHTlpuUV9CUkdTR1YyMkJxc01qcVB6TlczcWs",
       "source": "nikkei_news",
       "title": "外国人労働者をこのまま受け入れるべきか",
@@ -23698,6 +23978,20 @@
       "storyId": "nikkei:CBMickFVX3lxTE91UzJxMDkzZnB2V2xPREpkMjhnU0lUTUU4TGsyc3lBMEFmTC1McEJOWS16dVhTUGtsTHVxaWVPWXQ4ZjFScHFWdEk1X1Rqb2JJdW9jZXpYVFlFbTByZ0pTSE10QmRvRFNRMkQwZGZEVUxpZw",
       "summary": "【要約】\n外国人労働者が劣悪な労働環境に置かれている実態が指摘されています。人事・労務担当者は、外国人雇用における法令遵守の徹底と、受入制度の趣旨に沿った適切な労働条件の整備が求められます。\n\n(94字)",
       "summarizedAt": "2026-09-26T00:27:26.418Z",
+      "isGuideline": false
+    },
+    {
+      "id": "nikkei:CBMingFBVV95cUxON1k1MWc0b0FZS3JpMzlRWWJiYk91VWF1ck5FT3BDd3JoN3pWR1U3N1ktRVlxTVVMSjFQTTJXclBOS3FzM3hLbFNLX1o2MTZONFZfMDhUbWJRUHhCdDJpRWdzUHNobzlINHh4RHQ5eDNVUjJiOXExSENMOUo2bV9uSDhmWTN1V1g0QktLdXp6eDExbkhhVmVxNUNwTnBydw",
+      "source": "nikkei_news",
+      "title": "DXの時代なのに経営者は「年功序列」でよいのか、雇用制度を見直す前に考えよ（2ページ目）",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxON1k1MWc0b0FZS3JpMzlRWWJiYk91VWF1ck5FT3BDd3JoN3pWR1U3N1ktRVlxTVVMSjFQTTJXclBOS3FzM3hLbFNLX1o2MTZONFZfMDhUbWJRUHhCdDJpRWdzUHNobzlINHh4RHQ5eDNVUjJiOXExSENMOUo2bV9uSDhmWTN1V1g0QktLdXp6eDExbkhhVmVxNUNwTnBydw?oc=5",
+      "publishedAt": "2020-01-22T08:00:00.000Z",
+      "category": "日経新聞",
+      "fetchedAt": "2027-01-01T02:31:27.241Z",
+      "relevanceChecked": true,
+      "storyId": "nikkei:CBMingFBVV95cUxON1k1MWc0b0FZS3JpMzlRWWJiYk91VWF1ck5FT3BDd3JoN3pWR1U3N1ktRVlxTVVMSjFQTTJXclBOS3FzM3hLbFNLX1o2MTZONFZfMDhUbWJRUHhCdDJpRWdzUHNobzlINHh4RHQ5eDNVUjJiOXExSENMOUo2bV9uSDhmWTN1V1g0QktLdXp6eDExbkhhVmVxNUNwTnBydw",
+      "summary": "DXの時代なのに経営者は「年功序列」でよいのか、雇用制度を見直す前に考えよ（2ページ目）(詳細は元記事を参照)",
+      "summarizedAt": "2027-01-01T02:31:33.091Z",
       "isGuideline": false
     },
     {
@@ -23866,6 +24160,20 @@
       "storyId": "nikkei:CBMimAFBVV95cUxOWmU2MGsxYzBhLXhjTHRmNWtWZGtxUWhkZThwUGZTZG9ER3NIVm8xandIOTFFTUNBS1BpQTdXVm5kY2F6T2o2a3d1eW9rTVZXZmpYc3cteWFLWVc2UE1NU3o1bU5yVHFhcVp5RDZpS0hiU21nQWZSQkJVRE9CZEhpYWNkTG9MU3puY1RteGc5dW9Ta0dHelF0SQ",
       "summary": "トラックの人手不足問題に一石、ナンバーをAIで読み取り効率化 （3ページ目）(詳細は元記事を参照)",
       "summarizedAt": "2026-12-02T17:18:17.777Z",
+      "isGuideline": false
+    },
+    {
+      "id": "nikkei:CBMiZ0FVX3lxTFBoOXdxZlZmSWp1MEhVTXBkRVZkUXVZMVd2SENqUnEzUUJNZmN3UGtKZFd3WEhjV21fWUt0VGRSR3JlNkc1WVRhTll3ZjE1LTV0Tm5sbkZ5ZUQ4TUhhVV9oN0k5c28yNUU",
+      "source": "nikkei_news",
+      "title": "人手不足で残業ばかりの職場に見切り、「会社都合」で退職できる？",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBoOXdxZlZmSWp1MEhVTXBkRVZkUXVZMVd2SENqUnEzUUJNZmN3UGtKZFd3WEhjV21fWUt0VGRSR3JlNkc1WVRhTll3ZjE1LTV0Tm5sbkZ5ZUQ4TUhhVV9oN0k5c28yNUU?oc=5",
+      "publishedAt": "2019-07-10T07:00:00.000Z",
+      "category": "日経新聞",
+      "fetchedAt": "2027-01-01T02:31:27.241Z",
+      "relevanceChecked": true,
+      "storyId": "nikkei:CBMiZ0FVX3lxTFBoOXdxZlZmSWp1MEhVTXBkRVZkUXVZMVd2SENqUnEzUUJNZmN3UGtKZFd3WEhjV21fWUt0VGRSR3JlNkc1WVRhTll3ZjE1LTV0Tm5sbkZ5ZUQ4TUhhVV9oN0k5c28yNUU",
+      "summary": "人手不足で残業ばかりの職場に見切り、「会社都合」で退職できる？(詳細は元記事を参照)",
+      "summarizedAt": "2027-01-01T02:31:33.906Z",
       "isGuideline": false
     },
     {
@@ -24175,6 +24483,20 @@
       "isGuideline": false,
       "storyId": "rosei:CBMiVEFVX3lxTE1GRy1reDRMY0k1T1NER3J0T2Z2SEdEUVlTcmZQUjhuOWhLX3NMOGJwa19YVGd0cTRvdk5lbFNxeXB1d2g1Z1VQbDJTdkV2T0pzbnpLcg",
       "relevanceChecked": true
+    },
+    {
+      "id": "nikkei:CBMidkFVX3lxTE9ORzJ2M2t0aGt6RncxbzJCclAyTm9JV1hFbFAtdno3YklFQWVhUFpSR01uanh2QmdrWktmbkpRVXN0UXAwcEFwS1ItN2R2R0VYY25CWUFuVmVXY3E4WGJSRWpQeG90dWRxMkhSZU1WYW9aamN4VUE",
+      "source": "nikkei_news",
+      "title": "有給休暇はもっと取りやすくなる? 新ルールを解説",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9ORzJ2M2t0aGt6RncxbzJCclAyTm9JV1hFbFAtdno3YklFQWVhUFpSR01uanh2QmdrWktmbkpRVXN0UXAwcEFwS1ItN2R2R0VYY25CWUFuVmVXY3E4WGJSRWpQeG90dWRxMkhSZU1WYW9aamN4VUE?oc=5",
+      "publishedAt": "2018-10-31T07:00:00.000Z",
+      "category": "日経新聞",
+      "fetchedAt": "2027-01-01T02:31:27.241Z",
+      "relevanceChecked": true,
+      "storyId": "nikkei:CBMidkFVX3lxTE9ORzJ2M2t0aGt6RncxbzJCclAyTm9JV1hFbFAtdno3YklFQWVhUFpSR01uanh2QmdrWktmbkpRVXN0UXAwcEFwS1ItN2R2R0VYY25CWUFuVmVXY3E4WGJSRWpQeG90dWRxMkhSZU1WYW9aamN4VUE",
+      "summary": "有給休暇はもっと取りやすくなる? 新ルールを解説(詳細は元記事を参照)",
+      "summarizedAt": "2027-01-01T02:31:34.319Z",
+      "isGuideline": true
     },
     {
       "id": "rosei:CBMiVEFVX3lxTFBYUXJudWU0X0Nuai1vR3pDUzFRcTZMdklMWkt2ZGtXdUUwTXN4WXB1WWpDOHU0SHF0MC1FZlJzVW1ST0pxSF8xa3c1MU5lbWlhbUhQQw",
