@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T02:31:48.162Z",
+  "updatedAt": "2027-01-02T02:29:44.693Z",
   "items": [
     {
       "id": "egov:347AC0000000057:20270101",
@@ -83,6 +83,20 @@
       "storyId": "nikkei:CBMiYkFVX3lxTE1YSVF1WkRzNkVNYlhIODJrMHJIcTBSVXMwOG1zcjhQRk8wV2dqMk9STVo5Um5uSjdnS2RlZ1pWZkFEdUF4WFlZWmxZN3hiX3c4Nk9zM1RWeGFOR0ZPMnBfVzB3",
       "summary": "【東京】マーケティング営業/動画軸の広告／プロジェクト推進/年収450万～/働き方◎フレックス有！(詳細は元記事を参照)",
       "summarizedAt": "2026-12-31T02:18:33.631Z",
+      "isGuideline": false
+    },
+    {
+      "id": "nikkei:CBMiqAFBVV95cUxNeHMtVG5raWJIZThCWFRiZ0FoRVZMcWszM2VLNU50b3lTR1E5OGRTdGY3MC1rMm1GeTZZVjRRQ1FuWmlydF9WTU4xWU9CMkZxU0M5Mk51WC1zWXlsWEEwWlJ0M2MzV3k0ZHJYYXN3dmpWZ1Zhc0VHYWdLSnVkZDZ3WVBYbHROck1qU3VORlVfWmNQM2w3XzI4NEFEUHl5V21pOWJtc2I0NS0",
+      "source": "nikkei_news",
+      "title": "脱・収納ハラスメントで子どもの片づけ欲を刺激する （2ページ目）",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeHMtVG5raWJIZThCWFRiZ0FoRVZMcWszM2VLNU50b3lTR1E5OGRTdGY3MC1rMm1GeTZZVjRRQ1FuWmlydF9WTU4xWU9CMkZxU0M5Mk51WC1zWXlsWEEwWlJ0M2MzV3k0ZHJYYXN3dmpWZ1Zhc0VHYWdLSnVkZDZ3WVBYbHROck1qU3VORlVfWmNQM2w3XzI4NEFEUHl5V21pOWJtc2I0NS0?oc=5",
+      "publishedAt": "2026-12-30T22:18:13.000Z",
+      "category": "日経新聞",
+      "fetchedAt": "2027-01-02T02:29:25.202Z",
+      "relevanceChecked": true,
+      "storyId": "nikkei:CBMiqAFBVV95cUxNeHMtVG5raWJIZThCWFRiZ0FoRVZMcWszM2VLNU50b3lTR1E5OGRTdGY3MC1rMm1GeTZZVjRRQ1FuWmlydF9WTU4xWU9CMkZxU0M5Mk51WC1zWXlsWEEwWlJ0M2MzV3k0ZHJYYXN3dmpWZ1Zhc0VHYWdLSnVkZDZ3WVBYbHROck1qU3VORlVfWmNQM2w3XzI4NEFEUHl5V21pOWJtc2I0NS0",
+      "summary": "脱・収納ハラスメントで子どもの片づけ欲を刺激する （2ページ目）(詳細は元記事を参照)",
+      "summarizedAt": "2027-01-02T02:29:30.942Z",
       "isGuideline": false
     },
     {
@@ -3540,6 +3554,20 @@
       "storyId": "nikkei:CBMibEFVX3lxTE9lWUhQRzBaRUVYMWNwZXBiQjJ4WWpLblhzSkloQ3FkbFpjLTIxSnJGM0dfUGFCMl9yQkRsMDZaTG9MRjZwUDdrNG5xLXFsU05rVW1MLXYzR21mcjNPLS1OMTZxS1p5enJ6UXhmRA",
       "summary": "群馬経済研究会が会合 経営者らが雇用や賃上げ、物価など情報交換(詳細は元記事を参照)",
       "summarizedAt": "2026-12-02T17:18:17.505Z",
+      "isGuideline": false
+    },
+    {
+      "id": "nikkei:CBMickFVX3lxTE8wREhzdEJyeXpnZkhBTVNZQzJRaS0yNk1nZGFmRmNGUTNxWEgyUHZzREZRZHVtSDFQUmtXWVJYS3Voc2x0RzRWRmo5WGNHaHNNaHg4MU1JZ0ZVYjJCWFBhYzZsQzljM3o0TERWNzdtWEdjQQ",
+      "source": "nikkei_news",
+      "title": "人手不足で働き手の価値上昇、それでも「豊かになった実感がない」古屋星斗 （3ページ目）",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8wREhzdEJyeXpnZkhBTVNZQzJRaS0yNk1nZGFmRmNGUTNxWEgyUHZzREZRZHVtSDFQUmtXWVJYS3Voc2x0RzRWRmo5WGNHaHNNaHg4MU1JZ0ZVYjJCWFBhYzZsQzljM3o0TERWNzdtWEdjQQ?oc=5",
+      "publishedAt": "2026-12-02T08:00:00.000Z",
+      "category": "日経新聞",
+      "fetchedAt": "2027-01-02T02:29:25.202Z",
+      "relevanceChecked": true,
+      "storyId": "nikkei:CBMickFVX3lxTE8wREhzdEJyeXpnZkhBTVNZQzJRaS0yNk1nZGFmRmNGUTNxWEgyUHZzREZRZHVtSDFQUmtXWVJYS3Voc2x0RzRWRmo5WGNHaHNNaHg4MU1JZ0ZVYjJCWFBhYzZsQzljM3o0TERWNzdtWEdjQQ",
+      "summary": "人手不足で働き手の価値上昇、それでも「豊かになった実感がない」古屋星斗 （3ページ目）(詳細は元記事を参照)",
+      "summarizedAt": "2027-01-02T02:29:30.843Z",
       "isGuideline": false
     },
     {
@@ -17854,6 +17882,20 @@
       "relevanceChecked": true
     },
     {
+      "id": "nikkei:CBMiZ0FVX3lxTE50RzlwRTRrU0h0WmtPMmg2ZmJ1YWYyclNnVDdDOGNsUnBxSDdKY3JaWWhrQTFoczNjOEFySVR5MHY5TXFDcjBlc0VQVmw0cE1XNnNHVmNsMElOSDV6ZU83SmVnLXBzMWc",
+      "source": "nikkei_news",
+      "title": "人手不足が深刻な今、企業から引く手あまたの工場リーダー像とは",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE50RzlwRTRrU0h0WmtPMmg2ZmJ1YWYyclNnVDdDOGNsUnBxSDdKY3JaWWhrQTFoczNjOEFySVR5MHY5TXFDcjBlc0VQVmw0cE1XNnNHVmNsMElOSDV6ZU83SmVnLXBzMWc?oc=5",
+      "publishedAt": "2025-10-22T07:00:00.000Z",
+      "category": "日経新聞",
+      "fetchedAt": "2027-01-02T02:29:25.202Z",
+      "relevanceChecked": true,
+      "storyId": "nikkei:CBMiZ0FVX3lxTE50RzlwRTRrU0h0WmtPMmg2ZmJ1YWYyclNnVDdDOGNsUnBxSDdKY3JaWWhrQTFoczNjOEFySVR5MHY5TXFDcjBlc0VQVmw0cE1XNnNHVmNsMElOSDV6ZU83SmVnLXBzMWc",
+      "summary": "人手不足が深刻な今、企業から引く手あまたの工場リーダー像とは(詳細は元記事を参照)",
+      "summarizedAt": "2027-01-02T02:29:31.139Z",
+      "isGuideline": false
+    },
+    {
       "id": "nikkei:CBMiZ0FVX3lxTFAydU5WdEpqYlZGVzJKdmRtWkJxX2lWYi1tVWp0dm55NzRVZEotbG9SbVlTVWJIaktuaWtjRENaZElPLWNxTE9QYWU0SkxiZ1BwRlZ2S3ZZaGsyNHpsS09SLURaa2dEZW8",
       "source": "nikkei_news",
       "title": "「合理的な賃上げ」実現へ、3つのデータを集計せよ 平均賃上げ率のわなも",
@@ -19230,6 +19272,20 @@
       "isGuideline": false
     },
     {
+      "id": "rosei:CBMiW0FVX3lxTFBlbWNYQ1EzazNYTkdZTVFsVGg4b3B4V3JxTVoxZ3FoanBjSFZDWmh2SWxuR1ZOMzFGVlR0RHVDSU9aYkJ6Tk9zOWFQcUp0cDBxZEcxbkxBUy1jZUU",
+      "source": "rosei_news",
+      "title": "『労働基準法の基礎知識』",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBlbWNYQ1EzazNYTkdZTVFsVGg4b3B4V3JxTVoxZ3FoanBjSFZDWmh2SWxuR1ZOMzFGVlR0RHVDSU9aYkJ6Tk9zOWFQcUp0cDBxZEcxbkxBUy1jZUU?oc=5",
+      "publishedAt": "2025-02-03T12:22:11.000Z",
+      "category": "労政時報",
+      "fetchedAt": "2027-01-02T02:29:25.204Z",
+      "relevanceChecked": true,
+      "storyId": "rosei:CBMiW0FVX3lxTFBlbWNYQ1EzazNYTkdZTVFsVGg4b3B4V3JxTVoxZ3FoanBjSFZDWmh2SWxuR1ZOMzFGVlR0RHVDSU9aYkJ6Tk9zOWFQcUp0cDBxZEcxbkxBUy1jZUU",
+      "summary": "『労働基準法の基礎知識』(詳細は元記事を参照)",
+      "summarizedAt": "2027-01-02T02:29:31.233Z",
+      "isGuideline": false
+    },
+    {
       "id": "rosei:CBMiggFBVV95cUxNNXB3RktLa2hvbGFOSWdOZ1lxbmpybmFhcHBJOG5BcERlZjBSVzBDTzB6azFQQkd2SmlMcDZPeUVTemVheUNtRkEtWEllWVZzMW9XVi1LQ2tiYTNSX2t1MFlzVl9CSncxR3ZMMHdZUHNfRk4zTFBVQXdFbm9uTmQzSEJ3",
       "source": "rosei_news",
       "title": "最近の接遇・ハラスメント防止等研修",
@@ -19577,6 +19633,20 @@
       "storyId": "nikkei:CBMibEFVX3lxTE5RUGI4amEtTG1rREV4Y2JnMGFIS3NVRTZnc3hPUEduS3BKTkZ3cXBSMmVwU1Jla3JkM2p3Ti1YczZvNi1FNmNCUVA2STJwSjdLS2JtblhtWnlIWTUxZEFBRHBhU2Q0T0hMbmkzNQ",
       "summary": "# 要約\n\nダイヤ精機の事例として、若手社員の離職を防ぐ人材育成手法が紹介されており、人手不足対策として参考になる可能性がありますが、見出しのみでは具体的な施策内容は不明です。",
       "summarizedAt": "2026-09-19T22:13:03.427Z",
+      "isGuideline": false
+    },
+    {
+      "id": "nikkei:CBMibEFVX3lxTE54VVlEUllPZTdDZ3BhZUZkMy1FRUJDaUl5UE9NbTBDbDBUT2t0TktHbzBoMExrMUVqWDJ2OHlabTZVN1Y1X08zdVNhZ0tSOE9Ebk1DcUJCN0x1VXdRUUI2Y2lkY0dyeC1PX1VOaQ",
+      "source": "nikkei_news",
+      "title": "人手不足で注目の「スマート搬送」、工場や倉庫の省力化を実現",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE54VVlEUllPZTdDZ3BhZUZkMy1FRUJDaUl5UE9NbTBDbDBUT2t0TktHbzBoMExrMUVqWDJ2OHlabTZVN1Y1X08zdVNhZ0tSOE9Ebk1DcUJCN0x1VXdRUUI2Y2lkY0dyeC1PX1VOaQ?oc=5",
+      "publishedAt": "2024-11-15T08:00:00.000Z",
+      "category": "日経新聞",
+      "fetchedAt": "2027-01-02T02:29:25.202Z",
+      "relevanceChecked": true,
+      "storyId": "nikkei:CBMibEFVX3lxTE54VVlEUllPZTdDZ3BhZUZkMy1FRUJDaUl5UE9NbTBDbDBUT2t0TktHbzBoMExrMUVqWDJ2OHlabTZVN1Y1X08zdVNhZ0tSOE9Ebk1DcUJCN0x1VXdRUUI2Y2lkY0dyeC1PX1VOaQ",
+      "summary": "人手不足で注目の「スマート搬送」、工場や倉庫の省力化を実現(詳細は元記事を参照)",
+      "summarizedAt": "2027-01-02T02:29:31.042Z",
       "isGuideline": false
     },
     {
